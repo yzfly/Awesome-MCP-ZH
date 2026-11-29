@@ -1307,6 +1307,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 ---
 
+- [Evolving Profile](https://github.com/ccygod/evolving-profile) - 100% 本地优先的跨 Agent AI 记忆操作系统与热重载 MCP 服务（MIT，上传云端 0 字节）：总路由多层导航地图、五维度条件偏好（含硬护栏与例外）、三层情景摘要、双时态实体关系图谱、Recall(164ms)/Research 分级检索、独立 Agent 过程记忆与 0.5s 全链路可视化追踪图；7.5 万条压测索引砍半、噪音归零，PersonaMem-32K 盲测 94.6%。（[官网](https://ccygod.github.io/evolving-profile/) | [B站介绍](https://www.bilibili.com/video/BV1ya15z2EYG)）
 ### 🔒 安全与分析
 
 *(让 AI 能够进行安全扫描、二进制分析、风险评估等)*
