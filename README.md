@@ -963,6 +963,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 ---
 - [SpendShield](https://github.com/felixpg13-glitch/spendshield) - AI Agent 支付授权层(policy control plane): ALLOW/APPROVAL/DENY 三态决策 + 理由码, 策略生命周期, 防篡改审计链; 内置 MCP server(pip install spendshield)
+| [Sage Frontier AI & x402 MCP Gateway](https://github.com/mazhic87/sage-x402-mcp-tools) | 一站式 x402 与 Streamable HTTP 远程 MCP 网关，提供 39 个工具：Solana Jupiter 报价、SPL 代币防 Rug 审计、钱包资产分析、Polymarket 气象共识与预测套利、Base DEX 套利，以及满血 Claude 5.5 / GPT-6.2 / Gemini 4 模型直连，支持 Base / Solana USDC 按次微支付或免信用卡预付 Key。 | 开源实现 (MIT), JavaScript/Node.js 📇, 远程端点 ☁️ + 本地自托管 🏠, 远程 `https://sagex402.xyz/mcp`（Streamable HTTP），控制台 `https://sagex402.xyz/topup`。 |
 
 ### 📁 文件系统与存储
 
