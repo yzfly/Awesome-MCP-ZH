@@ -532,6 +532,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 
 ---
+- **[Anti-Slop Kit](https://github.com/buckrosen/antislop-kit)** — 免费 AI 网页设计审计（0-100 AI-Slop 评分）与 8 套 MIT `DESIGN.md` + Tailwind v3/v4 OKLCH 设计系统，支持编译 12 款全球 SIL OFL 1.1 可变字体（含中文/日文/韩文/阿拉伯文/拉丁文）与 SVG 徽标。支持零配置远程 Streamable HTTP 与纯 Python `stdio`，已上线官方 MCP Registry (`io.github.buckrosen/antislop-kit`)。
 
 ### 🖥️ 命令行与 Shell 交互
 
