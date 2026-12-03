@@ -813,6 +813,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [agentmail-toolkit/mcp](https://github.com/agentmail-to/agentmail-toolkit) | 用于即时创建收件箱以发送、接收和处理邮件的 MCP 服务器。专为 AI Agents 设计的邮件服务。 | 官方实现 (AgentMail) 🎖️, Python 开发 🐍, 邮件处理。                                       |
 | [aliasmail-space/aliasmail-mcp](https://github.com/aliasmail-space/aliasmail-mcp) | 通过 AliasMail 服务创建临时邮箱、读取邮件、提取验证码与确认链接，并提供邮件检查工具。 | 官方实现 (AliasMail) 🎖️, TypeScript 开发 📇, 本地 MCP + 云端 API 🏠☁️, 接入要求见项目文档。 |
 | [Atomic Mail](https://github.com/Atomic-Mail/atomic-mail-agentic) | 面向 AI 代理的邮件服务：代理可通过工作量证明自主注册收件箱（无需邮箱验证、域名或信用卡），支持自定义域名，基于开放的 JMAP 标准完整收发邮件。 | 官方实现 (Atomic Mail) 🎖️, TypeScript 开发 📇, 云服务 ☁️, JMAP 邮件收发（工作量证明注册）。 |
+| [Hinge MCP](https://github.com/f0rr0/hinge-mcp) | 在 Claude 中获取 Hinge 约会资料反馈，根据已有的对话和个人资料起草符合自己语气的回复，或回顾冷下来的聊天。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, 源码可查看（PolyForm Shield 1.0.0）, npm：`npx -y hinge-mcp`。 |
 | [Inbox Zero](https://github.com/elie222/inbox-zero) | Inbox Zero 官方集成，AI 个人邮件助手 (基于 Gmail，提供需回复/需跟进邮件识别等功能)。         | 官方实现 (Inbox Zero) 🎖️, Python 开发 🐍, 云服务 ☁️, 智能邮件管理。                       |
 | [gotoHuman](https://github.com/gotohuman/gotohuman-mcp-server)       | gotoHuman 官方集成，允许 AI 代理和自动化向人类发送请求以供批准。                              | 官方实现 (gotoHuman), TypeScript 开发, 人机协作审批。                                     |
 | [InditexTech/mcp-teams-server](https://github.com/InditexTech/mcp-teams-server) | 集成 Microsoft Teams 消息传递 (读/发/提及/列成员/线程) 的 MCP 服务器。              | 社区实现 (InditexTech), Python 开发 🐍, 云服务 ☁️, Microsoft Teams 集成。                  |
