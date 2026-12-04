@@ -1720,3 +1720,4 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 Copyright (c) 2025 云中江树
 
 ---
+- [AgentStack MCP](https://agents.techuis.nl/mcp) - Open developer registry for MCP servers and tools.
