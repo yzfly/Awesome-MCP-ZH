@@ -868,6 +868,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Sqwakie](https://github.com/alexcarney460-hue/walkie) | 团队 AI 编码代理的"对讲机"：不同机器上的 Claude Code 和 Codex 代理可通过 CLI 或 MCP 工具直接互发消息、提问与回复；另有共享看板（Kanban）项目和实时 Mission Control 仪表盘，显示谁在线、每个代理正在做什么、哪些在等人处理。 | 官方实现 (RC Studios) 🎖️, TypeScript 开发 📇, 本地运行 🏠, macOS (Apple Silicon) / Linux 🍎🐧, MCP 工具 `walkie_post`、`walkie_read`、`walkie_reply`、`walkie_ask`、`walkie_inbox` 等（实现见 `src/mcp/server.ts`）；守护进程点对点直连（基于 iroh 的 QUIC 打洞），无直连路径时由无法解密的中继转发加密流量，也可走 Tailscale；安装 `curl -fsSL https://sqwakie.si/install.sh \| sh`；FSL-1.1-ALv2（源码可见，未来转为 Apache-2.0）。 |
 
 ---
+| [EmailBench](https://emailbench.dev) | 事务型邮件 API（Resend/Postmark/SMTP2GO/Mailtrap/Brevo/MailerSend）的实时 IMAP 993 进箱率、P50 延迟与 50k/月价格基准测试。 | 官方实现 🎖️, 云端免鉴权远程 MCP ☁️ (`https://emailbench.dev/api/mcp`), 已收录官方 MCP Registry (`dev.emailbench/emailbench`)。 |
 
 ### 💰 金融与加密货币
 
