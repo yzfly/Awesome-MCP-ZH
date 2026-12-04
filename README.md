@@ -333,6 +333,12 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
     ![The One](https://the-zeroth.com/product/zh/matter-board-poster.webp)  
   - **Tips**：闭源，文档公开；用自己的 API Key 或 ChatGPT 登录不收费；支持 macOS 和 Windows，另有无界面的 Linux 服务器版。
 
+- **RailCall**
+  - **简介**：支持本地优先与按量路由的跨平台多模型 AI 工作台，内置具备工具清单哈希锁定的 MCP 客户端。
+  - **功能**：支持连接本地 stdio 与远程 HTTP/SSE MCP 服务器，在调用前对工具 schema 计算 SHA-256 指纹并拦截 `notifications/tools/list_changed` 动态篡改与描述注入；内置零权限隔离浏览器控制（含人工审批门禁）、Apple Silicon 本地模型零成本执行，以及每次调用的 Ed25519 签名费用回执。
+  - **链接**：[官网](https://railcall.ai) | [公开评测集与在线沙箱](https://huggingface.co/RailCall)
+  - **Tips**：桌面端与网页端应用（支持 macOS、Windows、Linux 与 Web）；本地模型与内置确定性工具免费使用，云端多模型按实际 token 计费。
+
 ## MCP 服务器精选列表
 
 模型上下文协议 (MCP) 服务器是赋予 AI 模型与外部工具、数据和系统交互能力的“工具箱”。以下是按不同应用场景精选的 MCP 服务器列表，按场景和质量（官方/参考 > 常用/成熟 > 社区/特定）排序，方便中文用户查找和使用。
