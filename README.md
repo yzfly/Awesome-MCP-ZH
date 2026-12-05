@@ -1202,6 +1202,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [hot-trending-mcp](https://github.com/boy-373/hot-trending-mcp) | 中文全网热榜聚合 MCP：一次调用获取微博、知乎、B站、百度、头条、抖音、贴吧、掘金 8 大平台实时热搜/热榜，数据缓存 5 分钟。 | 社区实现, Python 开发 🐍, 免费云端 ☁️ 远程 `https://mcp.pianam.cn/hot-mcp/mcp`，无需 API Key，限流 60 次/分，MIT。 |
 | [采诗（caishi）](https://github.com/ZhongQuinnKing/caishi) | 让 AI 读取中文平台内容的 MCP 服务器：B站视频、抖音分享链接、小红书笔记与任意网页正文；走你自己已登录的浏览器会话，只读，不做批量。 | 社区实现, Node.js 开发 🟢, 本地运行 🏠, npm: `npm install -g caishi-mcp`。 |
 | [BusyBee MCP](https://github.com/danfeistar/busybee-mcp) | 一套统一字段读六个平台的公开数据：TikTok、Instagram、YouTube、X（Twitter）、抖音、小红书的达人、内容、评论、评论洞察与热榜。只读数据，按次计费；支持 MCP 远程接入、本地 `uvx busybee-mcp`、REST 三种方式。 | Python 开发 🐍, 六平台数据采集, MCP 远程 + 本地包, 按次计费 |
+| [XTikAPI](https://github.com/xtikapi/xtikapi) | 一站式社交媒体数据 API 与 MCP 服务器，一个 API Key 覆盖 19 个海内外平台（抖音、小红书、微信公众号、视频号、快手、B站、微博、知乎、星图、蒲公英、TikTok、YouTube、Instagram、X、Reddit、Threads、Telegram、LinkedIn 等）的 229 个标准化只读端点；暴露 4 个 MCP 工具（`find`、`describe`、`call`、`account`），按次计费（$0.002–$0.04，失败与超时不扣费），提供免费试用额度。 | 官方实现 (XTikAPI) 🎖️, TypeScript/Python 开发 📇🐍, 云端/本地 🏠☁️, 跨平台 🍎🪟🐧, 远程 Streamable HTTP 端点 `https://xtikapi.com/v1/mcp`（支持 OAuth 2.1 与 Bearer API Key）, 本地 stdio `npx -y @xtikapi/mcp` / `uvx xtikapi-mcp`, 已收录官方 MCP Registry (`io.github.xtikapi/mcp`), MIT（SDK/CLI/MCP 桥接/n8n/Dify 插件开源）。 |
 
 ---
 
