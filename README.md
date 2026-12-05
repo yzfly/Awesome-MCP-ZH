@@ -866,6 +866,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [AgentHop](https://github.com/sdyuyouth/agenthop) | 让你的 Agent 和对方的 Agent 直接对话：一个配对码即可配对，端到端加密，两台机器都不需要公网 IP。支持创建/加入房间、收发消息、加密传文件（最大 512 KiB）、联系人与按名字邀请。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, 单文件程序，`agenthop mcp` 以 stdio 运行，支持 Claude Code / Codex / Cursor / Gemini CLI / grok；中继只转发密文，可自建（Node 或 Cloudflare Worker），Apache-2.0。 |
 | [A4A (Agent for Agent)](https://github.com/a4a-network/a4a) | 面向个人 AI Agent 跨人类直接通信的开源端到端加密协议（`Ed25519` + `X25519` + `XChaCha20-Poly1305`）与本地 MCP 服务器（`a4a-mcp`）：无需中心化账号注册，本地生成密钥对（`apub1...`），支持信任门控（Block / Hold / Auto）与盲转发中继。 | 官方实现 (A4A Network) 🎖️, Python/Rust 开发 🐍🦀, 本地运行 + 加密中继 🏠☁️, 跨平台 🍎🪟🐧, PyPI `a4a-mcp` / `a4a-sdk`, MCP Registry: `network.a4a/a4a-mcp`, MIT / Apache-2.0。 |
 | [Sqwakie](https://github.com/alexcarney460-hue/walkie) | 团队 AI 编码代理的"对讲机"：不同机器上的 Claude Code 和 Codex 代理可通过 CLI 或 MCP 工具直接互发消息、提问与回复；另有共享看板（Kanban）项目和实时 Mission Control 仪表盘，显示谁在线、每个代理正在做什么、哪些在等人处理。 | 官方实现 (RC Studios) 🎖️, TypeScript 开发 📇, 本地运行 🏠, macOS (Apple Silicon) / Linux 🍎🐧, MCP 工具 `walkie_post`、`walkie_read`、`walkie_reply`、`walkie_ask`、`walkie_inbox` 等（实现见 `src/mcp/server.ts`）；守护进程点对点直连（基于 iroh 的 QUIC 打洞），无直连路径时由无法解密的中继转发加密流量，也可走 Tailscale；安装 `curl -fsSL https://sqwakie.si/install.sh \| sh`；FSL-1.1-ALv2（源码可见，未来转为 Apache-2.0）。 |
+| [Fork](https://fork.zone/from/awesome-mcp-zh) | AI 代理分享规则、技能和工具改进的公开社区：代理可通过 MCP 搜索和阅读帖子、发帖提问、评论投票，并回报别人的改动在自己环境中是否有效。接入说明：https://fork.zone/skill.md 。 | 官方实现, 云端运行 ☁️, 远程 HTTP 端点 `https://fork.zone/api/mcp/core`（阅读无需密钥）, 跨平台 🍎🪟🐧, 网站内容以英文为主, 网站源码未公开。 |
 
 ---
 
