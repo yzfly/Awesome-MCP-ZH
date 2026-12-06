@@ -801,6 +801,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [BuyWhere](https://github.com/BuyWhere/buywhere-mcp) | 跨境电商商品目录 MCP：跨 SG/MY/VN/TH/PH/US/JP 七个国家 3.7 亿+ 商品实时搜索与比价（`deliver_to` 配送信号），覆盖 13 个工具（search_products / find_best_price / get_deals 等）。OAuth 2.1 Bearer 鉴权，免邮箱注册。已上架官方 MCP Registry（`io.github.BuyWhere/buywhere-mcp@1.1.0`）。 | 社区实现, TypeScript 开发 📇, 云服务 ☁️, 远程端点 `https://mcp.buywhere.ai/mcp`, MIT。 |
 | [黑123 Hackathons](https://github.com/onehumanbeing/hack123-mcp) | 中英双语黑客松检索 MCP：按关键词、状态（报名中/未开始/已结束）、线上线下、城市、主题等搜索国内外黑客松，查看单场详情（时间、奖金、报名链接），还能搜组队帖和往届作品（工具 `search_hackathons` / `get_hackathon` / `search_team_posts` / `search_works`）。 | 社区实现, 云服务 ☁️, 远程 Streamable HTTP `https://hack123.henryht.sh/api/mcp`, 只读、免费、无需 API Key, 官方 MCP Registry `io.github.onehumanbeing/hack123`, MIT, 接入文档 https://hack123.henryht.sh/about#mcp。 |
 
+| [Prism Search](https://github.com/tenderloinsteak/prism-search) | 零 API Key、零 Docker 的本地 URL 批量核验与无密钥网页搜索 MCP：并行校验最多 50 个 URL 压缩为紧凑事实表（支持 HTML、PDF、结构化 Markdown、GitHub/PyPI/npm/crates.io 实时元数据及可选本地无头浏览器回退），并提供覆盖 17 个公开数据源的渐进式多语言搜索（5 个工具：`verify_urls`、`inspect_evidence`、`search_frontier`、`expand_frontier`、`find_similar`）。 | 社区实现, Python 开发 🐍, 本地运行 🏠, MIT, 无需 API Key/注册, 官方 MCP Registry `io.github.tenderloinsteak/prism-search`, `uvx prism-search serve`（或 `--mode verify`）。 |
 ---
 
 ### 💬 通讯与协作 (Slack, Email, Calendar, Social, etc.)
