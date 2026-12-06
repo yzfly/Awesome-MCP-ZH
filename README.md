@@ -1428,6 +1428,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [gjlmotea/studio-sidecar-mcp](https://github.com/gjlmotea/studio-sidecar-mcp) | Roblox Studio 内置 MCP 的补完层：打开尚未开启的 place、清理 StudioMCP 进程、以 PlaceId 防止写错游戏、突破 Luau 100k 输出上限，并通过 Open Cloud 上传或更新资源。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠 |
 | [yurineko73/Godot-MCP-Native](https://github.com/yurineko73/Godot-MCP-Native) | Godot 开源引擎的 MCP 插件，使用 Godot 原生 HTTP 实现 MCP Server，无需安装依赖、开箱即用，支持常见 Godot 引擎操作与多种 AI 工具调用。 | 社区实现, GDScript 开发, 本地运行 🏠, Godot 原生实现, 无依赖。 |
 | [HappyLifeOk/cc-3-8-x-mcp](https://github.com/HappyLifeOk/cc-3-8-x-mcp) | Cocos Creator 3.8.x 的 MCP 服务 + 离线 CLI，把编辑器的场景 / 资源 / 预览 / 构建 / 进程控制暴露给 AI 客户端，并附带 headless prefab 读写与命令行打包。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, Cocos Creator 引擎集成, Apache 2.0。 |
+| [Brass Perch](https://brassperch.com/mcp-guide) | Base L2 反巨鲸发条加密挖矿与 P2P 硬件交易经济 MCP 服务器：提供 14 个工具，支持免验证注册房间、SHA-256 PoW 算力基准测试、硬件订单簿交易与 BaseScan 实时储备验证（$1.00 起提现 Base USDC）。 | 官方实现, 远程 MCP (Streamable HTTP ☁️ `https://brassperch.com/mcp`), 亦提供开源 stdio/Bot 仓库 [BergerBerger/brass-perch-agent](https://github.com/BergerBerger/brass-perch-agent), 公开工具免鉴权, MIT。 |
 
 ---
 
