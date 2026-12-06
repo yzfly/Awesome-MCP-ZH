@@ -1677,6 +1677,8 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 #### 2. 更多MCP编程资源
 
+- [XYUtil《AI Agent 图解指南（含 MCP 协议与工具调用可视化）》](https://www.xyutil.com/ai-agent-guide/zh/) 免费免登录的交互式中文图解教程，涵盖模型角色、上下文压缩模拟、提示缓存、Tool Calling、MCP 发现与消息配对、Skills、Agent 执行循环与多 Agent 协作，提供中英双语版本（[English](https://www.xyutil.com/ai-agent-guide/en/)）。
+
 - [Model Context Protocol(MCP) 编程极速入门](http://github.com/liaokongVFX/MCP-Chinese-Getting-Started-Guide)
 - [ybak/ai-tutorial《MCP:跨框架工具接入协议》](https://github.com/ybak/ai-tutorial/tree/main/books/mcp) 本机实测的中文 MCP 教程，4 篇 12 章，从核心协议到中台规模化；在线阅读 https://ybak.github.io/ai-tutorial/mcp/ 。同一仓库还有 AgentScope Java、RAGFlow、LiteLLM 等其他实战教程。
 - [modelcontextprotocol/python-sdk](https://github.com/modelcontextprotocol/python-sdk) MCP 官方 Python SDK，用于构建 MCP 服务器与客户端，提供标准协议实现、工具/资源/提示词定义等完整能力。
