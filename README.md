@@ -1720,3 +1720,4 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 Copyright (c) 2025 云中江树
 
 ---
+| [WireDag](https://github.com/zhiyuanvision-lang/WireDag) | 面向研发与算法实验的可视化多语言试验流 DAG（SQL/Python/C++/Rust/Go/TS/Shell）：基于 Apache Arrow 零拷贝与内容寻址缓存实现秒级增量重跑与 1 秒单步 A/B 回放，并内置 4 层特征穿越、同实体泄露与跨语言溢出体检。 | 官方实现 🎖️, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, stdio + 编辑器/浏览器画布, 13 个工具, 官方 MCP Registry `io.github.zhiyuanvision-lang/wiredag`, `npx -y wiredag-mcp@latest mcp` |
