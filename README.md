@@ -998,6 +998,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 ### 📊 数据分析、处理与可视化
 
+- [redash-mcp-pilot](https://github.com/iflytek/redash-mcp-pilot) - 让 AI 智能体操作 Redash：40 个工具，涵盖查询、SQL 安全防护、可视化、看板、原位 widget 编辑、回收站恢复。Apache-2.0。
 *(让 AI 能够处理表格数据、生成图表、进行数据探索等)*
 
 | 名称                                                                 | 中文介绍                                                                                                 | 备注                                                                                                         |
