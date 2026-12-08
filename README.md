@@ -1633,6 +1633,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - [MCP 快速入门](https://glama.ai/blog/2024-11-25-model-context-protocol-quickstart)  
   - [Claude Desktop 用 SQLite](https://youtu.be/wxCCzo9dGj0)  
   - [MCP Explained](https://mcp-explained.com)（交互式动画讲解 MCP：逐条展示客户端、服务器与模型之间的每条 JSON-RPC 消息，可对比各版本规范的变化，并逐步演示常见 MCP 攻击；英文，免费免注册）  
+  - [Tool Dock MCP Config Generator](https://tooldockbox.com/tool/mcp-config-generator/)（纯前端零上传的 `mcp.json` 可视化配置生成器，自动适配 Claude Desktop / Cursor / Claude Code / Windsurf 的 `"mcpServers"` 与 VS Code 的 `"servers"` 结构，内置常见 stdio 与远程 HTTP Server 预设；英文，免费离线可用）  
 
 - **MCP分析资料**  
   - [a16z 深度解读MCP](https://a16z.com/a-deep-dive-into-mcp-and-the-future-of-ai-tooling/)
