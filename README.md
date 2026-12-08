@@ -1,3 +1,4 @@
+| [BankRelay](https://bankrelay.io/?utm_source=awesome_mcp_zh&utm_medium=github&utm_campaign=first10_v1) ([GitHub](https://github.com/bankrelay/bankrelay-mcp-sandbox)) | 欧洲开放银行只读 MCP 服务器与本地沙盒，让 AI 代理安全查询 2,500+ 家欧洲/英国银行账户余额、交易流水与现金流分析。 | 开源沙盒 / 托管服务 |
 # Awesome-MCP-ZH
 
 ![](https://files.mdnice.com/user/43439/48b72eef-4bca-4d2b-86e3-0055a1036ea7.jpg)
