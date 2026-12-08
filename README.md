@@ -734,6 +734,9 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 | 名称                                                                 | 中文介绍                                                                                           | 备注                                                                                        |
 | :------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------ |
+| [披沙 pisha](https://github.com/tanbopiao/pisha) | 轻量网络检索 MCP 服务器与 CLI：联网搜索、网页正文抓取、爬站与站点结构发现，单文件纯标准库零依赖，代理 Tavily API。 | 社区实现, Python 开发 🐍, 本地运行 🏠, MIT, 官方 MCP Registry `io.github.tanbopiao/pisha`, `pip install pisha`。 |
+| [爬罗剔抉 pialuo](https://github.com/tanbopiao/pialuo) | 轻量化网页抓取与结构化提取 MCP：公开网页正文转 Markdown、按 CSS 规则提取结构化数据，适合给 LLM 喂网页内容。 | 社区实现, Python 开发 🐍, 本地运行 🏠, MIT, 官方 MCP Registry `io.github.tanbopiao/pialuo`, `pip install pialuo`。 |
+| [探赜 tanze](https://github.com/tanbopiao/tanze) | 轻量深研算子 MCP：对公开可查的事实题做「规划→检索→抓取→成稿」深度研究，产出带来源编号的 Markdown 报告。 | 社区实现, Python 开发 🐍, 本地运行 🏠, MIT, 官方 MCP Registry `io.github.tanbopiao/tanze`, `pip install tanze`。 |
 | [Secret MCP](https://github.com/yyeongjin/secret_mcp) | 搜索近期 GDWEB 设计参考，并通过 MCP Sampling 将每个结果转换为可直接用于实现的设计规格。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, 官方 MCP Registry `io.github.yyeongjin/secret-mcp`, `npx -y secret-design-mcp`。 |
 | [AdMapix](https://github.com/fly0pants/admapix) | 广告创意检索 MCP：按关键词、平台、国家、语言和日期搜索全球广告素材并返回结构化数据，适合竞品广告研究与市场分析（工具 `search_creatives`）。 | 社区实现, Python 开发 🐍, 本地运行 🏠, `pip install admapix-mcp`, 需 AdMapix API Key。 |
 | [Alibaba Cloud OpenSearch](https://github.com/aliyun/alibabacloud-opensearch-mcp-server) | 阿里云 OpenSearch 官方集成，AI 代理通过标准化接口与 OpenSearch 交互的工具。                      | 官方实现 (Alibaba Cloud) 🎖️, 阿里云搜索服务。                                              |
