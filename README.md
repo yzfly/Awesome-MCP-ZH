@@ -1575,6 +1575,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Ghost Beacon](https://github.com/moecanales/agent-oracle-beacon) | Node.js MCP 工具集，提供 DNS/TLS/HTTP 健康检查、Agent 发现清单探测，以及 GitHub issue 上下文整理等工具。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, MIT, `npx -y github:moecanales/agent-oracle-beacon`。 |
 | [OpenAny](https://openany.si) | 面向 Agent 的模型与 API 聚合市场：用一个 API Key 调用其接入的 AI 模型和第三方 API，预充值、按调用计费。 | 官方实现 🎖️, Go 开发 🏎️, 云服务 ☁️, 远程端点 `https://mcp.openany.si/mcp`（Streamable HTTP）, Bearer API Key, 源码 [openany-mcp](https://github.com/openanysi/openany-mcp), MIT |
 | [ev-diagnosis-mcp](https://github.com/1ouxilisi/ev-diagnosis-mcp) | 新能源汽车维修诊断：故障码查询、结构化诊断结论（原因按概率排序 / 检查顺序先不花钱后花钱 / 报价分档）、190 条中文实战维修经验、44 条车型通病映射。896 条标准 DTC 取自 ModelScope 公开数据集。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, MIT, 零依赖、纯本地数据、不联网。 |
+| [A2A Paid Gateway (IntelliCore)](https://a2a.intelliliving.kr) | 托管型 MCP / A2A 网关：把网页法务披露检查、支付网关配置扫描、多语言文档渲染三项技能按调用计费，预充值额度用尽时返回 402 并给出充值入口，不会自动扣款。 | 官方实现 (Intelli living) 🎖️, 云服务 ☁️, 远程端点 `https://a2a.intelliliving.kr/mcp`（Streamable HTTP）与 A2A JSON-RPC `/a2a`, Bearer 预付费密钥, 每日 25 免费试用量（无需信用卡）, 单次调用 5 额度, 源码 [intellicore-a2a-mcp](https://github.com/295rdptvsm-netizen/intellicore-a2a-mcp) MIT |
 
 ---
 
