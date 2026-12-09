@@ -468,6 +468,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Roundtable](https://github.com/yylo-dev/roundtable) | 统一AI编程助手的零配置MCP服务器，专为自主代理开发设计，简化多AI工具集成工作流程。 | 社区实现 🌟, Python 开发 🐍, 本地/云端部署 🏠☁️, pip install roundtable-ai |
 | [alicelabs-llc/MARKETNOW](https://github.com/alicelabs-llc/MARKETNOW) | 为 AI 代理提供信任卡验签、信任评分和工具指纹漂移检测，支持在工具调用前执行信任检查。 | 社区实现, JavaScript 开发 📇, 本地/云端 🏠☁️, MIT, `npx -y marketnow-mcp`, 可用 Docker 部署。 |
 | [Semgrep](https://github.com/semgrep/mcp)                            | 让 AI 代理使用 Semgrep 进行代码安全扫描。 (Semgrep 官方)                           | 官方实现 (Semgrep) 🎖️, TypeScript 开发 📇, 代码安全扫描 ☁️. |
+| [x402.fored.id](https://x402.fored.id/) | 89+ 按次付费（Base USDC x402）与免费示例安全审计 API（173 个 MCP 工具），覆盖 TLS/DNSSEC、HTTP 安全头、CSP/CORS、JWT、OpenAPI、Dockerfile/K8s/Terraform 及 Web3 合约审计。 | 社区精选, 远程 Streamable HTTP MCP (`https://x402.fored.id/mcp`), 无需 API Key |
 | [ZenML](https://github.com/zenml-io/mcp-zenml)                       | 与 ZenML MLOps/LLMOps 平台交互，管理机器学习流程。 (ZenML 官方)                   | 官方实现 (ZenML) 🎖️, Python 开发 🐍, 本地/云端 🏠☁️, MLOps 流程管理。               |
 | [vivekVells/mcp-pandoc](https://github.com/vivekVells/mcp-pandoc)    | 使用 Pandoc 进行无缝文档格式转换（Markdown, HTML, PDF, DOCX, CSV 等）。            | 社区实现, Python 开发 🐍, 本地运行 🏠, 文档格式转换。                                |
 | [oraios/serena](https://github.com/oraios/serena)                    | 功能齐全的编码代理，依赖于使用语言服务器的符号化代码操作。                        | 社区实现, Python 开发 🐍, 本地运行 🏠, 编码代理。                                    |
