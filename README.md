@@ -589,6 +589,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Forward-Future/DeployBot](https://github.com/Forward-Future/DeployBot) | 面向 Codex、Claude Code、Cursor 及任意 MCP 客户端的 agent 托管式 GitHub 合并队列。代理可准备并评审 PR，最终合并决定权仍归用户；权限存于 GitHub 标签与认证评论，支持突发冻结、串行合并、累积集成 PR 与失败后暂停。 | 社区实现, Python 开发 🐍, 云服务 ☁️, GitHub 合并队列 (MCP), MIT。 |
 | [Code Relay](https://github.com/zarcherlot/code-relay) | 面向编码代理的跨机器验证 MCP：通过分支绑定的 Runbook 在目标环境执行检查，并返回可审计的验证回执。 | 社区实现, Go 开发 🏎️, 本地运行 🏠, 支持 Codex、Claude Code、Cursor 和 VS Code。 |
 | [ghcardhq/ghcard](https://github.com/ghcardhq/ghcard) | GitHubCard 官方 MCP 服务器：为 GitHub 用户或仓库生成可嵌入 README、链接预览的卡片图片（SVG/PNG），可列出模板与配色、管理已创建的卡片；本地模式可直接把卡片写入 README。 | 官方实现 (GitHubCard) 🎖️, TypeScript 开发 📇, 云端/本地 🏠☁️, 远程端点 `https://githubcard.com/mcp` 或本地 `npx -y @ghcardhq/ghcard mcp`, 创建卡片需 `GHCARD_API_KEY`, MIT 开源。 |
+| [GitBills](https://github.com/fitzss/gitbills) | 零依赖 GitHub PR 安全预检与执行证明工具（CLI、GitHub Action、本地 stdio 与远程 Streamable HTTP MCP）：提供 14 项静态安全规则 X-Ray、`AGENTS.md` 策略校验、无网络 `bwrap` 隔离下的基线失败/修改通过（fail-before / pass-after）回归测试证明，以及公开 PR 只读审计（拒绝私有仓库）。 | 官方实现 🎖️, JavaScript / Python 开发 📇🐍, 云端/本地 🏠☁️, 远程端点 `https://gitbills.com/mcp` 或本地 `npx --yes gitbills@0.11.2 mcp` / `uvx --from gitbills==0.11.2 gitbills mcp`, 20 工具, MIT。 |
 
 ---
 
