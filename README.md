@@ -414,6 +414,8 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 ### 💻 开发与代码执行
 
+- **[OLEG x402 Security & DevTools](https://x402.fored.id)** - 远程 Streamable HTTP MCP 服务器（`https://x402.fored.id/mcp`），提供 250+ 个实时安全与开发审计工具（DNS/TLS、HTTP 安全头、OpenAPI、Dockerfile、Solidity、供应链 CVE 审计），支持免费示例预览和 Base USDC x402 按次付费。
+
 *(让 AI 能够运行代码、分析代码库、与开发工具集成等)*
 
 | 名称                                                                 | 中文介绍                                                                              | 备注                                                                                 |
