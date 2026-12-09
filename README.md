@@ -1696,6 +1696,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 - [langchain-ai/langchain-mcp-adapters](https://github.com/langchain-ai/langchain-mcp-adapters) 官方适配器，将 MCP 工具无缝接入 LangChain / LangGraph Agent。
 - [xmcp](https://github.com/basementstudio/xmcp) 免费、MIT 开源的 TypeScript MCP 服务器框架，支持基于文件的工具、资源与提示词发现、热重载、中间件和现有应用适配器；提供[文档与示例](https://xmcp.dev/docs)。
 - [LeanMeanCleanApps/CleanModelContextProtocol](https://github.com/LeanMeanCleanApps/CleanModelContextProtocol) 基于官方 C# SDK 的 .NET 10 MCP 服务器 `dotnet new` 模板，支持 Streamable HTTP，采用整洁架构，内置工具、资源、提示词、OpenTelemetry、可选 OAuth 与集成测试。
+- [tunansong06-png/mcpdiet](https://github.com/tunansong06-png/mcpdiet) 纯本地、零遥测的 MCP 上下文膨胀分析、硬编码密钥审计与跨客户端配置转换工具，支持 Claude Code、Cursor、VS Code、Codex TOML 与 Windsurf；提供免费[在线工作台](https://mcpdiet-239.pages.dev)。
 
 ---
 
