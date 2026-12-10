@@ -598,6 +598,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 | 名称                                                                 | 中文介绍                                                                                              | 备注                                                                                                       |
 | :------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------------------------------- |
+| [SchemaDock](https://github.com/zhiyuanvision-lang/SchemaDock) | 本机解析 SQL、Prisma 和 Drizzle，画出 ER 图，给迁移打风险分，并在 SQLite 事务里试跑。 | 官方实现 🎖️, TypeScript 开发 📇, 本地运行 🏠, 无需 API Key, `npx -y schemadock-mcp@latest mcp`。 |
 | [Alibaba Cloud AnalyticDB for MySQL](https://github.com/aliyun/alibabacloud-adb-mysql-mcp-server) | 阿里云 AnalyticDB for MySQL 官方集成，连接 AnalyticDB for MySQL 集群进行数据库元数据查询和数据分析。 | 官方实现 (Alibaba Cloud) 🎖️, 阿里云数据库服务。                                                          |
 | [mongodb-js/mongodb-mcp-server](https://github.com/mongodb-js/mongodb-mcp-server) | MongoDB 官方 MCP 服务器，连接 MongoDB 数据库与 Atlas 集群，支持查询、聚合、索引管理与集群运维。 | 官方实现 (MongoDB) 🎖️, TypeScript 开发 📇, 本地/云端 🏠☁️, MongoDB 数据库管理。 |
 | [redis/mcp-redis](https://github.com/redis/mcp-redis) | Redis 官方 MCP 服务器，为智能体应用提供自然语言接口，高效管理和搜索 Redis 中的数据。 | 官方实现 (Redis) 🎖️, Python 开发 🐍, 本地/云端 🏠☁️, Redis 数据管理与检索。 |
