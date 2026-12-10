@@ -566,7 +566,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [ClawTouch MCP](https://github.com/tinqiao-oss/clawtouch-mcp) | 通过外接 USB HID 硬件（树莓派 Pico 2，固件开源）驱动真实鼠标键盘：移动、点击、拖拽、输入、组合键、滚动；另有窗口枚举与按窗口裁剪的截图。被控机不需要安装任何软件；`--mock` 模式可无硬件试用。 | 社区实现, Python 开发 🐍, 本地运行 🏠, 需外接 HID 硬件, 跨平台 🪟🍎🐧（窗口相关功能以 Windows 最完整）。 |
 | [Sidehand](https://github.com/Blue-B/sidehand) | 让 AI Agent 在用户当前窗口后面读取和操作 Windows 应用：通过 UI Automation 把每个控件读成一行短文本，输入、点击、选择都不移动鼠标、不抢键盘和前台；自绘界面的应用用 Windows 自带 OCR 读取；多个 Agent 可同时操作不同应用。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, 仅 Windows 🪟, 源码公开（PolyForm Shield 1.0.0，非 OSI 开源许可）；`npx -y sidehand mcp` |
 | [Poki](https://github.com/JosssphZhou/poki) | 让 AI Agent 像人一样操作真实 iPhone：本地 MCP Server 与 Agent，无需越狱和额外硬件，可查看屏幕、点击、输入与滑动。 | 社区实现, Swift 开发, 本地运行 🏠, macOS + iPhone 🍎, AGPL-3.0。 |
-| [Gemini Local Master Hub](https://github.com/441777523/gemini-local-master-hub) | 跨平台全能本地 MCP 中枢（v1.7.0 · 48 个工具）：支持零域名 Tailscale Funnel / Cloudflare Tunnel、SecretPath 一键换锁 / OAuth 2.1 + PIN、Secret Shield 脱敏、本地 Studio 控制台（`:28791`）、模糊容错改码与回执、用户自选多智能体派活（`dispatch_agent`）、双栈浏览器与 Windows 桌面 GUI/WinRT OCR。 | 社区实现, Node.js 开发 📇, 本地 stdio & Streamable HTTP 🏠, 跨平台 🪟🍎🐧（GUI/OCR 需 Windows）, AGPL-3.0；`npx -y gemini-local-master-hub --stdio` |
+| [Gemini Local Master Hub](https://github.com/441777523/gemini-local-master-hub) | 跨平台本地全能开发与自动化中枢（v2.0.1 · 53 工具 / 9 大分组）：专为 Gemini（网页/桌面/手机）打造，同时兼容 Meta Muse、Today、Manus Cue、Claude、ChatGPT 与 Open WebUI；支持多步连跑（`run_pipeline`）、持久 UTF-8 终端（`terminal_session`）、验错自动回滚 + 检查点、内建 OpenAPI 3.1、多端防抢锁与按端分标签页、本地 P95 Studio 控制台（`:28791`）、多 AI 派活、外部 MCP 聚合及离线 OCR / 桌面控制。 | 社区实现, Node.js 开发 📇, 本地 stdio / Streamable HTTP / OpenAPI 3.1 🏠, 跨平台 🪟🍎🐧（GUI 需 Windows）, AGPL-3.0；`npx -y gemini-local-master-hub --stdio` |
 
 ---
 
