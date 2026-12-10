@@ -1037,6 +1037,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Skald](https://github.com/spcaeo/skald) | Skald 官方 MCP 服务器：基于服务器访问日志（nginx / Apache / Caddy）的网站分析，让 AI 用自然语言查询访问量、热门页面、时段对比，以及 ChatGPT 等 AI 助手、搜索爬虫和扫描器分别抓取了哪些页面；数据不完整的日期会被标明，而不是计为 0。 | 官方实现 (Skald) 🎖️, Python 开发 🐍, 自托管本地运行 🏠, 29 个工具（大部分只读）, Streamable HTTP + stdio, API Key, Elastic License 2.0 (source-available), [接入文档](https://github.com/spcaeo/skald/blob/main/docs/MCP.md)。 |
 
 ---
+| [ChiroFlow Clinic Growth](https://github.com/iamdannyveiga/chiroflow-clinic-growth-mcp) | 免费免认证的远程 Streamable HTTP MCP 服务器（`https://chiroflow.ai/api/mcp`），提供诊所 AI 搜索可见度检测、营销基准数据、Google 评价增长测算与获客 ROI 模型等 4 个只读工具。 | 官方实现 🎖️, 远程云端 ☁️, Streamable HTTP, 免认证。 |
 
 ### 🛠️ 效率工具与集成 (Office, Project Management, Notes, etc.)
 
