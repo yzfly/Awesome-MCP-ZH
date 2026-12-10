@@ -1452,6 +1452,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [yuna0x0/anilist-mcp](https://github.com/yuna0x0/anilist-mcp)          | 集成 AniList API 的 MCP 服务器，用于动漫和漫画信息。                                                  | 社区实现, TypeScript 开发 📇, 云服务 ☁️, 动漫/漫画信息 (AniList)。                           |
 | [Aseprite AI Artist](https://github.com/with-pebbly/aseprite-ai-artist) | 让编码 Agent 直接在你已打开的 Aseprite 窗口里逐像素绘制像素画和动画，每一步都可用 Ctrl+Z 撤销；提供 MCP Server 与配套 Skills。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, 需本机安装 Aseprite。 |
 | [Awwwards MCP](https://github.com/INSANE0777/Awwwards-mcp) | 为 AI 编码 Agent 提供来自 Awwwards 获奖网站的设计灵感：按风格、行业、配色等检索案例并返回截图与元信息，供前端设计参考。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y awwwards-mcp`。 |
+| [Library of Alexandria](https://github.com/ltvspot/library-of-alexandria-mcp) | Library of Alexandria：20 万+ 部经典图书，可阅读也可收听，支持 25 种语言，每本书都有免费试读和免费试用。远程 MCP 服务，无需密钥。 | 官方实现, 云服务 ☁️, MIT, 无需 API Key，远程 Streamable HTTP 端点 `https://mcp.libraryofalexandria.com/mcp`。 |
 
 ---
 
