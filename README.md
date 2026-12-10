@@ -1428,9 +1428,9 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [gjlmotea/studio-sidecar-mcp](https://github.com/gjlmotea/studio-sidecar-mcp) | Roblox Studio 内置 MCP 的补完层：打开尚未开启的 place、清理 StudioMCP 进程、以 PlaceId 防止写错游戏、突破 Luau 100k 输出上限，并通过 Open Cloud 上传或更新资源。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠 |
 | [yurineko73/Godot-MCP-Native](https://github.com/yurineko73/Godot-MCP-Native) | Godot 开源引擎的 MCP 插件，使用 Godot 原生 HTTP 实现 MCP Server，无需安装依赖、开箱即用，支持常见 Godot 引擎操作与多种 AI 工具调用。 | 社区实现, GDScript 开发, 本地运行 🏠, Godot 原生实现, 无依赖。 |
 | [HappyLifeOk/cc-3-8-x-mcp](https://github.com/HappyLifeOk/cc-3-8-x-mcp) | Cocos Creator 3.8.x 的 MCP 服务 + 离线 CLI，把编辑器的场景 / 资源 / 预览 / 构建 / 进程控制暴露给 AI 客户端，并附带 headless prefab 读写与命令行打包。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, Cocos Creator 引擎集成, Apache 2.0。 |
+| [Keeno-Corp/paprika3d](https://github.com/Keeno-Corp/paprika3d) | 面向 Three.js、React Three Fiber 与 WebGL 游戏及 3D 页面的 MCP 服务器与 Claude Code 插件：在暂停且可复现时钟的无头 Chrome 中打开场景、截图并检查可见/缺失网格、按帧精确输入试玩、分析帧率与 Draw Call 性能、检索 57,000+ CC0/CC BY 3D 模型与 PBR 贴图，并一键发布预览链接（[文档](https://paprika3d.com/docs)）。 | 官方实现 🎖️, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, Apache-2.0, `npx -y paprika3d serve`。 |
 
 ---
-
 ### 🏛️ 艺术与文化
 
 *(让 AI 能够访问艺术收藏、文化遗产、博物馆数据库等)*
