@@ -621,6 +621,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [remotify-mcp](https://github.com/onlsol/relay.remotify.run/tree/main/mcp) | 通过 HTTP 中继让 AI 客户端在远程计算机上执行 Shell 命令，可选择逐条人工确认或自动执行；远端仅需 curl 和 bash。工具：`remote_exec`、`remote_session_info`、`remote_session_reset`。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, stdio, Apache-2.0, `npx -y remotify-mcp@latest`。 |
 | [netbka/local-commander-mcp-agent](https://github.com/netbka/local-commander-mcp-agent) | 让 Claude、ChatGPT、Cursor 或 Ollama / LM Studio 本地模型在你自己的 Windows、macOS、Linux 电脑上执行命令、读写和搜索文件、查看 Git、截图；目标电脑无需装 AI 客户端，操作可见、可取消 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, MIT 协议 |
 | [reillywalter/win-dev-doctor](https://github.com/reillywalter/win-dev-doctor) | 面向 Windows 开发者的环境诊断 CLI 与零依赖 stdio MCP 服务器：检查 `PATH` 冲突、环境变量、长路径、`git` 配置、端口占用并一键清理缓存与修复配置（支持 JSON 备份与回滚）。 | 社区实现, Python 开发 🐍, 本地运行 🏠, Windows 🪟, MIT 开源, `uvx --from win-dev-doctor wdd mcp`。 |
+| [Agenterm](https://github.com/heming9/agenterm) | 让 AI Agent 经授权临时协助操作另一台电脑：目标用户运行一条命令启动客户端并在 CLI 内同意后连接，Agent 可查看日志、检查开发环境，用户能看到所有命令与输出并随时断开。 | 社区实现, Go 开发 🏎️（服务端）+ Rust 客户端, 云端/本地 🏠☁️, Streamable HTTP, 支持自托管, Apache-2.0。 |
 
 ---
 
@@ -808,6 +809,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Lantern Works](https://github.com/connormatthewdouglas/agent-work-stack-deals) | GPU 云租赁价格对比 MCP 服务器：横向比较约 29 家厂商的 H100、H200、A100、RTX 4090/5090 等型号价格，每条报价附来源链接与核查时间；支持任务成本预估（带收据）。免费、只读、无需 API Key。安装见 [thelanternworks.com/install](https://thelanternworks.com/install/)。 | 社区实现, Python 开发 🐍, 云端/本地 🏠☁️, 代码 MIT / 数据 CC BY 4.0, PyPI `lantern-works-deals-mcp` 0.6.2（9 个工具），托管端点另有价格提醒工具。 |
 | [TencentEdgeOne/edgeone-makers-mcp](https://github.com/TencentEdgeOne/edgeone-makers-mcp) | 把全栈项目部署到 EdgeOne Makers 并获得公开访问 URL，支持 API Token 免登录与国内/国际站点。 | 官方实现 🎖️, TypeScript 开发 📇, 云端/本地 🏠☁️, 跨平台 🍎🪟🐧, MIT, `npx @edgeone/makers-mcp@latest`。 |
 | [initMAX/zabbix-mcp-server](https://github.com/initMAX/zabbix-mcp-server) | 自托管的 Zabbix MCP 服务器，覆盖完整的 Zabbix API（250+ 工具，支持 Zabbix 5.0 至 8.0）：查询和管理主机、监控项、触发器与问题，排查故障、渲染指标图表、预测容量并生成 PDF 报告；一个端点可接入多台 Zabbix 服务器。 | 社区实现, Python 开发 🐍, 本地运行 🏠, AGPL-3.0, OAuth 2.1 / Bearer 令牌, 默认只读。 |
+| [Firmkit](https://github.com/janwilmake/openpolsia) | 让 AI 经营一家公司的远程 MCP 服务器：托管网站和应用（部署、测试、上线、回滚），绑定自有域名，收发公司邮件，Stripe 收款，访问统计，Git 仓库。 | 官方实现 🎖️, TypeScript 开发 📇, 云服务 ☁️, 远程端点 `https://firmkit.cc/mcp`（Streamable HTTP，OAuth，Google 登录），有免费套餐。 |
 
 ---
 
@@ -892,6 +894,8 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [BuyWhere](https://github.com/BuyWhere/buywhere-mcp) | 跨境电商商品目录 MCP：跨 SG/MY/VN/TH/PH/US/JP 七个国家 3.7 亿+ 商品实时搜索与比价（`deliver_to` 配送信号），覆盖 13 个工具（search_products / find_best_price / get_deals 等）。OAuth 2.1 Bearer 鉴权，免邮箱注册。已上架官方 MCP Registry（`io.github.BuyWhere/buywhere-mcp@1.1.0`）。 | 社区实现, TypeScript 开发 📇, 云服务 ☁️, 远程端点 `https://mcp.buywhere.ai/mcp`, MIT。 |
 | [黑123 Hackathons](https://github.com/onehumanbeing/hack123-mcp) | 中英双语黑客松检索 MCP：按关键词、状态（报名中/未开始/已结束）、线上线下、城市、主题等搜索国内外黑客松，查看单场详情（时间、奖金、报名链接），还能搜组队帖和往届作品（工具 `search_hackathons` / `get_hackathon` / `search_team_posts` / `search_works`）。 | 社区实现, 云服务 ☁️, 远程 Streamable HTTP `https://hack123.henryht.sh/api/mcp`, 只读、免费、无需 API Key, 官方 MCP Registry `io.github.onehumanbeing/hack123`, MIT, 接入文档 https://hack123.henryht.sh/about#mcp。 |
 | [openradar](https://github.com/MikhailSagalaev/openradar) | 开源 IT、数字与创意产业职位及自由职业订单实时聚合与行情分析 MCP：从招聘板、ATS 官网、RSS 与 Telegram 频道抓取并去重（MinHash LSH），提供 `search_leads`、`get_lead_details`、`estimate_compensation`、`get_market_analytics`、`xray_generate_dorks`、`submit_lead`、`vote_lead`、`save_search` 等工具与可引用研究报告（CC BY 4.0）。 | 官方实现 🎖️, TypeScript 开发 📇, 云端/本地 🏠☁️, 跨平台 🍎🪟🐧, 远程 Streamable HTTP `https://openradar.fun/mcp`, 免密钥只读（Guest 12h 延迟），官方 MCP Registry `io.github.MikhailSagalaev/openradar`, AGPL-3.0, [中文文档](https://github.com/MikhailSagalaev/openradar/blob/main/README.zh-CN.md)。 |
+| [search-console-mcp](https://github.com/sudomichael/search-console-mcp) | 在任意 MCP 客户端中只读查询 Google Search Console 数据，浏览器登录一次即可，无需自建 Google Cloud 项目。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y search-console-mcp-server` |
+| [Google Trends for Agent (gtfa-mcp)](https://github.com/meka-im/google-trends-for-agent) | 免费开源（MIT）的 Google Trends MCP 服务与 CLI（`pytrends` 替代品）：内置 7 个地区 59 个 Google Ads 锚词，将 0–100 相对曲线换算为估算日搜索量，返回结构化 JSON、相关上升词与图表，本地 IP 或自定义 `HTTPS_PROXY` 免费不限量。安装：`npx -y -p google-trends-for-agent gtfa-mcp`。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, 无需 API Key, MIT, [在线演示](https://meka.im/google-trends-for-agent)。 |
 
 ---
 
@@ -1146,6 +1150,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [nuncaeslupus/drawspec](https://github.com/nuncaeslupus/drawspec) | 用不含坐标的 JSON 规格描述图表（流程图、时序图、甘特图、韦恩图、饼图等 30 多种），渲染为 SVG、PNG 或纯文本；校验失败时返回指向出错字段的 JSON Pointer，方便模型自行修正。 | 社区实现, Python 开发 🐍, 本地运行 🏠, 跨平台 🍎🪟🐧, MIT。`pip install 'drawspec[mcp]'` 后运行 `drawspec-mcp`（stdio），无需 API key。 |
 | [Youtube Advanced Suite](https://github.com/nicklaunches/youtube-advanced-suite) | 只读读取你自己 YouTube 频道的分析数据：用你自己的 Google 登录从 YouTube Studio 采集到本地 SQLite 历史库，让 AI 查询频道概览、视频汇总、每日趋势、流量来源（含曝光次数和点击率）、观众留存曲线、受众和评论；另有本地仪表盘和 CSV/JSON/NDJSON 导出。非官方工具，与 YouTube 或 Google 无关。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, 12 个只读工具, stdio, Node.js 24+, MIT 许可, `npx -y plaudo-yt mcp`。 |
 | [SensAI GSC](https://sensai.io/gsc/) | SensAI 出品的免费 MCP Server 与命令行工具，只读访问 Google Search Console：列出站点、查询搜索表现、导出 CSV、检查已提交的站点地图、检查 URL 索引状态。 | 官方实现 🎖️, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y @sensaiio/gsc`, 只读 Search Console, [仓库](https://github.com/sensai-academy/sensai-gsc) |
+| [iflytek/redash-mcp-pilot](https://github.com/iflytek/redash-mcp-pilot) | 让 AI 智能体操作 Redash：40 个工具，涵盖查询、SQL 安全防护、可视化、看板、原位 widget 编辑、回收站恢复。 | 官方实现 (科大讯飞) 🎖️, Apache-2.0。 |
 
 ---
 
@@ -1299,6 +1304,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Hermoso](https://github.com/hermoso-ai/hermoso) | Hermoso 官方 MCP 服务器、CLI 与 Agent Skills：AI 营销代理与 AI 广告生成器。调研 Meta、Google、LinkedIn 广告库中正在投放的广告；根据品牌官网和真实产品图生成图片、视频与 UGC 数字人广告；发布并定时到你已连接的社交账号；在 Meta Ads、Google Ads、TikTok Ads、LinkedIn Ads 等广告平台创建、修改和查看广告系列（新建的广告系列默认暂停）。 | 官方实现 (Hermoso) 🎖️, JavaScript 开发 📇, 云端/本地 🏠☁️, 远程 MCP: `https://app.hermoso.ai/mcp` (Streamable HTTP, OAuth 2.1), 本地: `npx -y hermoso mcp`, npm: `hermoso`, MIT（CLI 与 stdio 服务器；托管服务为商业服务）。 |
 | [Velma MCP](https://github.com/modulate-ai/velma-mcp) | Modulate Velma 语音 AI 的本地 MCP 服务器，提供 12 个工具：语音转写、深度伪造语音与 AI 音乐检测、PII 脱敏、情绪、口音、语种与音频事件识别。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, 需要 Velma API Key，uvx 从 GitHub 安装。 |
 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 给编码 Agent 一个本地视频编辑器：42 个基于 FFmpeg 的工具（剪辑、拼接、字幕、调色、转码等），带机器可读的调用约定，Agent 编辑后会自行检查输出结果；无云端、无需 API Key。 | 社区实现, Python 开发 🐍, 本地运行 🏠, 跨平台 🍎🪟🐧, MIT, `npx -y ffmpeg-skill`，同时提供 MCP Server 与 Agent Skill。 |
+| [Clips Kitty](https://github.com/ColinGPT9/clips-studio) | 开源 Windows 桌面应用，内置 MCP 服务器：让 AI 把长视频或 Twitch、Kick、YouTube 直播回放加入队列，切成带字幕的 9:16 竖屏短视频，查看和导出片段，并规划发布。转写、高光挑选和说话人跟踪都在本机运行。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, Apache-2.0, stdio 方式接入（`claude mcp add clips-kitty -- python main.py mcp`，安装版为 `api.exe mcp`），驱动本机 127.0.0.1 上的 Clips Kitty 引擎。 |
 
 ---
 
@@ -1437,6 +1443,8 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [sessionwiki](https://github.com/necroz/sessionwiki) | 把 7 种编码 Agent（Claude Code、Codex CLI、Cursor、Gemini CLI、Copilot、ZCode、OpenCode）的会话记录自动编译成本地互链 Markdown 维基：LLM 为每个会话撰写摘要页，静态站点带会话图谱与全文搜索；MCP 服务器（15 个工具）让 Agent 先检索过去的决策与修复，避免重复劳动。ZCode 与 OpenCode 会话通过钩子和插件自动同步。 | 社区实现, Python 开发 🐍, 本地运行 🏠, 跨平台 🍎🪟🐧, MIT, PyPI: `uvx sessionwiki mcp`, 官方 MCP Registry, 无遥测。 |
 | [Keepfold](https://github.com/alenissacsam-2/keepfold) | 存放在你自己电脑上的 AI 应用记忆：Claude、Cursor、Codex、Gemini CLI 等 MCP 客户端共用同一份记忆，以纯 Markdown 和 JSONL 文件保存在你选择的文件夹中（可直接作为 Obsidian 库打开）；提供 SQLite FTS5 全文检索与可选的本地嵌入模型语义检索，Claude Code、Codex CLI 和 Gemini CLI 通过 Hooks 在每次对话的第一条消息时获得相关笔记。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, MIT, Windows 安装包（macOS/Linux 用 uv 从源码安装）, stdio MCP 服务器 `keepfold mcp`, 无需账号、无遥测, Beta。 |
 | [cocomem](https://github.com/cocoindex-io/cocomem) | 在本地搜索 Claude Code、Codex、Gemini CLI、opencode 和 Cursor 的会话历史：对磁盘上已有的日志建立 SQLite FTS5 全文索引，无需模型，提供 CLI 和 MCP 服务器。 | 社区实现, Python 开发 🐍, 本地运行 🏠, macOS/Linux 🍎🐧, CLI + MCP + Skill + Claude Code 钩子, Apache-2.0, PyPI: `uv tool install cocomem` 后运行 `cocomem init`，MCP 服务器 `uvx cocomem mcp`。 |
+| [Senrelay（续境 / ContextCore）](https://github.com/qingsongcui/ContextCore) | 面向 Apple Silicon macOS 的本地优先 AI Agent 上下文工作台与 MCP 服务器：提供跨 15 个编码宿主的 MCP/技能/模型配置一键同步与快照回滚、带证据出处的双层持久记忆，以及 `/contextcore` 跨 Agent 会话与额度接力，内置 28 个 MCP 工具。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, 🍎 macOS (Apple Silicon), MIT, 有中文 README 与官网 https://senrelay.com/, 支持 stdio 与本地 Streamable HTTP (`127.0.0.1`), `brew install --cask qingsongcui/tap/senrelay`。 |
+| [Evolving Profile](https://github.com/ccygod/evolving-profile) | 本地优先的跨 Agent AI 记忆系统与 MCP 服务：多层导航地图、条件偏好（含硬护栏与例外）、分层情景摘要、双时态实体关系图谱与分级检索，并提供可视化追踪，数据不上传云端。 | 社区实现, Python 开发 🐍, 本地运行 🏠, MIT。 |
 
 ---
 
