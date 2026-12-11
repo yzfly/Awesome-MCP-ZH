@@ -1477,6 +1477,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [12306-train-mcp](https://github.com/boy-373/12306-train-mcp) | 中国铁路 12306 火车票查询：中文车站名查询车次、余票、时刻表（只读）。 | 社区实现, Python 开发 🐍, 免费云端 ☁️ 远程 `https://mcp.pianam.cn/train-mcp/mcp`，无需 API Key，MIT。 |
 | [weather-mcp-china](https://github.com/boy-373/weather-mcp-china) | 全球天气查询 MCP：支持中文城市名与中文输出，提供当前天气与 1-7 天预报（Open-Meteo + wttr.in 双数据源）。 | 社区实现, Python 开发 🐍, 免费云端 ☁️ 远程 `https://mcp.pianam.cn/weather-mcp/mcp`，无需 API Key，MIT。 |
 | [ip-location-mcp](https://github.com/boy-373/ip-location-mcp) | IPv4 归属地查询 MCP：中文输出国家/地区/城市、时区、运营商与 ASN（ip-api + ipwho.is 双数据源）。 | 社区实现, Python 开发 🐍, 免费云端 ☁️ 远程 `https://mcp.pianam.cn/ip-mcp/mcp`，无需 API Key，MIT。 |
+| [audiala/mcp-server](https://github.com/audiala/mcp-server) | 全球 1,900+ 座城市、44,000+ 处地标与博物馆的语音导览预览、城市概览及行程规划链接，支持中文在内的 11 种语言。 | 官方实现 🎖️, JavaScript 开发 📇, 云服务 ☁️, 3 个只读工具, 远程端点 `https://mcp.audiala.com/mcp`（Streamable HTTP，免费无需 API Key）, MIT。 |
 
 ---
 
