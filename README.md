@@ -296,10 +296,10 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **Tips**：Apache-2.0 开源，提供简体中文等文档及 TypeScript / Python SDK。
 
 - **Knovum**  
-  - **简介**：源码可见的本地优先画布知识空间，内置 MCP 客户端。  
-  - **功能**：基于 Tauri 2 + Vue 3，提供 JSON Canvas 画布、SQLite 元数据、LanceDB 向量检索与本地语音转录，并可连接外部 MCP 工具。  
+  - **简介**：以本地数据为核心的 AI 知识工作空间，把散落的笔记、网页、文档和录音连成知识，再转化为内容与作品，并内置 MCP 客户端。  
+  - **功能**：检索与语音转写在本机完成，回答会注明来自第几页、哪一段或哪个时间点，可连接外部 MCP 工具，也能接 Ollama 这类本地端点。  
   - **链接**：[GitHub 仓库](https://github.com/madebyzan/knovum)  
-  - **Tips**：使用 Knovum Personal Noncommercial License，个人非商业用途之外需另行授权；支持 macOS 与 Windows，使用远程模型或工具时会按所选服务发送相关数据。
+  - **Tips**：MIT 开源协议，支持 macOS 与 Windows，使用远程模型或工具时会按所选服务发送相关数据，匿名使用统计可在设置里关闭。
 
 
 - **CUGA**
