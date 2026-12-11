@@ -636,6 +636,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Wallrus](https://github.com/joexk1/wallrus) | 通过 MCP 检查 Three.js 场景、切换动态桌面壁纸，并截图查看壁纸的渲染结果。 | 社区实现, Rust 开发 🦀, 本地运行 🏠, macOS 🍎 / Linux 🐧, MIT, `wallrus mcp`，[中文安装与演示](https://wallrus.pages.dev/zh/)。 |
 | [Sol Next](https://github.com/chongyangzhang92-hub/Sol-Next) | 基于 Rust 2024 与 Kotlin 的开源 System-0 自主 Android 10–16 智能体（当前不支持鸿蒙系统）及同仓研究论文：零外部依赖 Rust 2024 stdio MCP Server（`sol-mcp`）与 CLI（`sol-cli`），聚焦快与省 Token（System-0 技能结晶 `5–200 ms` / 0 Token，首跑双级界面树压缩省 90.7% Token），1:1 后台独立虚拟屏与 390 ms 端侧离线语音。 | 社区实现, Rust 2024 🦀 + Kotlin, 本地运行 🏠, 仅 Android 10–16, Apache-2.0。 |
 | [Gemini Local Master Hub](https://github.com/441777523/gemini-local-master-hub) | 跨平台本地全能开发与自动化中枢（v2.0.1 · 53 工具 / 9 大分组）：专为 Gemini（网页/桌面/手机）打造，同时兼容 Meta Muse、Today、Manus Cue、Claude、ChatGPT 与 Open WebUI；支持多步连跑（`run_pipeline`）、持久 UTF-8 终端（`terminal_session`）、验错自动回滚 + 检查点、内建 OpenAPI 3.1、多端防抢锁与按端分标签页、本地 P95 Studio 控制台（`:28791`）、多 AI 派活、外部 MCP 聚合及离线 OCR / 桌面控制。 | 社区实现, Node.js 开发 📇, 本地 stdio / Streamable HTTP / OpenAPI 3.1 🏠, 跨平台 🪟🍎🐧（GUI 需 Windows）, AGPL-3.0；`npx -y gemini-local-master-hub --stdio` |
+| [UCU](https://github.com/betoxf/universal-computer-use) | MCP 服务器，让 Claude Code、opencode 等 Agent 在后台使用 Mac 应用：不移动鼠标、不抢窗口焦点。基于 Vercel Labs 的 agent-desktop。 | 社区实现, Rust 开发 🦀 / Python, 本地运行 🏠, Apache-2.0, 仅 macOS 🍎 |
 
 ---
 
