@@ -383,6 +383,12 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **链接**：[GitHub 仓库](https://github.com/borjasolerme/Openpals)  
   - **Tips**：Apache-2.0 协议，TypeScript 开发；提供 Apple 芯片 Mac 应用，Linux 可从源码构建（测试版）；可运行在本机、VPS 或家里的 Mac 上，手机可通过浏览器使用。
 
+- **Gemini Sidecar MCP（一键 Gemini 变 Antigravity）**  
+  - **简介**：Windows 本地 MCP 工作台，把纯云端网页版 Gemini 任务模式直接改造成像 Antigravity / Claude Code 一样的全能本机 AI Agent（零 API 费用、纯 `127.0.0.1` 本机直连、绝不抢鼠标）。  
+  - **功能**：通过本地 `127.0.0.1:3006` StreamableHTTP 代理一键挂载 `filesystem`（目录硬隔离）、`context-mode server --agent gemini`（本地命令/代码执行）、只读截屏 `screen-vision`（`see_screen`）、`@playwright/mcp` 与可选 `blender-mcp`；自带多屏自动 68/32 分屏排版、零依赖 Windows UIAutomation 10 对话置顶悬浮窗（实时计时、单击直达具体对话、可自定义分钟红光超时预警防死循环），以及 `llms.txt` AI 一键自动部署入口。  
+  - **链接**：[GitHub 仓库](https://github.com/yehe0401-dot/gemini-sidecar-mcp) | [中文文档](https://github.com/yehe0401-dot/gemini-sidecar-mcp/blob/main/README.zh-CN.md)  
+  - **Tips**：MIT 开源，纯 Windows 本地运行（PowerShell + Python + Node.js），免 Cloudflare/Serveo 内网穿透与 TUN 模式，彻底避免云端 502 断连。
+
 ## MCP 服务器精选列表
 
 模型上下文协议 (MCP) 服务器是赋予 AI 模型与外部工具、数据和系统交互能力的“工具箱”。以下是按不同应用场景精选的 MCP 服务器列表，按场景和质量（官方/参考 > 常用/成熟 > 社区/特定）排序，方便中文用户查找和使用。
