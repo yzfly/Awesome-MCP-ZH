@@ -372,6 +372,11 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **功能**：支持本地（stdio）和远程（Streamable HTTP）MCP 服务器；可在 Settings ▸ Connectors ▸ Custom server 添加，导入 `mcpServers` JSON，或编辑 `~/.mel/mcp.json` 和项目内的 `.mel/mcp.json`；每次 MCP 工具调用都会显示参数，等你批准后才执行。  
   - **链接**：[官网](https://www.openmel.dev) | [MCP 文档](https://www.openmel.dev/docs/customize/mcp-servers)  
   - **Tips**：闭源，文档公开；使用自己的 API Key 可免费使用，支持 Claude、GPT、Gemini、DeepSeek、Qwen 等多种模型。
+- **MindPal**  
+  - **简介**：网页端的无代码 AI 智能体与工作流平台，内置 MCP 客户端，面向教练、顾问、代理机构和教育者。  
+  - **功能**：在工作区添加远程 MCP Server（例如 Zapier、Make 提供的 MCP 链接）后，智能体即可调用其中的工具，与网页搜索、图像生成和已连接的应用一起使用；智能体可组合成多步骤工作流，发布为聊天机器人或表单。MindPal 本身也提供远程 MCP Server（`https://mcp.mindpal.space/mcp`，OAuth 2.1），可在 Claude、ChatGPT 等助手里搭建和运行 MindPal 的智能体与工作流。  
+  - **链接**：[官网](https://mindpal.space) | [MCP 文档](https://docs.mindpal.space/mcp)  
+  - **Tips**：闭源商业产品，文档公开；网页版无需安装，有永久免费套餐；只连接远程 MCP Server，不支持本地 stdio。
 
 ## MCP 服务器精选列表
 
