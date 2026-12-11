@@ -367,6 +367,11 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **截图**：  
     ![EchoOS](https://raw.githubusercontent.com/justDance-everybody/EchoOS/main/docs/media/echo-hero.png)  
   - **Tips**：MIT 开源，Python 3.11+ 本地或服务端运行（`uv sync && uv run echo-server`），内置 5 个免密钥参考工具开箱可测；支持浏览器访问，自带离线 `pytest` 与真模型评测 `eval/run.py`。
+- **Mel – the agentic terminal**  
+  - **简介**：面向 macOS、Windows 和 Linux 的智能体终端（另有 VS Code 扩展），内置 MCP 客户端，由一组 AI 智能体完成编码、运行命令和代码审查。  
+  - **功能**：支持本地（stdio）和远程（Streamable HTTP）MCP 服务器；可在 Settings ▸ Connectors ▸ Custom server 添加，导入 `mcpServers` JSON，或编辑 `~/.mel/mcp.json` 和项目内的 `.mel/mcp.json`；每次 MCP 工具调用都会显示参数，等你批准后才执行。  
+  - **链接**：[官网](https://www.openmel.dev) | [MCP 文档](https://www.openmel.dev/docs/customize/mcp-servers)  
+  - **Tips**：闭源，文档公开；使用自己的 API Key 可免费使用，支持 Claude、GPT、Gemini、DeepSeek、Qwen 等多种模型。
 
 ## MCP 服务器精选列表
 
