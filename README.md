@@ -616,6 +616,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Forward-Future/DeployBot](https://github.com/Forward-Future/DeployBot) | 面向 Codex、Claude Code、Cursor 及任意 MCP 客户端的 agent 托管式 GitHub 合并队列。代理可准备并评审 PR，最终合并决定权仍归用户；权限存于 GitHub 标签与认证评论，支持突发冻结、串行合并、累积集成 PR 与失败后暂停。 | 社区实现, Python 开发 🐍, 云服务 ☁️, GitHub 合并队列 (MCP), MIT。 |
 | [Code Relay](https://github.com/zarcherlot/code-relay) | 面向编码代理的跨机器验证 MCP：通过分支绑定的 Runbook 在目标环境执行检查，并返回可审计的验证回执。 | 社区实现, Go 开发 🏎️, 本地运行 🏠, 支持 Codex、Claude Code、Cursor 和 VS Code。 |
 | [ghcardhq/ghcard](https://github.com/ghcardhq/ghcard) | GitHubCard 官方 MCP 服务器：为 GitHub 用户或仓库生成可嵌入 README、链接预览的卡片图片（SVG/PNG），可列出模板与配色、管理已创建的卡片；本地模式可直接把卡片写入 README。 | 官方实现 (GitHubCard) 🎖️, TypeScript 开发 📇, 云端/本地 🏠☁️, 远程端点 `https://githubcard.com/mcp` 或本地 `npx -y @ghcardhq/ghcard mcp`, 创建卡片需 `GHCARD_API_KEY`, MIT 开源。 |
+| [BriefCheck](https://github.com/yulongwu-x/BriefCheck) | 零依赖 PR 审查行号引用与验收条件确定性校验 MCP 服务器（内置 `briefcheck_annotate_diff`、`briefcheck_check_citations`、`briefcheck_verify_report`、`briefcheck_pack_review` 4 个工具），自动抓出 AI 代码审查中的虚构、已删除或越界行号，并附带 Claude Code Stop Hook、零 API Key GitHub Action 与中文文档/在线 Playground。 | 社区实现, Python 开发 🐍, 本地运行 🏠, 零第三方依赖 (stdlib-only), 支持 Claude Code / Codex / Cursor, MIT 开源。 |
 
 ---
 
