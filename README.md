@@ -469,6 +469,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [agent360dev/browser-mcp](https://github.com/agent360dev/browser-mcp) | 通过 Chrome 扩展让 AI 代理操作你已登录的真实 Chrome；遇到双因素验证码、验证码或需要人做决定时，会在屏幕上询问你，然后继续。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, MIT, `npx -y @agent360/browser-mcp@latest` + Chrome 扩展。 |
 | [goodnight000/api-anything](https://github.com/goodnight000/api-anything) | 让 AI 代理把没有开放 API 的网站当作 API 调用：从网站自己的请求中学习一次读取操作，之后以 JSON 形式通过 MCP、命令行或代码调用；能用普通 HTTP 时不开浏览器，网站改版后可修复操作。内置 114 个站点、323 个只读操作。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, `npx -y api-anything setup`, MIT 许可。 |
 ---
+| [DiffPulse Core](https://github.com/Leet-Publishing-Inc/diffpulse-core) | 自托管 SaaS 定价页面与更新日志快照/对比 MCP 服务器与 CLI：提取套餐与价格、本地保存基线并报告真实结构化变动（套餐增删、涨跌幅度、功能变化），支持 `robots.txt`、`ETag` 缓存与固定 IP SSRF 防护。 | 开源实现 (Leet Publishing), TypeScript 开发 📇, 本地运行 🏠, 无需 API Key, MIT, 3 个工具。 |
 
 ### 💻 开发与代码执行
 
