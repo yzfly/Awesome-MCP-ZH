@@ -820,6 +820,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 | 名称                                                                 | 中文介绍                                                                                           | 备注                                                                                        |
 | :------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------ |
+| [yatagarasu-lab/streamcraft-jp-gov-mcp](https://github.com/yatagarasu-lab/streamcraft-jp-gov-mcp) | 日本政府官方公开数据（数字厅 J-Grants 补助金、e-Gov 法令 API v2）及 2027 年日本三大劳动合规实时远端 MCP 服务器，免费即连。 | 社区 |
 | [Secret MCP](https://github.com/yyeongjin/secret_mcp) | 搜索近期 GDWEB 设计参考，并通过 MCP Sampling 将每个结果转换为可直接用于实现的设计规格。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, 官方 MCP Registry `io.github.yyeongjin/secret-mcp`, `npx -y secret-design-mcp`。 |
 | [The SEO Agent MCP](https://github.com/jeremy665/theseoagent-mcp) | 面向网站技术 SEO 审计、关键词规划与内容发布工作流的开源 MCP 服务器（由 The SEO Agent 提供）。 | 社区实现, TypeScript 开发 📇, MIT, [theseoagent.ai](https://www.theseoagent.ai) |
 | [AdMapix](https://github.com/fly0pants/admapix) | 广告创意检索 MCP：按关键词、平台、国家、语言和日期搜索全球广告素材并返回结构化数据，适合竞品广告研究与市场分析（工具 `search_creatives`）。 | 社区实现, Python 开发 🐍, 本地运行 🏠, `pip install admapix-mcp`, 需 AdMapix API Key。 |
