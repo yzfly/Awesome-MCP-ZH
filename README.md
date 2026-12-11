@@ -1490,6 +1490,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Spellwarden](https://github.com/spellwarden-ai/spellwarden) | 开源静态扫描器，检查 AI 智能体加载的技能（`SKILL.md`）、MCP 客户端配置、Claude Code 插件与钩子、A2A Agent Card 以及 `AGENTS.md` 等指令文件，只读取、不执行。66 条规则对应 OWASP MCP Top 10 与 OWASP 智能体应用 Top 10，加 `--probe` 可按 2026-07-28 版 MCP 规范探测远程 MCP 服务器。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, Apache-2.0, `pip install spellwarden`，输出 SARIF 与 CycloneDX AI-BOM，可在 [GitHub Actions / GitLab CI](https://spellwarden.ai/docs/ci?utm_source=yzfly-awesome-mcp-zh&utm_medium=listing&utm_campaign=growth-listings&utm_content=owner) 和每次提交前（pre-commit）运行。 |
 | [priorart](https://github.com/KhomDev/priorart) | 在编写 PoC 之前检索过往审计、已知问题和范围，返回带页码的引用证据，不下结论。 | 社区实现, Rust 开发 🦀, 本地运行 🏠, 跨平台 🍎🪟🐧, `cargo install priorart`。 |
 | [realism-gate](https://github.com/KhomDev/realism-gate) | 静态检查 Foundry、Solana 和 Move 的漏洞 PoC 测试以及报告中的主张是否成立，只读且不运行 PoC。 | 社区实现, Rust 开发 🦀, 本地运行 🏠, 跨平台 🍎🪟🐧, `cargo install realism-gate`。 |
+| [seisin](https://github.com/carlostapiacl/seisin) | 给每个 AI Agent 划分各自的目录和密钥，由操作系统内核强制执行（macOS 用 Seatbelt，Linux 用 bubblewrap）；被拒绝时会说明该文件归哪个 Agent 所有。`seisin mcp` 提供只读 MCP 服务器，让 Agent 查询自己的处境：可写范围、为何被拒、待处理的授权请求、最近的活动。授权只能由人在终端或控制台完成。 | 社区实现, JavaScript/Node 开发 📇, 本地运行 🏠, 🍎🐧, stdio, MIT, `npm install -g seisin` 后运行 `seisin mcp`。 |
 
 ---
 
