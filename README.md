@@ -1637,6 +1637,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 - **MCP分析资料**  
   - [a16z 深度解读MCP](https://a16z.com/a-deep-dive-into-mcp-and-the-future-of-ai-tooling/)
   - [MCP 与 ANP 对比](https://github.com/agent-network-protocol/AgentNetworkProtocol/blob/main/blogs/cn/MCP%E4%B8%8EANP%E5%AF%B9%E6%AF%94%EF%BC%9A%E6%99%BA%E8%83%BD%E4%BD%93%E9%9C%80%E8%A6%81%E4%BB%80%E4%B9%88%E6%A0%B7%E7%9A%84%E9%80%9A%E4%BF%A1%E5%8D%8F%E8%AE%AE.md)  
+  - [MCP vs A2A (2026) 协议规范与架构对比指南](https://www.toolworthy.ai/blog/mcp-vs-a2a-protocol-comparison)（英文；2026 年 12 月更新，基于 Linux Foundation AAIF 治理对比 MCP Streamable HTTP / OAuth 2.1 与 A2A JSON-RPC/gRPC/REST、Agent Card、IBM ACP 合并及何时用 MCP Tool 还是 A2A Agent）
 
 ## MCP Server 开发
 
