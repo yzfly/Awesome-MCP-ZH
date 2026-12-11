@@ -1491,6 +1491,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [priorart](https://github.com/KhomDev/priorart) | 在编写 PoC 之前检索过往审计、已知问题和范围，返回带页码的引用证据，不下结论。 | 社区实现, Rust 开发 🦀, 本地运行 🏠, 跨平台 🍎🪟🐧, `cargo install priorart`。 |
 | [realism-gate](https://github.com/KhomDev/realism-gate) | 静态检查 Foundry、Solana 和 Move 的漏洞 PoC 测试以及报告中的主张是否成立，只读且不运行 PoC。 | 社区实现, Rust 开发 🦀, 本地运行 🏠, 跨平台 🍎🪟🐧, `cargo install realism-gate`。 |
 | [seisin](https://github.com/carlostapiacl/seisin) | 给每个 AI Agent 划分各自的目录和密钥，由操作系统内核强制执行（macOS 用 Seatbelt，Linux 用 bubblewrap）；被拒绝时会说明该文件归哪个 Agent 所有。`seisin mcp` 提供只读 MCP 服务器，让 Agent 查询自己的处境：可写范围、为何被拒、待处理的授权请求、最近的活动。授权只能由人在终端或控制台完成。 | 社区实现, JavaScript/Node 开发 📇, 本地运行 🏠, 🍎🐧, stdio, MIT, `npm install -g seisin` 后运行 `seisin mcp`。 |
+| [keyreeve](https://github.com/carlostapiacl/keyreeve) | Mac 上的 API 密钥保险库：密钥密封在本机，Agent 可以使用却看不到明文。`use_key` 以同样格式的替身值运行命令，本地代理只在发往该密钥所属服务商的请求中填入真实密钥，使用前经指纹批准；还能检查密钥是否仍有效、属于谁，并（实验性）按配方轮换密钥。 | 社区实现, Swift/Rust 开发 🦀, 本地运行 🏠, 🍎（Linux 仅命令行，无保险库）, stdio, MIT, `brew install --cask carlostapiacl/tap/keyreeve`，MCP 入口 `keyreeve-vault mcp`。 |
 
 ---
 
