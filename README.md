@@ -350,6 +350,11 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **功能**：在工作区里添加远程 MCP 服务器（Streamable HTTP / SSE），认证可用 OAuth 或 API Key，每位成员使用自己的凭证；主 Agent 和子 Agent 在任务中调用这些服务器的工具。  
   - **链接**：[GitHub 仓库](https://github.com/SourceWeft/SourceWeft) | [官网](https://sourceweft.com/zh-CN)  
   - **Tips**：Apache-2.0（`enterprise/` 目录除外），TypeScript 开发；提供 Web 端与 macOS / Windows / Linux 桌面端，可用 Docker Compose 自托管，模型自带 Key（BYOK）。
+- **Trina AX**  
+  - **简介**：自托管的团队 AI 工作台，一台服务器运行 Claude Code 和 Codex，网页、桌面和手机应用都能用，可以接入 MCP 服务器。  
+  - **功能**：应用列表里的 Higgsfield、Notion、Linear、Figma 等，或填地址接入任意 MCP 服务器；设置一次，每个人的对话里都能用这些应用的工具，可以共用一个团队账号登录，也可以各自用自己的账号登录。  
+  - **链接**：[GitHub 仓库](https://github.com/trina-app/trina-ax) | [官网](https://ax.trina.app)  
+  - **Tips**：开源（AGPL-3.0），TypeScript；自托管免费，不限人数；支持 Linux 服务器、Docker 和办公室的 Mac；应用支持简体中文。
 
 ## MCP 服务器精选列表
 
