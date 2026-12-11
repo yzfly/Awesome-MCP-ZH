@@ -1143,6 +1143,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Skald](https://github.com/spcaeo/skald) | Skald 官方 MCP 服务器：基于服务器访问日志（nginx / Apache / Caddy）的网站分析，让 AI 用自然语言查询访问量、热门页面、时段对比，以及 ChatGPT 等 AI 助手、搜索爬虫和扫描器分别抓取了哪些页面；数据不完整的日期会被标明，而不是计为 0。 | 官方实现 (Skald) 🎖️, Python 开发 🐍, 自托管本地运行 🏠, 29 个工具（大部分只读）, Streamable HTTP + stdio, API Key, Elastic License 2.0 (source-available), [接入文档](https://github.com/spcaeo/skald/blob/main/docs/MCP.md)。 |
 | [nuncaeslupus/drawspec](https://github.com/nuncaeslupus/drawspec) | 用不含坐标的 JSON 规格描述图表（流程图、时序图、甘特图、韦恩图、饼图等 30 多种），渲染为 SVG、PNG 或纯文本；校验失败时返回指向出错字段的 JSON Pointer，方便模型自行修正。 | 社区实现, Python 开发 🐍, 本地运行 🏠, 跨平台 🍎🪟🐧, MIT。`pip install 'drawspec[mcp]'` 后运行 `drawspec-mcp`（stdio），无需 API key。 |
 | [Youtube Advanced Suite](https://github.com/nicklaunches/youtube-advanced-suite) | 只读读取你自己 YouTube 频道的分析数据：用你自己的 Google 登录从 YouTube Studio 采集到本地 SQLite 历史库，让 AI 查询频道概览、视频汇总、每日趋势、流量来源（含曝光次数和点击率）、观众留存曲线、受众和评论；另有本地仪表盘和 CSV/JSON/NDJSON 导出。非官方工具，与 YouTube 或 Google 无关。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, 12 个只读工具, stdio, Node.js 24+, MIT 许可, `npx -y plaudo-yt mcp`。 |
+| [SensAI GSC](https://sensai.io/gsc/) | SensAI 出品的免费 MCP Server 与命令行工具，只读访问 Google Search Console：列出站点、查询搜索表现、导出 CSV、检查已提交的站点地图、检查 URL 索引状态。 | 官方实现 🎖️, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y @sensaiio/gsc`, 只读 Search Console, [仓库](https://github.com/sensai-academy/sensai-gsc) |
 
 ---
 
