@@ -588,6 +588,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [ipvolt Proxy Toolkit](https://github.com/ipvolt/proxy-toolkit-mcp) | 帮编码 Agent 配置和排查 HTTP 代理：检索经过审核的代理配置与排错指南，生成 curl、Python Requests、HTTPX、Playwright 配置模板（凭据保留为环境变量占位符），并根据状态码、异常和请求阶段诊断 407、429、超时等错误、给出下一步检查。适用于任意代理服务商。 | 官方实现 (ipvolt) 🎖️, TypeScript 开发 📇, 云端/本地 🏠☁️, 4 个工具, 无需 API Key, MIT, 远程端点 `https://mcp.ipvolt.com/mcp`（Streamable HTTP）, 本地 `npx -y @ipvolt/proxy-toolkit-mcp@0.1.0`（Node.js 24+，可选本地路由检查）。 |
 | [gemini-pro-mcp](https://github.com/Muzaqil555/gemini-pro-mcp) | 让 Claude Code、Codex 等编程 Agent 直接使用你的 Google AI Pro 订阅：通过 Antigravity CLI 调用 Gemini 做代码审查、读取本地文件和 Deep Research，还能启动 Jules 任务、操作 Gemini Notebooks、用 Google Flow 生成视频。 | 社区实现, Python 开发 🐍, 本地运行 🏠, 跨平台 🍎🪟🐧, `uvx gemini-pro-mcp setup` 一条命令接入, 浏览器类工具默认关闭, MIT。 |
 | [CoDesignFlo](https://github.com/orkestralai/codesignflo) | 让编码 Agent 与设计师协作：每次提交时把应用的 Storybook 渲染成 Figma 中的真实组件（变体、自动布局、设计 Token 作为变量）；设计师在 Figma 中改完后，Agent 通过 `get_proposal` 只拿到改动（属性、图层、文本、Token），实现后用 `sync` 检查代码是否与设计一致。 | 官方实现 (CoDesignFlo) 🎖️, TypeScript 开发 📇, 云服务 ☁️, 远程 Streamable HTTP `https://codesignflo.com/mcp`（OAuth）, 开发者免费, 可自托管, MIT。 |
+| [Qorx](https://github.com/bbrainfuckk/qorx) | 本地代码索引：先在本机为项目建立索引，再把真正回答问题的那几行代码（附文件名和行号）交给 Claude Code、Codex、OpenCode 等编程 Agent，而不是让它读完整个文件。 | 社区实现, Rust 开发 🦀, 本地运行 🏠, 跨平台 🍎🪟🐧, AGPL-3.0, stdio, 已收录于官方 MCP Registry（`io.github.bbrainfuckk/qorx`）, Windows 用 `scoop install qorx/qorx`，macOS / Linux 见 GitHub Release, `qorx install -p claude` 接入。 |
 
 
 ---
