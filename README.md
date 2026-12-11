@@ -1800,6 +1800,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - [MCP Explained](https://mcp-explained.com)（交互式动画讲解 MCP：逐条展示客户端、服务器与模型之间的每条 JSON-RPC 消息，可对比各版本规范的变化，并逐步演示常见 MCP 攻击；英文，免费免注册）  
   - [MCPX Windows 中文教程与验收 SOP](https://github.com/7yedeng/mcpx-web-local-guide)（基于 MCPX 上游的第三方实践指南：网页 AI 连接 Windows 文件系统，覆盖最小权限、隔离目录读写验收与故障排查；含提示词和示例，明确历史核对范围及未完成项）  
   - [One Brain, Many Agents](https://mm7382.github.io/pec-ai-agent-training/journal-one-brain-many-agents-deep-dive.html)（英文实战长文：用单一 MCP 服务让 Claude Code、Codex 等多个 Agent 共享可审核的知识库，含工具设计、审核流程与实测数据）
+  - [Xero MCP server and Claude Code](https://agentsfinance.io/entries/tutorial-xero-mcp-claude-code-2026/)（英文教程：用 Xero 官方 MCP 连接 Claude Code，对比托管 Remote MCP（PKCE OAuth）与自托管 `@xeroapi/xero-mcp-server` 两条路径，覆盖最小权限 scope、只读查询应收发票、写入前人工确认和多组织处理；Agents Finance 出品，免费免注册）
 
 - **MCP分析资料**  
   - [a16z 深度解读MCP](https://a16z.com/a-deep-dive-into-mcp-and-the-future-of-ai-tooling/)
