@@ -630,6 +630,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Poki](https://github.com/JosssphZhou/poki) | 让 AI Agent 像人一样操作真实 iPhone：本地 MCP Server 与 Agent，无需越狱和额外硬件，可查看屏幕、点击、输入与滑动。 | 社区实现, Swift 开发, 本地运行 🏠, macOS + iPhone 🍎, AGPL-3.0。 |
 | [Agent360dk/computerMCP](https://github.com/Agent360dk/computerMCP) | macOS 电脑操作 MCP：通过辅助功能 API 在你当前窗口后面的窗口里点按钮、填字段，不移动鼠标；截图写入前先把密码框涂黑，拒绝操作密码管理器，删除和发送前先征求同意，每次调用写入只追加的审计日志。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, 仅 macOS 14+ 🍎, MIT, `npx -y @agent360/computer-mcp`。 |
 | [Wallrus](https://github.com/joexk1/wallrus) | 通过 MCP 检查 Three.js 场景、切换动态桌面壁纸，并截图查看壁纸的渲染结果。 | 社区实现, Rust 开发 🦀, 本地运行 🏠, macOS 🍎 / Linux 🐧, MIT, `wallrus mcp`，[中文安装与演示](https://wallrus.pages.dev/zh/)。 |
+| [Sol Next](https://github.com/chongyangzhang92-hub/Sol-Next) | 基于 Rust 2024 与 Kotlin 的开源 System-0 自主 Android 10–16 智能体（当前不支持鸿蒙系统）及同仓研究论文：零外部依赖 Rust 2024 stdio MCP Server（`sol-mcp`）与 CLI（`sol-cli`），聚焦快与省 Token（System-0 技能结晶 `5–200 ms` / 0 Token，首跑双级界面树压缩省 90.7% Token），1:1 后台独立虚拟屏与 390 ms 端侧离线语音。 | 社区实现, Rust 2024 🦀 + Kotlin, 本地运行 🏠, 仅 Android 10–16, Apache-2.0。 |
 
 ---
 
