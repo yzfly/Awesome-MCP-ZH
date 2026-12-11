@@ -675,8 +675,9 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [xing5/mcp-google-sheets](https://github.com/xing5/mcp-google-sheets)    | 用于与 Google Sheets 交互的模型上下文协议服务器。提供创建、读取、更新和管理电子表格的工具。        | 社区实现, Python 开发 🐍, 云服务 ☁️, Google Sheets 操作。                                    |
 | [Zhwt/go-mcp-mysql](https://github.com/Zhwt/go-mcp-mysql)              | 易于使用、零依赖的 MySQL MCP 服务器 (Go)，具有可配置的只读模式和模式检查。                  | 社区实现, Go 开发 🏎️, 本地运行 🏠, MySQL 集成 (Go)。                                         |
 | [gaussdb-ro-mcp](https://github.com/gxc/gaussdb-ro-mcp) | 面向 AI 编码代理（Claude Code / OpenCode 等）的华为 GaussDB 只读 MCP 服务器：SQL 静态校验 + 服务端强制只读事务三层防护，支持集中式/分布式部署与多实例配置，提供 schema 探查与受控 SELECT 执行。 | 社区实现, Go 开发 🏎️, 本地运行 🏠, 只读纵深防御，适合生产库与内网环境。 |
-
+| [myjoyu](https://github.com/hamaguti0000/myjoyu-mcp) | 日本成人视频数据库：演员、作品与价格历史查询（远程 MCP：https://myjoyu.com/mcp，18+）。 | 社区实现, Python 开发, 云服务 |
 ---
+
 
 ### ☁️ 云平台与服务集成 (AWS, Cloudflare, Azure, K8s, etc.)
 
