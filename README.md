@@ -600,6 +600,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [antigravity-mcp](https://github.com/jackche8/antigravity-mcp) | 面向 Google Antigravity CLI (`agy`) 的本地常驻 Agent 中心、中英双语实时 Web 控制台（默认英文）、零依赖 Python SDK（`agy_sdk`）与严格项目隔离的 4 领域 OP `stdio` MCP 桥接（`agent`/`session`/`mcp`/`hub`，27 项操作），支持独立 `--gemini-dir` 隔离、全局追加/替换提示词倍率切换、5 文件 MCP 自动发现与热重连、三层防套娃及 Shell 零 Token 阻塞等待。 | 社区实现, Python 开发 🐍, 本地运行 🏠, MIT, FastAPI + SQLite WAL, `uv run agy-agent daemon`。 |
 | [cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) | 面向编码 Agent 的 AST 语义代码搜索（命令 `ccc`）：用 tree-sitter 按语法切块，嵌入向量存入 sqlite-vec，只对改动过的文件增量重建索引；默认本地嵌入模型，也可经 LiteLLM 调用 OpenAI、Voyage、Gemini、Ollama 等；另有相似代码查找（`ccc duplicates`）。提供 CLI、Skill 和 stdio MCP 服务器，支持 Claude Code、Codex、Cursor、OpenCode 等。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, Apache-2.0, `uv tool install --upgrade 'cocoindex-code[full]'` 后 `ccc mcp`, 已发布到官方 MCP Registry (io.github.cocoindex-io/cocoindex-code), 匿名遥测可关闭。 |
 
+| [aattaran/vscode-agent-launcher](https://github.com/aattaran/vscode-agent-launcher) | 零依赖 MCP 服务器 + VS Code 扩展（提供完整中文文档 `README.zh-CN.md`）：让任意 AI Agent 查看打开的 VS Code 窗口与终端，并在对应窗口启动可见、可随时接管的 `claude`、`codex`、`gemini`、`kimi` 或 `aider` 交互式终端标签页。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, 零 npm 依赖, `0600` Unix Socket + 256-bit Token 鉴权, `npx -y github:aattaran/vscode-agent-launcher`, 提供 2 个工具, MIT。 |
 
 ---
 
