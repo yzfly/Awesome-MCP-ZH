@@ -600,6 +600,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [antigravity-mcp](https://github.com/jackche8/antigravity-mcp) | 面向 Google Antigravity CLI (`agy`) 的本地常驻 Agent 中心、中英双语实时 Web 控制台（默认英文）、零依赖 Python SDK（`agy_sdk`）与严格项目隔离的 4 领域 OP `stdio` MCP 桥接（`agent`/`session`/`mcp`/`hub`，27 项操作），支持独立 `--gemini-dir` 隔离、全局追加/替换提示词倍率切换、5 文件 MCP 自动发现与热重连、三层防套娃及 Shell 零 Token 阻塞等待。 | 社区实现, Python 开发 🐍, 本地运行 🏠, MIT, FastAPI + SQLite WAL, `uv run agy-agent daemon`。 |
 | [cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) | 面向编码 Agent 的 AST 语义代码搜索（命令 `ccc`）：用 tree-sitter 按语法切块，嵌入向量存入 sqlite-vec，只对改动过的文件增量重建索引；默认本地嵌入模型，也可经 LiteLLM 调用 OpenAI、Voyage、Gemini、Ollama 等；另有相似代码查找（`ccc duplicates`）。提供 CLI、Skill 和 stdio MCP 服务器，支持 Claude Code、Codex、Cursor、OpenCode 等。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, Apache-2.0, `uv tool install --upgrade 'cocoindex-code[full]'` 后 `ccc mcp`, 已发布到官方 MCP Registry (io.github.cocoindex-io/cocoindex-code), 匿名遥测可关闭。 |
 
+| [aattaran/agent-bridge-mcp](https://github.com/aattaran/agent-bridge-mcp) | 实时多 Agent MCP 协作网桥（提供完整中文文档 `README.zh-CN.md`）：将本地终端、IDE 和多台机器上运行中的编程 Agent 连接到 `claude.ai` 网页/手机端、Slack 与 Claude Code Routine，支持内置 OAuth 2.1 + PKCE、零 Token 闲置监听（`listen`/`wait_events`）、`/fire` Webhook 实时唤醒与跨机卫星节点。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, 支持 stdio + Streamable HTTP (OAuth 2.1) + Unix Socket (`0600`), `npx -y github:aattaran/agent-bridge-mcp`, 提供 9 个工具, AGPL-3.0。 |
 
 ---
 
