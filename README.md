@@ -315,6 +315,17 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **链接**：[官网](https://getoffgridai.co) | [GitHub 仓库](https://github.com/off-grid-ai/OGAD)  
   - **Tips**：AGPL-3.0 开源，支持 macOS（Apple Silicon）、Windows、Linux；适合想用本地模型调用 MCP 工具、数据不出本机的用户。
 
+- **kwant**
+  - **简介**：开源（AGPL-3.0）、可自托管的 AI 机器人团队，单个 Rust 二进制文件，内置 MCP 客户端。
+  - **功能**：MCP 服务器注册一次后分配给单个机器人，每个机器人只能看到分配给它的服务器；支持 stdio 与远程传输及 OAuth；机器人之间可交接任务，高风险操作需用户批准。
+  - **链接**：[GitHub 仓库](https://github.com/alexsergivan/kwant) | [官网](https://kwant.si)
+  - **Tips**：作者推荐。支持本地模型或自己的 API Key；可运行在本机、VPS 或 Docker 中。
+
+
+
+
+
+
 - **其他MCP客户端资源**  
   - [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients)
 
