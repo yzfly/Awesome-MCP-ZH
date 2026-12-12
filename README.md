@@ -1610,6 +1610,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [shunshi-ai/ziwei-mcp](https://github.com/shunshi-ai/ziwei-mcp) | 紫微斗数本命盘计算：十二宫、星曜亮度与四化；支持阳历 / 农历输入及通行本 / 中州派。 | 官方实现 (Shunshi.AI), Python 开发 🐍, 本地运行 🏠, MIT, 无需 API Key，`uvx --from git+https://github.com/shunshi-ai/ziwei-mcp@v0.1.0 shunshi-ziwei-mcp`。 |
 | [yuna0x0/anilist-mcp](https://github.com/yuna0x0/anilist-mcp)          | 集成 AniList API 的 MCP 服务器，用于动漫和漫画信息。                                                  | 社区实现, TypeScript 开发 📇, 云服务 ☁️, 动漫/漫画信息 (AniList)。                           |
 | [Aseprite AI Artist](https://github.com/with-pebbly/aseprite-ai-artist) | 让编码 Agent 直接在你已打开的 Aseprite 窗口里逐像素绘制像素画和动画，每一步都可用 Ctrl+Z 撤销；提供 MCP Server 与配套 Skills。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, 需本机安装 Aseprite。 |
+| [知命 MCP (Zhiming)](https://mcp.zhiming.life) | 面向 ChatGPT、Claude、Cursor、Cherry Studio、豆包电脑版等客户端的远程命理排盘与古籍检索 MCP 服务：提供八字四柱/大运/流年流月应期（自动处理 1986–1991 中国夏令时）、六爻纳甲起卦与月破旬空、紫微斗数、奇门遁甲、黄历择日等 8 项确定性排盘工具，以及可溯源书名篇章的古籍原文检索工具（`classic_search`）。工具只给客观盘面事实，解读由你的 AI 完成，无状态不留生辰（[接入指南](https://mcp.zhiming.life/guide) · [SKILL.md](https://mcp.zhiming.life/SKILL.md)）。 | 官方实现 🎖️, TypeScript/Python, 云服务 ☁️ (Streamable HTTP `https://mcp.zhiming.life/mcp`), 免费自助领钥匙（排盘每日 100 次，古籍检索新钥匙赠 3 次试查）。 |
 | [Awwwards MCP](https://github.com/INSANE0777/Awwwards-mcp) | 为 AI 编码 Agent 提供来自 Awwwards 获奖网站的设计灵感：按风格、行业、配色等检索案例并返回截图与元信息，供前端设计参考。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y awwwards-mcp`。 |
 
 ---
