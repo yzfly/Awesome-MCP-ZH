@@ -599,6 +599,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [aattaran/subagents-mcp](https://github.com/aattaran/subagents-mcp) | 零 API 费用的多模型 MCP 服务器（提供完整中文文档 `README.zh-CN.md`）：在 Claude Code 和 `claude.ai`（桌面/手机端）直接调用本地 Ollama（DeepSeek / Qwen / GLM）、Kimi Code 订阅（`kimi`）、Google Gemini（`agy` / `gemini`）、Codex 与 Claude 订阅，强制剥离 `*_API_KEY`、只读沙箱隔离并支持多轮恢复。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, 支持 stdio + Streamable HTTP (内置 OAuth 2.1 + PKCE), `npx -y github:aattaran/subagents-mcp`, 提供 3 个工具, MIT。 |
 | [antigravity-mcp](https://github.com/jackche8/antigravity-mcp) | 面向 Google Antigravity CLI (`agy`) 的本地常驻 Agent 中心、中英双语实时 Web 控制台（默认英文）、零依赖 Python SDK（`agy_sdk`）与严格项目隔离的 4 领域 OP `stdio` MCP 桥接（`agent`/`session`/`mcp`/`hub`，27 项操作），支持独立 `--gemini-dir` 隔离、全局追加/替换提示词倍率切换、5 文件 MCP 自动发现与热重连、三层防套娃及 Shell 零 Token 阻塞等待。 | 社区实现, Python 开发 🐍, 本地运行 🏠, MIT, FastAPI + SQLite WAL, `uv run agy-agent daemon`。 |
 | [cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) | 面向编码 Agent 的 AST 语义代码搜索（命令 `ccc`）：用 tree-sitter 按语法切块，嵌入向量存入 sqlite-vec，只对改动过的文件增量重建索引；默认本地嵌入模型，也可经 LiteLLM 调用 OpenAI、Voyage、Gemini、Ollama 等；另有相似代码查找（`ccc duplicates`）。提供 CLI、Skill 和 stdio MCP 服务器，支持 Claude Code、Codex、Cursor、OpenCode 等。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, Apache-2.0, `uv tool install --upgrade 'cocoindex-code[full]'` 后 `ccc mcp`, 已发布到官方 MCP Registry (io.github.cocoindex-io/cocoindex-code), 匿名遥测可关闭。 |
+| [Rush](https://github.com/phnx-labs/rush-mcp) | Rush 官方托管 MCP 服务器：Claude Code、Cursor 等客户端把任务交给 Rush 上的 Agent，每次运行都在独立的云端沙箱中完成；可等待、回复、停止任务并读取结果（带检查的 Pull Request、报告或文件），每一步与成本都有记录。 | 官方实现 (Phoenix) 🎖️, TypeScript 开发 📇, 云端服务 ☁️, MIT, 托管端点 `https://api.phoenix.so/mcp`（Streamable HTTP，OAuth 登录）。 |
 
 
 ---
@@ -1855,39 +1856,4 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) 快速、Pythonic 的 MCP 服务器与客户端构建框架，几行代码即可暴露工具、资源和提示词。
 - [fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) 零配置将现有 FastAPI 端点自动暴露为 MCP 工具，原生支持鉴权，轻松让 AI 调用你的 API。
 - [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) Go 语言的 MCP 实现，提供简洁的 API 用于快速构建 MCP 服务器，让工具与资源开发更高效。
-- [MCP Inspector](https://github.com/modelcontextprotocol/inspector) 官方可视化调试工具，可连接并交互测试任意 MCP 服务器，查看工具、资源、提示词，开发调试必备。
-- [QAmcp](https://github.com/QAmcp/qamcp-cli) 自动化 MCP 命令行测试工具，一键检测工具 Schema、异常处理、密钥泄漏与 Prompt 注入漏洞，支持 CI/CD 自动化集成。
-- [mcp-use](https://github.com/mcp-use/mcp-use) 开源 MCP 客户端库，几行代码即可让任意 LLM 连接并调用 MCP 服务器，快速构建自定义 Agent。
-- [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) MCP 官方 Go SDK，与 Google 合作维护，用于构建 MCP 服务器与客户端。
-- [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) MCP 官方 C#/.NET SDK，与 Microsoft 合作维护。
-- [modelcontextprotocol/rust-sdk](https://github.com/modelcontextprotocol/rust-sdk) MCP 官方 Rust SDK (rmcp)，适合高性能场景。
-- [modelcontextprotocol/ext-apps](https://github.com/modelcontextprotocol/ext-apps) MCP Apps 协议官方规范与 SDK，标准化在 AI 聊天界面中嵌入、由 MCP 服务器提供的交互式 UI。
-- [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp) 构建 MCP 服务器的 TypeScript 框架，简洁 API 快速暴露工具/资源/提示词。
-- [agentfront/frontmcp](https://github.com/agentfront/frontmcp) 构建 MCP 服务器的 TypeScript 框架：基于 Zod 的类型化工具、依赖注入、鉴权、测试、Agent 与任务，支持 MCP 2026-07-28，可部署到 Node、Vercel、AWS Lambda 与 Cloudflare Workers。
-- [langchain-ai/langchain-mcp-adapters](https://github.com/langchain-ai/langchain-mcp-adapters) 官方适配器，将 MCP 工具无缝接入 LangChain / LangGraph Agent。
-- [xmcp](https://github.com/basementstudio/xmcp) 免费、MIT 开源的 TypeScript MCP 服务器框架，支持基于文件的工具、资源与提示词发现、热重载、中间件和现有应用适配器；提供[文档与示例](https://xmcp.dev/docs)。
-- [LeanMeanCleanApps/CleanModelContextProtocol](https://github.com/LeanMeanCleanApps/CleanModelContextProtocol) 基于官方 C# SDK 的 .NET 10 MCP 服务器 `dotnet new` 模板，支持 Streamable HTTP，采用整洁架构，内置工具、资源、提示词、OpenTelemetry、可选 OAuth 与集成测试。
-
----
-
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=yzfly/Awesome-MCP-ZH&type=Date)](https://www.star-history.com/#yzfly/Awesome-MCP-ZH&Date)
-
----
-
-## 贡献指南
-
-想加点料？欢迎贡献！  
-- Fork 项目，改完提 PR。  
-- 有新服务器、教程？直接加进来。  
-- 提交前请阅读 [贡献指南 CONTRIBUTING.md](CONTRIBUTING.md)，了解收录标准与格式规范。  
-
----
-
-## 许可证
-
-本项目基于 MIT 许可证，自由使用和修改，请保留版权声明。  
-Copyright (c) 2025 云中江树
-
----
+- [MCP Inspector](https://github.com/modelcontextprotocol/inspector) 官方可视化调试工具，可连接并交互测试任意 MCP 服务器，查看工具、资�
