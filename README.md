@@ -468,6 +468,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [anomalyco/browse](https://github.com/anomalyco/browse) | 让 AI Agent 使用你自己的真实浏览器（已有标签页、登录状态与扩展）：MCP Server 搭配 Chromium 扩展，Agent 在独立标签组里用 Playwright 打开和操作页面、截图、读取内容。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT。 |
 | [agent360dev/browser-mcp](https://github.com/agent360dev/browser-mcp) | 通过 Chrome 扩展让 AI 代理操作你已登录的真实 Chrome；遇到双因素验证码、验证码或需要人做决定时，会在屏幕上询问你，然后继续。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, MIT, `npx -y @agent360/browser-mcp@latest` + Chrome 扩展。 |
 | [goodnight000/api-anything](https://github.com/goodnight000/api-anything) | 让 AI 代理把没有开放 API 的网站当作 API 调用：从网站自己的请求中学习一次读取操作，之后以 JSON 形式通过 MCP、命令行或代码调用；能用普通 HTTP 时不开浏览器，网站改版后可修复操作。内置 114 个站点、323 个只读操作。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, `npx -y api-anything setup`, MIT 许可。 |
+| [money-md-mcp-actor](https://github.com/mheci/money-md-mcp-actor) | 零依赖纯 Node.js 网页转 Markdown 与 `llms.txt` 生成器：抓取时保留表单 `<input>`/`<textarea>`/`<select>` 实时状态，内置 `robots.txt` 遵守与硬性页面预算上限，同时提供原生 stdio MCP Server 与 Apify Actor。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, MIT, `node src/mcp.mjs`（暴露 `fetch_form_markdown` 与 `generate_llms_txt` 工具）。 |
 ---
 
 ### 💻 开发与代码执行
