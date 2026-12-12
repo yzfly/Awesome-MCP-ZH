@@ -383,6 +383,14 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **链接**：[GitHub 仓库](https://github.com/borjasolerme/Openpals)  
   - **Tips**：Apache-2.0 协议，TypeScript 开发；提供 Apple 芯片 Mac 应用，Linux 可从源码构建（测试版）；可运行在本机、VPS 或家里的 Mac 上，手机可通过浏览器使用。
 
+- **VelCode**  
+  - **简介**：基于开源项目 t3code 定制的多模型 AI 编程工作台（macOS / Windows 桌面端 + Android 手机端），内置统一 MCP 客户端与延迟加载代理，一站式驱动 Claude Code、Codex CLI 与 Gemini CLI。  
+  - **功能**：在「设置 → Skills & MCP」中一处添加本地（stdio）与远程（HTTP / SSE）MCP Server，自动跨 Claude Code、Codex 与 Gemini CLI 同步；内置延迟加载代理（按需展开工具定义以降低上下文 Token 占用）与一键连通性检测；支持导入现有配置，并可配合 Android 手机端远程审阅 Diff 与审批工具执行。  
+  - **链接**：[GitHub Releases](https://github.com/pumpkinn-sn/huanvel-studio-releases) | [下载与说明](https://huanvel.com/download/) | [接入文档](https://huanvel.com/docs/velcode/)  
+  - **截图**：  
+    ![VelCode 统一 Skills 与 MCP 中心](https://huanvel.com/download/screenshots/velcode-tools-mcp.webp)  
+  - **Tips**：免费使用（基于 MIT 开源项目 t3code 定制），支持 macOS / Windows 桌面端与 Android 手机端，兼容自带 API Key / 官方 CLI 登录与自定义端点，应用原生支持简体中文。
+
 ## MCP 服务器精选列表
 
 模型上下文协议 (MCP) 服务器是赋予 AI 模型与外部工具、数据和系统交互能力的“工具箱”。以下是按不同应用场景精选的 MCP 服务器列表，按场景和质量（官方/参考 > 常用/成熟 > 社区/特定）排序，方便中文用户查找和使用。
