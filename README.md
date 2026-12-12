@@ -1641,6 +1641,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 ### 🛠️ 其他实用工具与集成
 
+- [comsol-mcp](https://github.com/lesong521-cell/COMSOL-MCP) - 校验优先的 COMSOL Multiphysics 多物理场仿真 MCP 服务器（18 个工具，支持零许可证 Mock 离线试跑、`.mph` 离线解析、空间边界识别、Python/Java 双导出及 COMSOL 6.4 真机解析验证）。
 *(包括计算器、API 集成、特定平台工具、聚合器、框架辅助等)*
 
 | 名称                                                                               | 中文介绍                                                                                                     | 备注                                                                                                       |
