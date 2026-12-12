@@ -1306,6 +1306,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Velma MCP](https://github.com/modulate-ai/velma-mcp) | Modulate Velma 语音 AI 的本地 MCP 服务器，提供 12 个工具：语音转写、深度伪造语音与 AI 音乐检测、PII 脱敏、情绪、口音、语种与音频事件识别。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, 需要 Velma API Key，uvx 从 GitHub 安装。 |
 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 给编码 Agent 一个本地视频编辑器：42 个基于 FFmpeg 的工具（剪辑、拼接、字幕、调色、转码等），带机器可读的调用约定，Agent 编辑后会自行检查输出结果；无云端、无需 API Key。 | 社区实现, Python 开发 🐍, 本地运行 🏠, 跨平台 🍎🪟🐧, MIT, `npx -y ffmpeg-skill`，同时提供 MCP Server 与 Agent Skill。 |
 | [Clips Kitty](https://github.com/ColinGPT9/clips-studio) | 开源 Windows 桌面应用，内置 MCP 服务器：让 AI 把长视频或 Twitch、Kick、YouTube 直播回放加入队列，切成带字幕的 9:16 竖屏短视频，查看和导出片段，并规划发布。转写、高光挑选和说话人跟踪都在本机运行。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, Apache-2.0, stdio 方式接入（`claude mcp add clips-kitty -- python main.py mcp`，安装版为 `api.exe mcp`），驱动本机 127.0.0.1 上的 Clips Kitty 引擎。 |
+| [Hookcut MCP](https://github.com/CancelYourSaas/hookcut-mcp) | 开源本地 MCP 服务器，将长视频（播客、访谈、演讲、录屏等）剪辑为带品牌样式与动态字幕的竖屏短视频：由 AI 助手读取词级转录并挑选打分片段，本地完成构图追踪、字幕渲染与 MP4 导出，无需按分钟付费或上传云端。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, 跨平台 🍎🪟🐧, MIT, stdio (`npx -y @cancelyoursaas/hookcut-mcp`), 需 uv 与 ffmpeg。 |
 
 ---
 
