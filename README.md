@@ -1611,6 +1611,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [yuna0x0/anilist-mcp](https://github.com/yuna0x0/anilist-mcp)          | 集成 AniList API 的 MCP 服务器，用于动漫和漫画信息。                                                  | 社区实现, TypeScript 开发 📇, 云服务 ☁️, 动漫/漫画信息 (AniList)。                           |
 | [Aseprite AI Artist](https://github.com/with-pebbly/aseprite-ai-artist) | 让编码 Agent 直接在你已打开的 Aseprite 窗口里逐像素绘制像素画和动画，每一步都可用 Ctrl+Z 撤销；提供 MCP Server 与配套 Skills。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, 需本机安装 Aseprite。 |
 | [Awwwards MCP](https://github.com/INSANE0777/Awwwards-mcp) | 为 AI 编码 Agent 提供来自 Awwwards 获奖网站的设计灵感：按风格、行业、配色等检索案例并返回截图与元信息，供前端设计参考。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y awwwards-mcp`。 |
+| [CardMove BaZi / Qi Men / I Ching MCP](https://github.com/lkj1998/cardmove-bazi-mcp) | 确定性东方历法与易经 MCP 服务器：提供 NOAA 均时差真太阳时八字排盘（含 CERN Zenodo DOI `10.5281/zenodo.25019485` 22 条精确到秒基准与 2027 丁未立春跨日验证）、香港天文台节气基准时家奇门九宫盘、64 卦查询与中国黄历。 | 官方实现 🎖️, JavaScript / Python, 云端/本地 🏠☁️, MIT, 无需 API Key，`npx -y cardmove-bazi-mcp` / `pip install cardmove-bazi` / 免鉴权远程 Streamable HTTP `https://nextmove.im/mcp`（Glama 全 5 工具 Grade A）。 |
 
 ---
 
