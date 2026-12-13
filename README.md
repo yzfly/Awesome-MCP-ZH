@@ -315,6 +315,13 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **链接**：[官网](https://getoffgridai.co) | [GitHub 仓库](https://github.com/off-grid-ai/OGAD)  
   - **Tips**：AGPL-3.0 开源，支持 macOS（Apple Silicon）、Windows、Linux；适合想用本地模型调用 MCP 工具、数据不出本机的用户。
 
+- **aiboom-studio**  
+  - **简介**：开源、零运行时依赖的本地 AI 视频/图片/音乐创作工作台与 MCP 客户端（MIT 协议）。  
+  - **功能**：通过 Streamable HTTP JSON-RPC 2.0 接入 `aiboom.ai/mcp`（支持 `catalog` / `quote` / `start` / `status` 四个工具，生成前两步确认报价防止误扣费，成品自动下载至本机磁盘并支持 Range 播放）；也提供开放的 `ProviderAdapter` / BYOK 接口以接入自建或本地生成服务。  
+  - **链接**：[GitHub 仓库](https://github.com/tenlyra-ai/aiboom-studio) | [npm](https://www.npmjs.com/package/aiboom-studio)  
+  - **安装**：`npx aiboom-studio`（或 `docker compose up -d`）  
+  - **Tips**：MIT 开源，Node.js 20+ 原生 ESM 无第三方依赖；默认仅监听 `127.0.0.1`，内置 Host/Origin 校验、会话 Token、无 `unsafe-inline` CSP、0600 密钥权限与 SSRF DNS 校验。
+
 - **其他MCP客户端资源**  
   - [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients)
 
