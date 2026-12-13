@@ -1109,6 +1109,8 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 ### 📊 数据分析、处理与可视化
 
+- **[PeptideCompare.co](https://peptidecompare.co/developers)** - 免认证远程 MCP 服务器 (`https://peptidecompare.co/mcp`)，提供 455 家美国处方肽与 NAD+ 远程医疗诊所的核实自费价格对比与 FDA 503A 状态查询（CC BY 4.0 开放数据集 DOI: `10.5281/zenodo.25139094`）。
+
 *(让 AI 能够处理表格数据、生成图表、进行数据探索等)*
 
 | 名称                                                                 | 中文介绍                                                                                                 | 备注                                                                                                         |
@@ -1859,33 +1861,4 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 - [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) MCP 官方 Go SDK，与 Google 合作维护，用于构建 MCP 服务器与客户端。
 - [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) MCP 官方 C#/.NET SDK，与 Microsoft 合作维护。
 - [modelcontextprotocol/rust-sdk](https://github.com/modelcontextprotocol/rust-sdk) MCP 官方 Rust SDK (rmcp)，适合高性能场景。
-- [modelcontextprotocol/ext-apps](https://github.com/modelcontextprotocol/ext-apps) MCP Apps 协议官方规范与 SDK，标准化在 AI 聊天界面中嵌入、由 MCP 服务器提供的交互式 UI。
-- [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp) 构建 MCP 服务器的 TypeScript 框架，简洁 API 快速暴露工具/资源/提示词。
-- [agentfront/frontmcp](https://github.com/agentfront/frontmcp) 构建 MCP 服务器的 TypeScript 框架：基于 Zod 的类型化工具、依赖注入、鉴权、测试、Agent 与任务，支持 MCP 2026-07-28，可部署到 Node、Vercel、AWS Lambda 与 Cloudflare Workers。
-- [langchain-ai/langchain-mcp-adapters](https://github.com/langchain-ai/langchain-mcp-adapters) 官方适配器，将 MCP 工具无缝接入 LangChain / LangGraph Agent。
-- [xmcp](https://github.com/basementstudio/xmcp) 免费、MIT 开源的 TypeScript MCP 服务器框架，支持基于文件的工具、资源与提示词发现、热重载、中间件和现有应用适配器；提供[文档与示例](https://xmcp.dev/docs)。
-- [LeanMeanCleanApps/CleanModelContextProtocol](https://github.com/LeanMeanCleanApps/CleanModelContextProtocol) 基于官方 C# SDK 的 .NET 10 MCP 服务器 `dotnet new` 模板，支持 Streamable HTTP，采用整洁架构，内置工具、资源、提示词、OpenTelemetry、可选 OAuth 与集成测试。
-
----
-
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=yzfly/Awesome-MCP-ZH&type=Date)](https://www.star-history.com/#yzfly/Awesome-MCP-ZH&Date)
-
----
-
-## 贡献指南
-
-想加点料？欢迎贡献！  
-- Fork 项目，改完提 PR。  
-- 有新服务器、教程？直接加进来。  
-- 提交前请阅读 [贡献指南 CONTRIBUTING.md](CONTRIBUTING.md)，了解收录标准与格式规范。  
-
----
-
-## 许可证
-
-本项目基于 MIT 许可证，自由使用和修改，请保留版权声明。  
-Copyright (c) 2025 云中江树
-
----
+- [modelcontextprotocol/ext-apps](https://github.com/modelcontex
