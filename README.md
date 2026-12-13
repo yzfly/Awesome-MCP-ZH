@@ -315,6 +315,12 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **链接**：[官网](https://getoffgridai.co) | [GitHub 仓库](https://github.com/off-grid-ai/OGAD)  
   - **Tips**：AGPL-3.0 开源，支持 macOS（Apple Silicon）、Windows、Linux；适合想用本地模型调用 MCP 工具、数据不出本机的用户。
 
+- **IteraBot**
+  - **简介**：跨平台桌面 AI 智能体工作台（Windows / macOS / Linux），内置 MCP 客户端，支持本地工作流与云端多模型 BYOK。
+  - **功能**：可在图形界面中接入并管理 stdio 与 HTTP MCP 服务器，支持工具发现与会话级权限控制；提供多工作区并行任务、本地持久记忆、Inline 人工审批门控，以及 OpenAI / Anthropic / Gemini / IteraCompute 等兼容端点的自带密钥接入。
+  - **链接**：[官网](https://iteracompute.com/harness/) | [Microsoft Store](https://apps.microsoft.com/detail/9MT45W3LQC6N) | [安装包与发布仓库](https://github.com/IteraCompute/IteraBot-Releases)
+  - **Tips**：提供 Windows（Microsoft Store 及 NSIS 安装包）、macOS（DMG）与 Linux（AppImage / DEB）版本，内置开箱即用的桌面 Agent 环境。
+
 - **其他MCP客户端资源**  
   - [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients)
 
