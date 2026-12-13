@@ -1762,6 +1762,12 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 
 - [Persona](https://github.com/jayamitkatariya/personacli) - Local-first personal workspace: notes, tasks, and AI chat over plain Markdown files. Connects to Ollama for free private AI.
+- **MOSS（OpenAI / Anthropic 双协议网关）**
+  - **简介**：一个 Key 接入 42 款真名模型，同时兼容 OpenAI 与 Anthropic 协议，可直接给 Cherry Studio、Cursor、Cline 等客户端当统一 Base URL。
+  - **功能**：内置 Claude Code / Cursor / Cline / Cherry Studio / Continue / Open WebUI 六套配置模板，按真名模型计费，请求与响应正文不落盘。
+  - **链接**：[配置模板](https://github.com/Evergre7n/moss-configs) | [官网](https://www.moss.online/go/nav)
+  - **Tips**：已装 Cherry Studio 或 Cursor 的读者，只改 Base URL 与模型名即可接入，无需再维护多把 Key。
+
 ## MCP 更多玩法
 
 * [mcp-agent](https://github.com/lastmile-ai/mcp-agent): Build effective agents using Model Context Protocol and simple workflow patterns
