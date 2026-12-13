@@ -820,6 +820,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 | 名称                                                                 | 中文介绍                                                                                           | 备注                                                                                        |
 | :------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------ |
+| [SignalGrid MCP](https://github.com/ErikBahena/signalgrid-mcp) | 零代理 B2B 企业情报与招聘信号 MCP 服务器：提供一键 360° 企业档案、毫秒级 DNS 内部 SaaS 技术栈识别、7 大官方 ATS 实时招聘信号（938+ 企业）、网页转 LLM Markdown/AEO 审计与批量邮箱可用性校验。 | 官方实现 🎖️, TypeScript/JS 📇, 云端远程 ☁️, MIT, 官方 MCP Registry `io.github.ErikBahena/signalgrid-mcp`, [signalgrid-api.vercel.app](https://signalgrid-api.vercel.app)。 |
 | [Secret MCP](https://github.com/yyeongjin/secret_mcp) | 搜索近期 GDWEB 设计参考，并通过 MCP Sampling 将每个结果转换为可直接用于实现的设计规格。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, 官方 MCP Registry `io.github.yyeongjin/secret-mcp`, `npx -y secret-design-mcp`。 |
 | [The SEO Agent MCP](https://github.com/jeremy665/theseoagent-mcp) | 面向网站技术 SEO 审计、关键词规划与内容发布工作流的开源 MCP 服务器（由 The SEO Agent 提供）。 | 社区实现, TypeScript 开发 📇, MIT, [theseoagent.ai](https://www.theseoagent.ai) |
 | [AdMapix](https://github.com/fly0pants/admapix) | 广告创意检索 MCP：按关键词、平台、国家、语言和日期搜索全球广告素材并返回结构化数据，适合竞品广告研究与市场分析（工具 `search_creatives`）。 | 社区实现, Python 开发 🐍, 本地运行 🏠, `pip install admapix-mcp`, 需 AdMapix API Key。 |
