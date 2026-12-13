@@ -1742,6 +1742,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [ev-diagnosis-mcp](https://github.com/1ouxilisi/ev-diagnosis-mcp) | 新能源汽车维修诊断：故障码查询、结构化诊断结论（原因按概率排序 / 检查顺序先不花钱后花钱 / 报价分档）、190 条中文实战维修经验、44 条车型通病映射。896 条标准 DTC 取自 ModelScope 公开数据集。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, MIT, 零依赖、纯本地数据、不联网。 |
 | [PFS Free Domains](https://github.com/PublicFreeSuffix/PublicFreeSuffix) | 免费域名注册与管理 MCP：跨 7 个在用公共后缀查询并注册免费域名，管理 DNS 记录、WHOIS 查询、SSL 证书与免费静态托管。 | 官方实现 (PublicFreeSuffix) 🎖️, 云服务 ☁️, 远程端点 `https://s.eus/api/mcp/pfs` (Streamable HTTP), OAuth 2.1（授权码+PKCE 回环 / Device Flow / CIMD）, 已收录官方 MCP Registry (`io.github.PublicFreeSuffix/free-domains`), MIT。 |
 | [字帖库 (Zitieku)](https://www.zitieku.com/developers/) | 免费在线汉字与英文可打印字帖生成 MCP 服务：提供 24 种 A4 练字模板（田字格/米字格、声调拼音、累积笔顺、姓名练字、古诗、0–9 数字、英文四线三格等），返回可预览、调整与导出 300 dpi PDF 的字帖链接。 | 官方实现 (字帖库) 🎖️, 云服务 ☁️, 免鉴权远程 Streamable HTTP 端点 `https://www.zitieku.com/mcp`, 2 个只读工具（`list_templates`、`create_worksheet`）, 配套开源 Skill [bryancat/zitieku-print](https://github.com/bryancat/zitieku-print)（MIT-0）。 |
+| [FlicLabs/mylastwill-mcp](https://github.com/FlicLabs/mylastwill-mcp) | 免费 501(c)(3) 非营利组织 MyLastWill.org 官方远程 MCP 服务器与 Agent Skill（15 个工具，零认证）：起草美国遗嘱与遗嘱附录、生成慈善遗赠条款、查询 IRS 501(c)(3) 慈善机构 EIN、检索美国 50 州遗嘱签署/法定继承/遗嘱认证规则、审计受益人冲突并测算遗产税与 IRA 慈善节税效果（[文档](https://mylastwill.org/agents/)）。 | 官方实现 🎖️, 云服务 ☁️, 跨平台 🍎🪟🐧, MIT, Streamable HTTP 远程端点 `https://mylastwill.org/mcp`，无需 API Key，15 个工具。 |
 
 ---
 
