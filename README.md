@@ -1073,6 +1073,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [AlphaSift](https://github.com/ZhuLinsen/alphasift) | 多市场量化选股、AI 公告排雷与公开 T+N 胜率验证 MCP 服务器：覆盖 A股/美/港/日/韩/台/印 7 大市场、12 套 YAML 多因子与行业正交策略、250 日 9 套 K 线形态扫描及严格无前视 Walk-Forward（情绪×套牢盘）样本外回放，提供 11 个标准 MCP 工具与 3 项只读资源；纯规则模式零 API Key，可选 LLM 遇重大利空代码级封顶 35 分，附实时公开纸面看板 `https://alphasift.zhulinsen.tech/`。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, 跨平台 🍎🪟🐧, Apache-2.0, 免 API Key, `pip install alphasift` 接 `alphasift mcp`。 |
 
 ---
+- [ClawGuard](https://github.com/ApatheticMioz/clawguard) - 零依赖的 AI Agent 基础设施安全扫描器：审计 harness 配置、MCP 服务器定义与 SKILL.md 技能，26 条规则对应 2026 事件记录；CLI / GitHub Action / Docker / MCP 服务器。
 - [SpendShield](https://github.com/felixpg13-glitch/spendshield) - AI Agent 支付授权层(policy control plane): ALLOW/APPROVAL/DENY 三态决策 + 理由码, 策略生命周期, 防篡改审计链; 内置 MCP server(pip install spendshield)
 
 ### 📁 文件系统与存储
