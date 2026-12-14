@@ -382,6 +382,11 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **功能**：在「Apps → MCP servers」中添加自己运行的 MCP 服务器，也可通过 Composio 连接 Gmail、Slack、GitHub、Notion 等应用，并按 bot 选择可用的应用；每个 bot 有自己的记忆、技能和自动化（定时、Webhook 或应用事件触发），bot 之间可以互相分派任务。  
   - **链接**：[GitHub 仓库](https://github.com/borjasolerme/Openpals)  
   - **Tips**：Apache-2.0 协议，TypeScript 开发；提供 Apple 芯片 Mac 应用，Linux 可从源码构建（测试版）；可运行在本机、VPS 或家里的 Mac 上，手机可通过浏览器使用。
+- **Ducoro**  
+  - **简介**：面向长期工作与生活目标的本地优先个人 AI 搭档工作空间，内置 MCP 客户端、本地目录挂载与 Mac 原生应用连接器。  
+  - **功能**：支持添加本地与远程 MCP 服务器，并可通过账号级连接器目录接入 Gmail、GitHub、Notion 等外部应用及 Mac 原生应用（日历、提醒事项、备忘录、通讯录、邮件、快捷指令等）；通过统一控制层将 MCP 能力按需注入 Claude Code、Codex、Pi Agent（自有 API Key 与本地模型）及内置引擎，支持定时空间维持、交互式 HTML 展板与手机浏览器端到端加密远程审批。  
+  - **链接**：[官网](https://ducoro.ai/zh/) | [连接器与 MCP 文档](https://ducoro.ai/zh/docs/files-and-connectors/) | [官方插件目录](https://github.com/ducoro/plugins)  
+  - **Tips**：闭源，文档与官方插件目录公开；提供 Apple 芯片 Mac 桌面端（macOS 15+）及 macOS、Windows、Linux 后台服务；接入自有 Coding Agent 订阅、API Key 或本地模型永久免费，另有可选托管服务会员。
 
 ## MCP 服务器精选列表
 
