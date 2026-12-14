@@ -1522,7 +1522,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [seisin](https://github.com/carlostapiacl/seisin) | 给每个 AI Agent 划分各自的目录和密钥，由操作系统内核强制执行（macOS 用 Seatbelt，Linux 用 bubblewrap）；被拒绝时会说明该文件归哪个 Agent 所有。`seisin mcp` 提供只读 MCP 服务器，让 Agent 查询自己的处境：可写范围、为何被拒、待处理的授权请求、最近的活动。授权只能由人在终端或控制台完成。 | 社区实现, JavaScript/Node 开发 📇, 本地运行 🏠, 🍎🐧, stdio, MIT, `npm install -g seisin` 后运行 `seisin mcp`。 |
 | [keyreeve](https://github.com/carlostapiacl/keyreeve) | Mac 上的 API 密钥保险库：密钥密封在本机，Agent 可以使用却看不到明文。`use_key` 以同样格式的替身值运行命令，本地代理只在发往该密钥所属服务商的请求中填入真实密钥，使用前经指纹批准；还能检查密钥是否仍有效、属于谁，并（实验性）按配方轮换密钥。 | 社区实现, Swift/Rust 开发 🦀, 本地运行 🏠, 🍎（Linux 仅命令行，无保险库）, stdio, MIT, `brew install --cask carlostapiacl/tap/keyreeve`，MCP 入口 `keyreeve-vault mcp`。 |
 | [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | AI 智能体代码的确定性静态扫描器：检查 Claude Agent SDK、OpenAI Agents SDK、Google ADK、MCP 服务器、LangGraph、CrewAI 等代码中的可靠性与安全缺口（如工具描述含糊、缺少超时、缺少护栏），输出 JSON/SARIF；`trustabl mcp` 以 stdio MCP 服务器方式提供扫描工具。 | 官方实现 🎖️, Go 开发 🏎️, 本地运行 🏠, 跨平台 🍎🪟🐧, `brew install trustabl/tap/trustabl`。 |
-| [Ghost Reports](https://github.com/ghostreports/ghost-reports) | 面向 AI 代理的事实核验远程 MCP 服务器：检查 npm/PyPI 包是否存在及仿冒风险、软件包版本的已知漏洞、论文或 DOI 是否真实及是否被撤稿、美国判例与联邦法律引用是否对应真实文本、公司是否存在，以及加密地址是否在 OFAC 制裁名单上；每个答案附带来源链接、UTC 时间和 SHA-256 哈希的收据，可按 ID 免费重新获取。前 10 次检查免费。 | 官方实现 🎖️, 云服务 ☁️, Streamable HTTP 远程端点, 按次付费（x402，Base 上的 USDC）或预付费额度。 |
+| [Ghost Reports](https://github.com/ghostreports/ghost-reports) | 面向 AI 代理的事实核验远程 MCP 服务器：检查 npm/PyPI 包是否存在及仿冒风险、软件包版本的已知漏洞、论文或 DOI 是否真实及是否被撤稿、美国判例与联邦法律引用是否对应真实文本、公司是否存在，以及加密地址是否在 OFAC 制裁名单上；每个答案附带来源链接、UTC 时间和 SHA-256 哈希的收据，可按 ID 免费重新获取。前 5 次检查免费。 | 官方实现 🎖️, 云服务 ☁️, Streamable HTTP 远程端点, 按次付费（x402，Base 上的 USDC）或预付费额度。 |
 
 ---
 
