@@ -1075,6 +1075,8 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 ---
 - [SpendShield](https://github.com/felixpg13-glitch/spendshield) - AI Agent 支付授权层(policy control plane): ALLOW/APPROVAL/DENY 三态决策 + 理由码, 策略生命周期, 防篡改审计链; 内置 MCP server(pip install spendshield)
 
+- [QiJi11/offlinecsv-mcp-server](https://github.com/QiJi11/offlinecsv-mcp-server) 零依赖本地/远程双模 MCP 服务器（stdio + Streamable HTTP + Railway 一键模板），提供可逆 PII 脱敏恢复、Luhn 银行卡/IBAN 校验、CSV 清洗与美国 DDP 关税估算共 6 个工具。
+
 ### 📁 文件系统与存储
 
 *(让 AI 能够访问本地文件、操作云存储等)*
