@@ -383,6 +383,12 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **链接**：[GitHub 仓库](https://github.com/borjasolerme/Openpals)  
   - **Tips**：Apache-2.0 协议，TypeScript 开发；提供 Apple 芯片 Mac 应用，Linux 可从源码构建（测试版）；可运行在本机、VPS 或家里的 Mac 上，手机可通过浏览器使用。
 
+- **HachiNeo**  
+  - **简介**：免 Root 纯原生 144Hz 安卓本地 AI 编程工作站（免费闭源 · 零广告零遥测，衍生自 Apache-2.0 基线 `hachimia`），内置可视化 MCP 客户端管理与可选本机设备工具 MCP 服务器。  
+  - **功能**：支持在应用「扩展」页可视化增删改本地与远程 MCP 服务器（令牌仅显示名称不回显），工作区 `.mcp.json` 须经显式项目信任核验后才启动；自带可选设备工具 MCP（无障碍读屏点按、通知、剪贴板、应用拉起与文件分享，默认关闭并具生物识别与银行/支付宝/2FA 硬拦截）；纯 Java 零套壳界面（日常实测 270+Hz 余量、0% 掉帧）、Android 16+ 全厂商原生工作岛（灵动胶囊/流体云/超级岛），直连官方原版 Antigravity CLI（`agy`）与 Gemini，本地直跑 19 模块 329 个免 Root Termux Linux 工具链。  
+  - **链接**：[GitHub 仓库](https://github.com/chenshi723/hachineo) | [中文文档](https://github.com/chenshi723/hachineo/blob/main/README.zh-CN.md)  
+  - **Tips**：免费闭源（零广告、零第一方遥测，核心状态机经 7 个 Lean 4.36.0 模型 304 条公开定理形式化验证）；提供 `hachineo.apk`（SDK 28）与 `hachineo-36.apk`（SDK 36）双包，Android 8.0+ arm64 可直接安装。
+
 ## MCP 服务器精选列表
 
 模型上下文协议 (MCP) 服务器是赋予 AI 模型与外部工具、数据和系统交互能力的“工具箱”。以下是按不同应用场景精选的 MCP 服务器列表，按场景和质量（官方/参考 > 常用/成熟 > 社区/特定）排序，方便中文用户查找和使用。
