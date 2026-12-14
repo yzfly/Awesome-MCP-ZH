@@ -1588,6 +1588,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [yurineko73/Godot-MCP-Native](https://github.com/yurineko73/Godot-MCP-Native) | Godot 开源引擎的 MCP 插件，使用 Godot 原生 HTTP 实现 MCP Server，无需安装依赖、开箱即用，支持常见 Godot 引擎操作与多种 AI 工具调用。 | 社区实现, GDScript 开发, 本地运行 🏠, Godot 原生实现, 无依赖。 |
 | [HappyLifeOk/cc-3-8-x-mcp](https://github.com/HappyLifeOk/cc-3-8-x-mcp) | Cocos Creator 3.8.x 的 MCP 服务 + 离线 CLI，把编辑器的场景 / 资源 / 预览 / 构建 / 进程控制暴露给 AI 客户端，并附带 headless prefab 读写与命令行打包。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, Cocos Creator 引擎集成, Apache 2.0。 |
 | [Keeno-Corp/paprika3d](https://github.com/Keeno-Corp/paprika3d) | 面向 Three.js、React Three Fiber 与 WebGL 游戏及 3D 页面的 MCP 服务器与 Claude Code 插件：在暂停且可复现时钟的无头 Chrome 中打开场景、截图并检查可见/缺失网格、按帧精确输入试玩、分析帧率与 Draw Call 性能、检索 57,000+ CC0/CC BY 3D 模型与 PBR 贴图，并一键发布预览链接（[文档](https://paprika3d.com/docs)）。 | 官方实现 🎖️, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, Apache-2.0, `npx -y paprika3d serve`。 |
+| [YANW-RGB/game-server-ram-benchmarks](https://github.com/YANW-RGB/game-server-ram-benchmarks) | 联机游戏开服基准与运维 MCP 服务器（CoopRank）：提供 72 款多人联机游戏（幻兽帕鲁、我的世界、雾锁王国、英灵神殿、僵尸毁灭工程等）的实测内存估算公式、TCP/UDP 防火墙端口与 UFW 规则、123 篇故障排查指南及主机成本对比，共 6 个只读工具。 | 官方实现 🎖️, 远程 MCP (Streamable HTTP) ☁️, 免鉴权端点 `https://cooprank.com/api/mcp`, Official MCP Registry (`io.github.YANW-RGB/cooprank-mcp`)。 |
 
 ---
 ### 🏛️ 艺术与文化
