@@ -60,6 +60,7 @@
 - [许可证](#许可证)
 
 ---
+- [Teleion Org Brain](https://github.com/aidonerightcorp/teleion-org-brain-grok-plugin) - Remote Streamable HTTP OAuth 2.1 MCP server (`https://app.teleionlabs.com/mcp/v1`, Official MCP Registry `com.teleionlabs.app/teleion-org-brain`) with deterministic draft `HOLD` guardrails & live [Directory](https://app.teleionlabs.com/directory).
 
 ## MCP 是什么？
 
