@@ -1232,6 +1232,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [JustFill MCP (justfill-mcp)](https://github.com/mrmaciej1/justfill-mcp) | 面向现有 PDF 表单（含扫描件与扁平 PDF）的 MCP 服务器：让 AI 检测并审阅字段布局，基于结构化 JSON 数据填充 PDF 并复用已审阅的表单模板；在线文档见 [justfill.app/mcp](https://justfill.app/mcp)。 | 官方实现 (JustFill) 🎖️, Python 开发 🐍, 云端/本地 ☁️🏠, 远程端点 `https://justfill.app/api/mcp` (OAuth) 或 `uvx justfill-mcp`, MIT, PDF 表单自动填充。 |
 | [Kept](https://github.com/keptinventory/kept) | 自托管的个人物品清单：记录你拥有的每件东西及其存放位置，内置 AI 助手与 MCP Server，可让 Agent 查询、登记和整理物品。 | 官方实现 🎖️, TypeScript 开发 📇, 自托管 🏠, AGPL-3.0, 支持 Docker 部署。 |
 | [dislop](https://github.com/dislop-ai/dislop) | 面向中英文 Markdown、Word（.docx）、PPT（.pptx）与网页 UI 的离线去 AI 味检查及改稿数字保真验证 MCP 服务器（Node 20+ / Python 3.10+ 双引擎），识别聊天残留客套话、空链接、二阶套话与改稿丢失的数字限定词。 | 官方实现 🎖️, JavaScript / Python 开发 📇🐍, 云端/本地 🏠☁️, 跨平台 🍎🪟🐧, Apache-2.0, `npx dislop mcp` / `uvx dislop mcp` 或远程 `https://dislop.com/mcp`。 |
+| [NidoOffice MCP](https://github.com/stevedat/nidooffice-mcp) | 本地优先办公套件 NidoOffice 官方 MCP 服务器（共 33 个工具）：在本地直接创建、读取、转换、合并、视觉渲染和字节保真编辑 Word（`.docx`）、Excel（`.xlsx`，原生 Rust 计算引擎）、PowerPoint（`.pptx`，含排版几何检查）与 PDF 文档，无需上传云端。 | 官方实现 (NidoOffice) 🎖️, Node.js + Rust 📇🦀, 本地运行 🏠, stdio / Streamable HTTP, 跨平台 🍎🪟🐧, 引导器与 Skill 为 MIT，NidoOffice Standard 桌面端免费闭源, `nidooffice mcp install all` 或 `npx -y github:stevedat/nidooffice-mcp`，文档 https://office.nido-holdings.com/ai-mcp。 |
 
 ---
 
