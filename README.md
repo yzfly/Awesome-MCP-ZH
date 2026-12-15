@@ -445,6 +445,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [flutter-skill](https://github.com/ai-dashboad/flutter-skill) | AI驱动的E2E测试MCP服务器，支持Flutter、iOS、Android、Web、Electron、Tauri、KMP、React Native、.NET MAUI等8个平台。 | 社区实现, Dart 开发, E2E跨平台测试。                                                |
 | [eyalzh/browser-control-mcp](https://github.com/eyalzh/browser-control-mcp) | 与浏览器扩展配对，使 LLM 客户端能控制用户的 Firefox 浏览器。              | 社区实现, TypeScript 开发 📇, 本地运行 🏠.                                        |
 | [kimtth/mcp-aoai-web-browsing](https://github.com/kimtth/mcp-aoai-web-browsing) | 使用 Azure OpenAI 和 Playwright 的最小化 MCP 服务器/客户端实现。           | 社区实现, Python 开发 🐍, 本地运行 🏠.                                             |
+| [Moltskin Browser](https://github.com/yushui2022/Moltskin-Browser) | 让 AI 在相互隔离的本地 Chromium 环境里操作网页、填写表单和截图，可同时验证多个测试账号的操作流程。 | Python 开发 🐍，本地运行 🏠，跨平台 🍎🪟🐧，MIT 许可证。 |
 | [ndthanhdev/mcp-browser-kit](https://github.com/ndthanhdev/mcp-browser-kit) | 用于与 manifest v2 兼容浏览器交互的 MCP 服务器。                         | 社区实现, TypeScript 开发 📇, 本地运行 🏠.                                        |
 | [RAG Web Browser](https://github.com/apify/mcp-server-rag-web-browser) | Apify 开源工具，执行网页搜索、抓取 URL 并以 Markdown 格式返回内容。                | 社区实现 (Apify), TypeScript 开发 📇, 结合 RAG 的网页浏览 ☁️。                    |
 | [scrapling-fetch](https://github.com/cyberchitta/scrapling-fetch-mcp) | 从有反爬虫措施的网站获取文本内容。                                                | 社区实现, Python 开发, 突破反爬。                                               |
