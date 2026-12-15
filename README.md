@@ -315,6 +315,14 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **链接**：[官网](https://getoffgridai.co) | [GitHub 仓库](https://github.com/off-grid-ai/OGAD)  
   - **Tips**：AGPL-3.0 开源，支持 macOS（Apple Silicon）、Windows、Linux；适合想用本地模型调用 MCP 工具、数据不出本机的用户。
 
+- **Pilot**  
+  - **简介**：开源桌面 AI 编程 Agent，内置 stdio MCP 客户端，在本地工作区文件夹里读写代码、执行命令。  
+  - **功能**：在设置中开启 MCP 后，从工作区的 `.pilot/mcp.json` 启动 stdio MCP 服务器，把它的工具以 `mcp__<server>__<tool>` 暴露给 Agent；会话里也可以直接让 Pilot 写入配置并连接服务器。  
+  - **链接**：[GitHub 仓库](https://github.com/yunjianmanbu/pilot) | [官网](https://pilot.medpilot.cc/zh.html)  
+  - **截图**：  
+    ![Pilot 主界面](https://raw.githubusercontent.com/yunjianmanbu/pilot/main/docs/screenshots/zh/main.png)  
+  - **Tips**：Apache-2.0 开源，支持 Windows、macOS、Linux；可接入 DeepSeek-V4、OpenAI、通义千问等模型。  
+
 - **其他MCP客户端资源**  
   - [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients)
 
