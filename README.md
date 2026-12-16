@@ -1,4 +1,5 @@
 # Awesome-MCP-ZH
+| [Markdown 思维导图 · Inkmap](https://github.com/gifts1912/InkMap) | 把本地纯文本 `.md` 与 AI 长篇 Markdown 转为逐字节无损双向同步的可编辑思维导图、可视化点击修改 Mermaid 流程图与剪贴板一键贴图（`.assets/`），支持 9 种布局、KaTeX 公式与表格编辑。 | 官方实现 🎖️, TypeScript 开发 📇, 本地运行 🏠, 跨平台桌面端 + MCP App 🍎🪟🐧, `npx -y inkmap-mcp@latest mcp`, `brew install --cask gifts1912/tap/inkmap` |
 
 ![](https://files.mdnice.com/user/43439/48b72eef-4bca-4d2b-86e3-0055a1036ea7.jpg)
 
