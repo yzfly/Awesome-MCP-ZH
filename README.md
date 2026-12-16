@@ -394,6 +394,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 *   **备注:** 包含开发者信息（如官方、社区）、主要技术、适用平台或关键特性。
 
 ---
+| [DARWIN Income MCP](https://github.com/ryder777777/darwin-omega-wealth-swarm) | 按调用付费的 x402 MCP 服务器：诈骗与恶意转账（drainer）指纹扫描、EVM 地址风险评级、漏洞赏金范围情报、交易所 API 形状摘要与每周指纹包；通过 HTTP402 使用 Base 链 USDC 计费，无需 API 密钥，匿名即可调用。 | 社区实现, TypeScript 开发 📇, 云端远程 ☁️, MIT, 远程 `https://darwin-omega-wealth-swarm-grj8.onrender.com/income/mcp`（Streamable HTTP，免密钥）。 |
 
 
 ### 🌐 浏览器自动化与网页交互
