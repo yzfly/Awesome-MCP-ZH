@@ -58,6 +58,7 @@
 - [Star History](#star-history)
 - [贡献指南](#贡献指南)
 - [许可证](#许可证)
+- [computer-use-mini](https://github.com/joenayer/computer-use-mini) - 单文件 Rust MCP 服务与 Chrome 扩展，后台操控已登录 Chrome 与桌面应用，支持一键接管 2FA 与双击 Esc 急停。
 
 ---
 
