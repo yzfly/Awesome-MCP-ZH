@@ -383,6 +383,12 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **链接**：[GitHub 仓库](https://github.com/borjasolerme/Openpals)  
   - **Tips**：Apache-2.0 协议，TypeScript 开发；提供 Apple 芯片 Mac 应用，Linux 可从源码构建（测试版）；可运行在本机、VPS 或家里的 Mac 上，手机可通过浏览器使用。
 
+- **Driven.ai**  
+  - **简介**：面向投资研究的网页端 AI 智能体平台，内置 MCP 客户端，支持连接内置金融/券商 MCP 与用户自定义第三方 MCP Server。  
+  - **功能**：通过远程 Streamable HTTP 协议与 OAuth 2.1（含动态注册/API Key）连接 MCP 服务器，支持工具调用（Tools）与交互式确认（Elicitation）；内置盈透证券（IBKR）、长桥、SnapTrade、Wind 等金融与券商连接器，也支持用户添加自定义远程 MCP 服务器，用于美股财报研究、标的追踪与组合分析。  
+  - **链接**：[官网](https://driven.ai/) | [MCP 连接器目录](https://driven.ai/connectors) | [文档](https://docs.driven.ai/)  
+  - **Tips**：闭源商业产品，文档公开；网页版无需本地安装，提供免费额度；仅连接远程 Streamable HTTP MCP Server，不支持本地 stdio。
+
 ## MCP 服务器精选列表
 
 模型上下文协议 (MCP) 服务器是赋予 AI 模型与外部工具、数据和系统交互能力的“工具箱”。以下是按不同应用场景精选的 MCP 服务器列表，按场景和质量（官方/参考 > 常用/成熟 > 社区/特定）排序，方便中文用户查找和使用。
