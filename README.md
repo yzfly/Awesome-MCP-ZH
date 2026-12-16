@@ -469,6 +469,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [agent360dev/browser-mcp](https://github.com/agent360dev/browser-mcp) | 通过 Chrome 扩展让 AI 代理操作你已登录的真实 Chrome；遇到双因素验证码、验证码或需要人做决定时，会在屏幕上询问你，然后继续。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, MIT, `npx -y @agent360/browser-mcp@latest` + Chrome 扩展。 |
 | [goodnight000/api-anything](https://github.com/goodnight000/api-anything) | 让 AI 代理把没有开放 API 的网站当作 API 调用：从网站自己的请求中学习一次读取操作，之后以 JSON 形式通过 MCP、命令行或代码调用；能用普通 HTTP 时不开浏览器，网站改版后可修复操作。内置 114 个站点、323 个只读操作。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, `npx -y api-anything setup`, MIT 许可。 |
 ---
+| [WebFossil](https://github.com/qinghuanandejiangshi/webfossil) | 免重登复用日常已打开的主 Chrome（`--cdp auto`）探路一次，自动将网页操作与数据提取编译为 **0 Token 消耗**的确定性技能（比内置侧边栏浏览器快 23~67 倍），支持二级详情正文与 PDF/Word/Excel 附件下载、Cloudflare 协议保护及前端/接口改版毫秒级自动热自愈。 | 社区实现, 纯 Python 3.11+ 标准库（0 第三方依赖）🐍, 本地运行 🏠, 跨平台 🍎🪟🐧, MIT 开源, 恒定双工具 (`<250 Tokens`) stdio MCP + `SKILL.md` 导出。 |
 
 ### 💻 开发与代码执行
 
