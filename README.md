@@ -394,7 +394,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 *   **备注:** 包含开发者信息（如官方、社区）、主要技术、适用平台或关键特性。
 
 ---
-| [DARWIN Income MCP](https://github.com/ryder777777/darwin-omega-wealth-swarm) | 按调用付费的 x402 MCP 服务器：诈骗与恶意转账（drainer）指纹扫描、EVM 地址风险评级、漏洞赏金范围情报、交易所 API 形状摘要与每周指纹包；通过 HTTP402 使用 Base 链 USDC 计费，无需 API 密钥，匿名即可调用。 | 社区实现, TypeScript 开发 📇, 云端远程 ☁️, MIT, 远程 `https://darwin-omega-wealth-swarm-grj8.onrender.com/mcp`（Streamable HTTP，免密钥）。 |
+| [DARWIN Income MCP](https://github.com/ryder777777/darwin-omega-wealth-swarm) | 按调用付费的 x402 MCP 服务器：诈骗与恶意转账（drainer）指纹扫描、EVM 地址风险评级、漏洞赏金范围情报、交易所 API 形状摘要与每周指纹包；通过 HTTP402 使用 Base 链 USDC 计费，无需 API 密钥，匿名即可调用。 | 社区实现, TypeScript 开发 📇, 云端远程 ☁️, MIT, 远程 `https://darwin-omega-wealth-swarm-grj8.onrender.com/income/mcp`（Streamable HTTP，免密钥）。 |
 
 
 ### 🌐 浏览器自动化与网页交互
@@ -428,7 +428,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [IPLoop/ProxyClaw](https://github.com/Iploop/proxyclaw)              | 通过 2M+ 真实住宅 IP (195+ 国家) 访问网页，内置反检测 (TLS/JA3 指纹 + Chrome 头)。66 个站点预设。Python SDK: `pip install iploop-sdk`                    | 社区实现, Python/Node.js 开发, 住宅代理 🌐。                                      |
 | [Hyperbrowser](https://github.com/hyperbrowserai/mcp)                | 新一代 AI 代理浏览器自动化平台，支持大规模、无缝操作。                              | 官方实现 (Hyperbrowser AI), TypeScript 开发, 大规模浏览器自动化。                  |
 | [ScreenshotOne](https://github.com/screenshotone/mcp/)               | 使用 ScreenshotOne 服务渲染网站截图。                                            | 官方实现 (ScreenshotOne), TypeScript 开发, 网页截图工具。                          |
-| [SnapRender](https://github.com/User0856/snaprender-integrations) | 使用 SnapRender 截图 API 渲染网页：任意 URL 转为 PNG、JPEG、WebP 或 PDF，支持整页截图、设备预设、深色模式，并自动移除广告与 Cookie 弹窗，也可把页面内容提取为 Markdown。 | 官方实现 (SnapRender) 🎖️, TypeScript 开发 📇, 云服务 ☁️, 支持 stdio (`npx -y snaprender-mcp`) 与 Streamable HTTP (`https://app.snap-render.com/mcp`，OAuth 接入), MIT 开源。 |
+| [SnapRender](https://github.com/User0856/snaprender-integrations) | 使用 SnapRender 截图 API 渲染网页：任意 URL 转为 PNG、JPEG、WebP 或 PDF，支持整页截图、设备预设、深色模式，并自动移除广告与 Cookie 弹窗，也可把页面内容提取为 Markdown。 | 官方实现 (SnapRender) 🎖️, TypeScript 开发 📇, 云服务 ☁️, 支持 stdio (`npx -y snaprender-mcp`) 与 Streamable HTTP (`https://app.snap-render.com/income/mcp`，OAuth 接入), MIT 开源。 |
 | [modelcontextprotocol/server-fetch](https://github.com/modelcontextprotocol/servers/tree/main/src/fetch) | 官方参考实现，灵活获取网页内容（HTML/JSON/MD），并为 AI 处理优化。                | 官方参考, Python 开发 🐍, 本地/云端 🏠☁️, 基础网页内容获取。                         |
 | [automatalabs/mcp-server-playwright](https://github.com/VikashLoomba/MCP-Server-Playwright) | 使用 Playwright 进行浏览器自动化的 MCP 服务器。                              | 社区实现, Python 开发 🐍.                                                          |
 | [blackwhite084/playwright-plus-python-mcp](https://github.com/blackwhite084/playwright-plus-python-mcp) | 使用 Playwright 的 Python MCP 服务器，更适合 LLM。                         | 社区实现, Python 开发 🐍.                                                          |
