@@ -1446,6 +1446,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [cocomem](https://github.com/cocoindex-io/cocomem) | 在本地搜索 Claude Code、Codex、Gemini CLI、opencode 和 Cursor 的会话历史：对磁盘上已有的日志建立 SQLite FTS5 全文索引，无需模型，提供 CLI 和 MCP 服务器。 | 社区实现, Python 开发 🐍, 本地运行 🏠, macOS/Linux 🍎🐧, CLI + MCP + Skill + Claude Code 钩子, Apache-2.0, PyPI: `uv tool install cocomem` 后运行 `cocomem init`，MCP 服务器 `uvx cocomem mcp`。 |
 | [Senrelay（续境 / ContextCore）](https://github.com/qingsongcui/ContextCore) | 面向 Apple Silicon macOS 的本地优先 AI Agent 上下文工作台与 MCP 服务器：提供跨 15 个编码宿主的 MCP/技能/模型配置一键同步与快照回滚、带证据出处的双层持久记忆，以及 `/contextcore` 跨 Agent 会话与额度接力，内置 28 个 MCP 工具。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, 🍎 macOS (Apple Silicon), MIT, 有中文 README 与官网 https://senrelay.com/, 支持 stdio 与本地 Streamable HTTP (`127.0.0.1`), `brew install --cask qingsongcui/tap/senrelay`。 |
 | [Evolving Profile](https://github.com/ccygod/evolving-profile) | 本地优先的跨 Agent AI 记忆系统与 MCP 服务：多层导航地图、条件偏好（含硬护栏与例外）、分层情景摘要、双时态实体关系图谱与分级检索，并提供可视化追踪，数据不上传云端。 | 社区实现, Python 开发 🐍, 本地运行 🏠, MIT。 |
+| [SoftOS](https://github.com/theguysaccount/softos) | 本地优先的个人 AI 操作系统，内置 12 个工具的本地 stdio MCP 服务器：提供版本化事实记忆检索/写入/删除与 SHA-256 删除谱系、Apple Silicon MLX KL+ORPO LoRA 离线微调、失败即阻断（fail-closed）的 Ring 2 隐私盾本地脱敏，以及 AES-256-GCM P2P Flashdrive 加密同步（[文档](https://softos.org/mcp)）。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, 跨平台 🍎🪟🐧, MIT, 无需 API Key, `curl -fsSL https://softos.org/install.sh \| sh && softos mcp serve`。 |
 
 ---
 
