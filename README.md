@@ -383,6 +383,12 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **链接**：[GitHub 仓库](https://github.com/borjasolerme/Openpals)  
   - **Tips**：Apache-2.0 协议，TypeScript 开发；提供 Apple 芯片 Mac 应用，Linux 可从源码构建（测试版）；可运行在本机、VPS 或家里的 Mac 上，手机可通过浏览器使用。
 
+- **Praxi-Bot**  
+  - **简介**：本地优先、开源的桌面 AI Agent 平台，使用 Rust 与 Tauri 构建，内置 MCP 客户端。  
+  - **功能**：可接入 MCP 服务器，已批准的 MCP 工具描述会被固定，描述变化后需重新批准；文件、Shell、浏览器、桌面控制等工具调用都经过权限引擎。支持 Ollama、LM Studio 等本地模型及云端模型，提供桌面应用、bot CLI 和 Telegram 接入。  
+  - **链接**：[GitHub 仓库](https://github.com/emreocell/Praxi-Bot) | [项目主页](https://emreocel.com/projeler/praxi-bot/)  
+  - **Tips**：Apache-2.0 协议，Rust 开发；支持 Windows 与 Linux（X11）桌面控制；目前为 alpha 阶段。
+
 ## MCP 服务器精选列表
 
 模型上下文协议 (MCP) 服务器是赋予 AI 模型与外部工具、数据和系统交互能力的“工具箱”。以下是按不同应用场景精选的 MCP 服务器列表，按场景和质量（官方/参考 > 常用/成熟 > 社区/特定）排序，方便中文用户查找和使用。
