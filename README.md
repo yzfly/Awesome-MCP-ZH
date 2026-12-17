@@ -810,6 +810,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Lantern Works](https://github.com/connormatthewdouglas/agent-work-stack-deals) | GPU 云租赁价格对比 MCP 服务器：横向比较约 29 家厂商的 H100、H200、A100、RTX 4090/5090 等型号价格，每条报价附来源链接与核查时间；支持任务成本预估（带收据）。免费、只读、无需 API Key。安装见 [thelanternworks.com/install](https://thelanternworks.com/install/)。 | 社区实现, Python 开发 🐍, 云端/本地 🏠☁️, 代码 MIT / 数据 CC BY 4.0, PyPI `lantern-works-deals-mcp` 0.6.2（9 个工具），托管端点另有价格提醒工具。 |
 | [TencentEdgeOne/edgeone-makers-mcp](https://github.com/TencentEdgeOne/edgeone-makers-mcp) | 把全栈项目部署到 EdgeOne Makers 并获得公开访问 URL，支持 API Token 免登录与国内/国际站点。 | 官方实现 🎖️, TypeScript 开发 📇, 云端/本地 🏠☁️, 跨平台 🍎🪟🐧, MIT, `npx @edgeone/makers-mcp@latest`。 |
 | [initMAX/zabbix-mcp-server](https://github.com/initMAX/zabbix-mcp-server) | 自托管的 Zabbix MCP 服务器，覆盖完整的 Zabbix API（250+ 工具，支持 Zabbix 5.0 至 8.0）：查询和管理主机、监控项、触发器与问题，排查故障、渲染指标图表、预测容量并生成 PDF 报告；一个端点可接入多台 Zabbix 服务器。 | 社区实现, Python 开发 🐍, 本地运行 🏠, AGPL-3.0, OAuth 2.1 / Bearer 令牌, 默认只读。 |
+| [nks-hub/zabbix-mcp](https://github.com/nks-hub/zabbix-mcp) | 本地运行的 Zabbix MCP 服务器（11 个工具）：查询主机组、主机、问题、事件、触发器、监控项和指标历史，并可确认、抑制、关闭事件或调整严重级别；支持 API 令牌或用户名密码认证，已在 Zabbix 6.0、7.0、7.4 和 8.0 上测试。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y @nks-hub/zabbix-mcp`。 |
 | [Firmkit](https://github.com/janwilmake/openpolsia) | 让 AI 经营一家公司的远程 MCP 服务器：托管网站和应用（部署、测试、上线、回滚），绑定自有域名，收发公司邮件，Stripe 收款，访问统计，Git 仓库。 | 官方实现 🎖️, TypeScript 开发 📇, 云服务 ☁️, 远程端点 `https://firmkit.cc/mcp`（Streamable HTTP，OAuth，Google 登录），有免费套餐。 |
 
 ---
