@@ -382,6 +382,11 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **功能**：在「Apps → MCP servers」中添加自己运行的 MCP 服务器，也可通过 Composio 连接 Gmail、Slack、GitHub、Notion 等应用，并按 bot 选择可用的应用；每个 bot 有自己的记忆、技能和自动化（定时、Webhook 或应用事件触发），bot 之间可以互相分派任务。  
   - **链接**：[GitHub 仓库](https://github.com/borjasolerme/Openpals)  
   - **Tips**：Apache-2.0 协议，TypeScript 开发；提供 Apple 芯片 Mac 应用，Linux 可从源码构建（测试版）；可运行在本机、VPS 或家里的 Mac 上，手机可通过浏览器使用。
+- **Kivio Desktop**  
+  - **简介**：基于 Tauri 2 + Rust 的开源跨平台桌面工作台，集本地多编码 CLI 编排、内置纯 Rust Agent 引擎与 MCP 客户端于一体。  
+  - **功能**：支持接入本地与远程 MCP Server（支持远程 MCP OAuth 认证），并内置 `Kivio-server` 本机 MCP 服务，实现 Claude Code、Codex CLI、Gemini CLI、OpenCode 等 10+ 外部 CLI 之间的跨代理派工与代码审查；支持独立 Git Worktree 隔离、长对话自动压缩及内置工具循环。  
+  - **链接**：[官网](https://kivio-desktop.xyz) | [GitHub 仓库](https://github.com/kivio-app/kivio)  
+  - **Tips**：GPL-3.0 开源，支持 macOS 与 Windows，自带 API Key 或本机已有 CLI 订阅即可本地运行，不修改原有 `~/.claude`、`~/.codex` 配置。
 
 ## MCP 服务器精选列表
 
