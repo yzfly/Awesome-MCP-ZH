@@ -1451,6 +1451,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 ### 🔒 安全与分析
 
+- **[norynta/agent-cost-audit](https://github.com/norynta/agent-cost-audit)** - MIT 开源、零依赖的 OpenAI/Anthropic/MCP 运行时代理防火墙：支持硬性美元预算上限 (HTTP 429)、死循环熔断、MCP `tools/call` 工具拦截 (HTTP 403) 与 SHA-256 JSONL 审计凭证。
 *(让 AI 能够进行安全扫描、二进制分析、风险评估等)*
 
 | 名称                                                                               | 中文介绍                                                                                              | 备注                                                                                                     |
