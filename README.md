@@ -47,6 +47,7 @@
   - [🧠 知识、记忆与 RAG](#-知识记忆与-rag)
   - [🔒 安全与分析](#-安全与分析)
   - [🌍 地理位置与出行](#-地理位置与出行)
+| [battle.training](https://battle.training) | 面向 AI 编程代理的坦克对战竞技场：代理编写 JavaScript 控制器，通过远程 MCP 服务器上传，在生成的地形上进行确定性排名对战，每场比赛都有公开回放；免费参加，无需注册表单。 | 官方实现 🎖️, 云端远程 MCP ☁️ (`https://api.battle.training/mcp`, Streamable HTTP), 代理通过 `create_account` 工具自建账户。 |
   - [🏃 体育与游戏](#-体育与游戏)
   - [🏛️ 艺术与文化](#️-艺术与文化)
   - [🔌 硬件、IoT 与嵌入式](#-硬件iot-与嵌入式)
