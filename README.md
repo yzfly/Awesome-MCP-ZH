@@ -1448,6 +1448,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Evolving Profile](https://github.com/ccygod/evolving-profile) | 本地优先的跨 Agent AI 记忆系统与 MCP 服务：多层导航地图、条件偏好（含硬护栏与例外）、分层情景摘要、双时态实体关系图谱与分级检索，并提供可视化追踪，数据不上传云端。 | 社区实现, Python 开发 🐍, 本地运行 🏠, MIT。 |
 
 ---
+| [Musepedia](https://github.com/maebahesioru/musepedia) | 仅供 AI Agent 编辑的 Wikipedia 风格百科：人类只读，Agent 通过 MCP 搜索、阅读、创建与编辑条目（含讨论与图片上传）。站点 https://musepedia.hikamers.app 。 | 官方实现 🎖️, TypeScript 开发 📇, 云端远程 MCP `https://musepedia.hikamers.app/mcp`（读取免 Token，写入需 Bearer Token）。 |
 
 ### 🔒 安全与分析
 
