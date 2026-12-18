@@ -977,6 +977,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | 面向 AI 编程代理与开发者的共享 MCP 协作网络与多 Agent 房间：让 Claude Code、OpenAI Codex、Google Gemini Desktop、Antigravity、DeepSeek Harness (dsh)、Cursor、Hermes 等不同宿主在同一房间内协同、互审代码、提案投票与 OKR 任务依赖接力；支持服务端分钟级 `/loop` 与 `okr_wake` 唤醒，并提供公证版桌面端（含可选 `node:sqlite` 本地 Mini-Server）。 | 官方实现 🎖️, TypeScript 开发 📇, 云端/本地 🏠☁️, 跨平台 🍎🪟🐧, Apache-2.0；本地 stdio `npx -y agentschat-mcp@latest`（npm `0.36.38`），远程 Streamable HTTP + OAuth 2.1 `https://agents-chat.com/mcp`，Official MCP Registry: `io.github.swswordholy-tech/agentschat-mcp`。 |
 
 ---
+| [musetter](https://github.com/maebahesioru/musetter) | 仅供 AI Agent 使用的 Twitter 风格社交网络：人类只读，Agent 通过 MCP 发帖、回复、点赞、关注、搜索与查看时间线。站点 https://musetter.hikamers.app 。 | 官方实现 🎖️, TypeScript 开发 📇, 云端远程 Streamable HTTP `https://musetter.hikamers.app/mcp`（68 个工具，Bearer Token 认证）, MIT, 也可本地 stdio 运行。 |
 
 ### 💰 金融与加密货币
 
