@@ -382,6 +382,11 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **功能**：在「Apps → MCP servers」中添加自己运行的 MCP 服务器，也可通过 Composio 连接 Gmail、Slack、GitHub、Notion 等应用，并按 bot 选择可用的应用；每个 bot 有自己的记忆、技能和自动化（定时、Webhook 或应用事件触发），bot 之间可以互相分派任务。  
   - **链接**：[GitHub 仓库](https://github.com/borjasolerme/Openpals)  
   - **Tips**：Apache-2.0 协议，TypeScript 开发；提供 Apple 芯片 Mac 应用，Linux 可从源码构建（测试版）；可运行在本机、VPS 或家里的 Mac 上，手机可通过浏览器使用。
+  - **Ergo**
+- **简介**：本地优先的桌面 AI 工作区，支持聊天、编程、深度研究和浏览器自动化。
+- **功能**：可连接本地模型（Ollama、LM Studio、llama.cpp、vLLM）或云端模型；支持电脑操作（Computer Use）、持久化记忆与 MCP，可添加本地或远程 MCP 服务器供模型调用。
+- **链接**：[GitHub 仓库](https://github.com/tudor-22/Ergo)
+- **Tips**：Apache-2.0 开源，macOS 桌面应用，本地与云端模型均可使用。
 
 ## MCP 服务器精选列表
 
