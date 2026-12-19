@@ -956,6 +956,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [teddyzxcv/ntfy-mcp](https://github.com/teddyzxcv/ntfy-mcp)          | 使用 ntfy 向手机发送通知的 MCP 服务器。                                                 | 社区实现, ntfy 通知。                                                                       |
 | [Telegram](https://github.com/chigwell/telegram-mcp)                 | 通过 Telethon 集成 Telegram，支持分页读取聊天、检索和发送消息。                               | 社区实现, Python 开发, Telegram 消息交互。                                                |
 | [team-telnyx/telnyx-mcp-server](https://github.com/team-telnyx/telnyx-mcp-server) | Telnyx 官方 MCP 服务器，用于构建 AI 驱动的通信应用。创建语音助手、发送短信、管理电话号码、集成实时消息。 | 官方实现 (Telnyx) 🎖️, Python 开发 🐍, 云服务 ☁️, 电话/短信/AI 语音助手。 |
+| [traxy](https://github.com/traxy-ai/traxy-plugin) | AI GTM 引擎与远程 MCP 服务器，支持 B2B 潜在客户发现、购买信号监测以及 LinkedIn 和邮件外联草拟。 | 官方, Remote MCP (`https://api.traxy.ai/api/v1/mcp`), 云端托管, 含 7 个 Claude GTM 技能。 |
 | [TweetAPI MCP](https://github.com/tweetapi/tweetapi-mcp) | TweetAPI 官方 MCP 服务器：只读获取 Twitter 公开数据（推文搜索、用户资料、关注者、列表、社区、Spaces），并可查询 TweetAPI 文档。 | 官方实现 🎖️, TypeScript 开发 📇, 云端/本地 🏠☁️, MIT, 托管端点 StreamableHTTP + OAuth，也可本地 stdio 运行，33 个只读数据工具。 |
 | [userad/didlogic_mcp](https://github.com/UserAd/didlogic_mcp)          | DIDLogic MCP 服务器。增加管理 SIP 端点、号码和目的地的功能。                              | 社区实现, Python 开发 🐍, 云服务 ☁️, DIDLogic (VoIP) 集成。                               |
 | [WA MCP](https://github.com/tsahospital-beep/wa-mcp) | 通过本地桥接程序搜索已关联 WhatsApp 账号的聊天记录和语音转写文本，默认关闭消息发送。 | 社区实现, Python 开发 🐍, 本地运行 🏠, Go 桥接程序。 |
