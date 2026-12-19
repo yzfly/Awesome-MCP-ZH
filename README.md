@@ -1611,6 +1611,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [yuna0x0/anilist-mcp](https://github.com/yuna0x0/anilist-mcp)          | 集成 AniList API 的 MCP 服务器，用于动漫和漫画信息。                                                  | 社区实现, TypeScript 开发 📇, 云服务 ☁️, 动漫/漫画信息 (AniList)。                           |
 | [Aseprite AI Artist](https://github.com/with-pebbly/aseprite-ai-artist) | 让编码 Agent 直接在你已打开的 Aseprite 窗口里逐像素绘制像素画和动画，每一步都可用 Ctrl+Z 撤销；提供 MCP Server 与配套 Skills。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, 需本机安装 Aseprite。 |
 | [Awwwards MCP](https://github.com/INSANE0777/Awwwards-mcp) | 为 AI 编码 Agent 提供来自 Awwwards 获奖网站的设计灵感：按风格、行业、配色等检索案例并返回截图与元信息，供前端设计参考。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y awwwards-mcp`。 |
+| [Memorables Design MCP](https://github.com/memorabl-es/design-inspiration-mcp) | 精选设计灵感与交互组件 MCP 服务器：检索 1,050+ 人工精选并署名的网页、动效、UI、3D 与品牌作品，提取真实十六进制配色与视频关键帧，生成艺术指导方案，并获取可定制的 React / JavaScript / Webflow 交互组件代码。 | 官方实现 (Memorables), TypeScript 开发 📇, 云服务 ☁️, 远程 Streamable HTTP + OAuth 2.0 (`https://mcp.memorabl.es/mcp`), 文档：[memorabl.es/mcp](https://memorabl.es/mcp)。 |
 
 ---
 
