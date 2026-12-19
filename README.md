@@ -1492,6 +1492,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Gram (Speakeasy)](https://github.com/speakeasy-api/gram) | 面向企业 AI 代理的 MCP 网关，基于现有身份提供商按团队和角色分配访问权限，对工具调用执行安全策略并记录审计日志。 | 官方实现 🎖️, Go/TypeScript 开发 🏎️📇, 云端/本地 🏠☁️, AGPL-3.0, MCP 访问控制与审计。 |
 | [sunglasses-dev/sunglasses](https://github.com/sunglasses-dev/sunglasses) | 面向 AI Agent 的本地输入防火墙。MCP 服务器提供 `scan_text`、`scan_file` 和 `scanner_info` 三个工具，用 118 个类别共 1,554 条检测模式扫描文本和文件中的提示注入、凭证泄露与数据外泄。 | 社区实现, Python 开发 🐍, 本地运行 🏠, MIT, `pip install sunglasses` 后运行 `python -m sunglasses.mcp`。 |
 | [model-audit](https://github.com/liuxiaotong/model-audit) | LLM 蒸馏检测与模型指纹审计 — 文本溯源、身份验证、蒸馏关系判定，守护模型知识产权。 | 社区实现, Python 开发 🐍, 本地运行 🏠, LLM 模型审计与蒸馏检测。 |
+| [alokemajumder/Wazuh-MCP-Server](https://github.com/alokemajumder/Wazuh-MCP-Server) | Wazuh SIEM/XDR 的 MCP 服务器：告警分诊、漏洞与合规查询、威胁狩猎，以及需确认的主动响应；支持 Wazuh 4.8–4.14 与 5.0，提供 OAuth、API 密钥与多集群。 | 社区实现, Python 开发 🐍, 本地运行 🏠, MIT。 |
 | [Whois MCP](https://github.com/bharathvaj-ganesan/whois-mcp)                     | 对域名、IP、ASN 和 TLD 执行 whois 查询。                                                          | 社区实现, Python 开发, Whois 查询。                                                                |
 | [Wireshark-MCP](https://github.com/bx33661/Wireshark-MCP) | Wireshark 网络数据包分析 MCP 服务器，具有抓包、协议统计、字段提取和安全分析功能。 | 社区实现, Python 开发 🐍, 本地运行 🏠, 网络数据包分析。 |
 | [AgentShield](https://github.com/elliotllliu/agent-shield) | AI Agent 技能、MCP 服务器和插件安全扫描器。30 条检测规则，支持 AST 污点追踪、跨文件数据流分析、杀伤链检测、8 语言提示注入检测（中/日/韩/俄/阿/西/法/德）。零安装 (npx)，100% 离线运行。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, AI Agent 安全扫描。 |
