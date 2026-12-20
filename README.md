@@ -1522,6 +1522,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [seisin](https://github.com/carlostapiacl/seisin) | 给每个 AI Agent 划分各自的目录和密钥，由操作系统内核强制执行（macOS 用 Seatbelt，Linux 用 bubblewrap）；被拒绝时会说明该文件归哪个 Agent 所有。`seisin mcp` 提供只读 MCP 服务器，让 Agent 查询自己的处境：可写范围、为何被拒、待处理的授权请求、最近的活动。授权只能由人在终端或控制台完成。 | 社区实现, JavaScript/Node 开发 📇, 本地运行 🏠, 🍎🐧, stdio, MIT, `npm install -g seisin` 后运行 `seisin mcp`。 |
 | [keyreeve](https://github.com/carlostapiacl/keyreeve) | Mac 上的 API 密钥保险库：密钥密封在本机，Agent 可以使用却看不到明文。`use_key` 以同样格式的替身值运行命令，本地代理只在发往该密钥所属服务商的请求中填入真实密钥，使用前经指纹批准；还能检查密钥是否仍有效、属于谁，并（实验性）按配方轮换密钥。 | 社区实现, Swift/Rust 开发 🦀, 本地运行 🏠, 🍎（Linux 仅命令行，无保险库）, stdio, MIT, `brew install --cask carlostapiacl/tap/keyreeve`，MCP 入口 `keyreeve-vault mcp`。 |
 | [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | AI 智能体代码的确定性静态扫描器：检查 Claude Agent SDK、OpenAI Agents SDK、Google ADK、MCP 服务器、LangGraph、CrewAI 等代码中的可靠性与安全缺口（如工具描述含糊、缺少超时、缺少护栏），输出 JSON/SARIF；`trustabl mcp` 以 stdio MCP 服务器方式提供扫描工具。 | 官方实现 🎖️, Go 开发 🏎️, 本地运行 🏠, 跨平台 🍎🪟🐧, `brew install trustabl/tap/trustabl`。 |
+| [MaskVault](https://github.com/pstar-git/maskvault) | 本地优先的 AI 隐私防火墙（stdio MCP 服务器 + Unix CLI + CI 密钥扫描 + 离线浏览器工作台）：提供 `safe_read_file`、`safe_write_restored_file`、`mask_text`、`restore_text`、`scan_directory` 五个工具，内置 Luhn 银行卡、GB 11643 身份证与 GB 32100 统一社会信用代码校验，在文件读取前将密钥与 PII 替换为确定性占位符并在落盘时直接本地还原，避免明文进入云端模型上下文，支持 `--root` 路径沙箱与[中文文档](https://github.com/pstar-git/maskvault/blob/main/README_ZH.md)。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, 零运行时依赖, MIT, `npx -y maskvault mcp`, 5 个工具。 |
 
 ---
 
