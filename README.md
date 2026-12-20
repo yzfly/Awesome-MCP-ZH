@@ -1611,6 +1611,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [yuna0x0/anilist-mcp](https://github.com/yuna0x0/anilist-mcp)          | 集成 AniList API 的 MCP 服务器，用于动漫和漫画信息。                                                  | 社区实现, TypeScript 开发 📇, 云服务 ☁️, 动漫/漫画信息 (AniList)。                           |
 | [Aseprite AI Artist](https://github.com/with-pebbly/aseprite-ai-artist) | 让编码 Agent 直接在你已打开的 Aseprite 窗口里逐像素绘制像素画和动画，每一步都可用 Ctrl+Z 撤销；提供 MCP Server 与配套 Skills。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, 需本机安装 Aseprite。 |
 | [Awwwards MCP](https://github.com/INSANE0777/Awwwards-mcp) | 为 AI 编码 Agent 提供来自 Awwwards 获奖网站的设计灵感：按风格、行业、配色等检索案例并返回截图与元信息，供前端设计参考。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y awwwards-mcp`。 |
+| [askingfate/askingfate-mcp](https://github.com/askingfate/askingfate-mcp) | 确定性星历与多传统命理 MCP 服务：基于 NASA JPL DE440s 星历支持西方占星、印度吠陀 (Lahiri)、中国八字 (真太阳时四柱)、泰国星历 (Suriyayat) 排盘、78 张韦特塔罗抽牌与合盘分析（[集成文档](https://askingfate.com/mcp-integration)）。 | 官方实现 🎖️, 云服务 ☁️, Streamable HTTP + OAuth 2.1, 官方注册名 `com.askingfate/askingfate`。 |
 
 ---
 
