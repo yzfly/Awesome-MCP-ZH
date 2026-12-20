@@ -252,10 +252,10 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **Tips**：跨平台（Windows、macOS、Linux）；适合想用图形界面管理多个 CLI Agent 与 MCP 服务器的用户。
 
 - **MyAgents**
-  - **简介**：本地优先的开源桌面 Agent 工作台，可按工作区管理多个 Agent 和定时任务。
-  - **功能**：在界面中为 Agent 配置 MCP 服务器并调用工具，支持 stdio、Streamable HTTP 和 SSE；集成 Claude Agent SDK、Codex 与 DeepSeek Harness，工作区可分别选择模型、Skill 与工具。
-  - **链接**：[官网](https://myagents.io/) | [GitHub 仓库](https://github.com/hAcKlyc/MyAgents) | [安装包](https://github.com/hAcKlyc/MyAgents/releases/tag/v0.5.14)
-  - **Tips**：客户端采用 AGPL-3.0-only，提供 macOS（Apple 芯片、Intel）和 Windows 安装包；模型账号与费用取决于所选供应商。
+  - **简介**：基于 Tauri 2 的本地优先个人 AI 助理工作台与自主任务系统，按工作区管理多 Agent 与自动化任务。
+  - **功能**：在界面中为不同工作区配置 MCP 服务器（支持 stdio、Streamable HTTP 与 SSE）；集成 Claude Agent SDK、DeepSeek Harness 与托管 Codex，并可外接本机 Claude Code、Codex 与 Antigravity CLI，支持切换引擎一键「接续当前会话」、零 Token 本地脚本条件触发定时任务、IM 私聊共用主对话与可选多设备加密组网（AgentNet）。
+  - **链接**：[官网](https://myagents.io/) | [GitHub 仓库](https://github.com/hAcKlyc/MyAgents) | [安装包](https://github.com/hAcKlyc/MyAgents/releases/latest)
+  - **Tips**：客户端采用 Apache-2.0 开源协议，提供 macOS（Apple 芯片、Intel）和 Windows 原生安装包；模型账号与费用取决于所选供应商。
 
 - **vixl**
   - **简介**：开源、本地优先的桌面编程 Agent，自带密钥，没有 vixl 订阅。
