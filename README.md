@@ -1795,6 +1795,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - [GitHub MCP 组织](https://github.com/modelcontextprotocol/modelcontextprotocol)：官方代码和示例。  
   - [Reddit r/mcp](https://www.reddit.com/r/mcp/)：玩家交流，找灵感。  
   - [Discord](https://glama.ai/mcp/discord)：实时讨论，解决问题。
+  - [Alook MCP Config Converter](https://alook.ai/tools/mcp-config-converter)：免费免登录的纯浏览器本地 MCP 配置格式转换与校验工具，支持 Claude Code、Cursor、OpenAI Codex（TOML）、OpenCode、Windsurf、VS Code、Antigravity 之间一键互转（Apache-2.0 开源代码见 [alookai/alook](https://github.com/alookai/alook)，零数据上传）。
 
 - **教程**  
   - [MCP 快速入门](https://glama.ai/blog/2024-11-25-model-context-protocol-quickstart)  
