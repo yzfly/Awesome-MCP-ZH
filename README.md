@@ -602,6 +602,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 
 ---
+| [BullModel MCP](https://github.com/BullModel/bullmodel-mcp) | 面向 AI 编码代理的免 Key 只读比价与配置 MCP：实时查询 220+ 主流模型 USD/1M 价格与官方折扣率、估算 $1 预算可对话轮次，并一键生成 Claude Code、Codex CLI、OpenCode 与 DSH 接入配置（内置离线快照回退）。 | 社区实现, JavaScript 开发 📇, 本地 stdio 运行 🏠, 跨平台 🍎🪟🐧, MIT, `npx -y bullmodel-mcp`, 3 个工具 |
 
 ### 🖥️ 命令行与 Shell 交互
 
