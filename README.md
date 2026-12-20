@@ -1558,6 +1558,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [CarsXE](https://github.com/carsxe/carsxe-mcp-server) | 官方 CarsXE MCP 服务器：VIN 解码、车辆规格、市场估值、车辆历史、召回信息、车牌识别和车辆图片。 | 官方实现，云服务 ☁️，车辆数据，托管地址 https://mcp.carsxe.com/mcp?source=awesomemcpzh |
 
 ---
+| [Ignav Flights](https://ignav.com/flight-mcp-server) | 官方托管机票搜索与比价 MCP 服务器：支持实时单程/往返/多程机票查询、最多 31 天低价日历对比、机场 IATA 代码检索，以及航司和预订站点直达结账链接（不直接出票）。 | 官方实现 (Ignav) 🎖️, 云服务 ☁️, Streamable HTTP (`https://ignav.com/mcp`), OAuth / API Key, 1,000 次免费请求（免信用卡）, [文档](https://ignav.com/docs/mcp) |
 
 ### 🏃 体育与游戏
 
