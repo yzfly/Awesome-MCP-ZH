@@ -382,6 +382,11 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **功能**：在「Apps → MCP servers」中添加自己运行的 MCP 服务器，也可通过 Composio 连接 Gmail、Slack、GitHub、Notion 等应用，并按 bot 选择可用的应用；每个 bot 有自己的记忆、技能和自动化（定时、Webhook 或应用事件触发），bot 之间可以互相分派任务。  
   - **链接**：[GitHub 仓库](https://github.com/borjasolerme/Openpals)  
   - **Tips**：Apache-2.0 协议，TypeScript 开发；提供 Apple 芯片 Mac 应用，Linux 可从源码构建（测试版）；可运行在本机、VPS 或家里的 Mac 上，手机可通过浏览器使用。
+- **OpenDive**  
+  - **简介**：面向 macOS 14+（Apple Silicon）的开源原生桌面 AI Agent，内置零依赖 MCP Stdio 客户端与 12 工具 MCP Stdio 服务端。  
+  - **功能**：通过 `mcp-clients.json`（`0600` 权限）接入外部 Stdio MCP Server（`initialize` / `tools/list` / `tools/call`），同时以 MCP Server 对外提供桌面观测、DSL 执行、HUD 水墨标注、截图问答、宏回放、历史检索与浏览器标签页等 12 个工具；结合 `ScreenCaptureKit`、`AXUIElement`、`CGEvent` 与 `AVAudioEngine`（24kHz 实时语音陪伴）实现四通道混合桌面操控，并支持 OpenAI / Anthropic / Gemini / Qwen / DeepSeek 多模型接入、本地 `0600` SQLite 历史与记忆、可复现离线评测（`npm run eval`）。  
+  - **链接**：[GitHub 仓库](https://github.com/tony-sha/opendive) | [中文文档](https://github.com/tony-sha/opendive/blob/main/README.zh-CN.md) | [官网](https://tony-sha.github.io/opendive/?lang=zh)  
+  - **Tips**：MIT 开源（最新稳定版 `v1.0.2`），仅限 macOS 14+ Apple Silicon；支持 `.dmg` 或 Homebrew Cask（`brew tap tony-sha/tap && brew install --cask opendive`）安装，当前为本地签名构建（尚未完成 Apple 公证），首次启动如需放行可执行 `xattr -cr /Applications/OpenDive.app`。
 
 ## MCP 服务器精选列表
 
