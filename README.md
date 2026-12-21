@@ -382,6 +382,12 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **功能**：在「Apps → MCP servers」中添加自己运行的 MCP 服务器，也可通过 Composio 连接 Gmail、Slack、GitHub、Notion 等应用，并按 bot 选择可用的应用；每个 bot 有自己的记忆、技能和自动化（定时、Webhook 或应用事件触发），bot 之间可以互相分派任务。  
   - **链接**：[GitHub 仓库](https://github.com/borjasolerme/Openpals)  
   - **Tips**：Apache-2.0 协议，TypeScript 开发；提供 Apple 芯片 Mac 应用，Linux 可从源码构建（测试版）；可运行在本机、VPS 或家里的 Mac 上，手机可通过浏览器使用。
+- **Apollo (ApolloX AI)**  
+  - **简介**：面向个人用户、开发者与企业团队的本地优先多模型 AI 桌面工作台，内置本地 stdio 与远程 OAuth 2.1 MCP 客户端。  
+  - **功能**：支持可视化配置本地 MCP Server 与远程 OAuth 2.1 MCP 连接（一次授权跨设备复用，支持按工具粒度的读写权限开关）；同时内置 51 款插件/技能、`@apollox/soul` 本地持久记忆、Git 工作树并行协作，以及免费档（每月 200 能量直连 DeepSeek V4 Pro / Flash）与 10 家云 BYOK（含 Anthropic Claude、OpenAI、Gemini/Vertex AI 等，零平台抽成）。  
+  - **链接**：[官网](https://apollox.app) | [MCP 文档](https://apollox.app/docs/mcp) | [下载](https://apollox.app/download)  
+  - **Tips**：商业桌面端产品，文档与计费规则公开透明；支持 Windows（x64 / ARM64）与 Linux（AppImage），零广告免费版免绑卡即可使用本地存储与 10 家云 BYOK。
+
 
 ## MCP 服务器精选列表
 
