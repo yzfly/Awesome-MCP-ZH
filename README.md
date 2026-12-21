@@ -623,6 +623,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [netbka/local-commander-mcp-agent](https://github.com/netbka/local-commander-mcp-agent) | 让 Claude、ChatGPT、Cursor 或 Ollama / LM Studio 本地模型在你自己的 Windows、macOS、Linux 电脑上执行命令、读写和搜索文件、查看 Git、截图；目标电脑无需装 AI 客户端，操作可见、可取消 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, MIT 协议 |
 | [reillywalter/win-dev-doctor](https://github.com/reillywalter/win-dev-doctor) | 面向 Windows 开发者的环境诊断 CLI 与零依赖 stdio MCP 服务器：检查 `PATH` 冲突、环境变量、长路径、`git` 配置、端口占用并一键清理缓存与修复配置（支持 JSON 备份与回滚）。 | 社区实现, Python 开发 🐍, 本地运行 🏠, Windows 🪟, MIT 开源, `uvx --from win-dev-doctor wdd mcp`。 |
 | [Agenterm](https://github.com/heming9/agenterm) | 让 AI Agent 经授权临时协助操作另一台电脑：目标用户运行一条命令启动客户端并在 CLI 内同意后连接，Agent 可查看日志、检查开发环境，用户能看到所有命令与输出并随时断开。 | 社区实现, Go 开发 🏎️（服务端）+ Rust 客户端, 云端/本地 🏠☁️, Streamable HTTP, 支持自托管, Apache-2.0。 |
+| [RockDesk](https://github.com/rockdesk-io/rockdesk-skill) | 让 AI 按 9 位设备 ID 操作你别的电脑：跑命令、传文件 / 挂目录、截屏、鼠标键盘；点对点、端到端加密 | Windows / macOS / Linux；两台都装 RockDesk，MCP 服务是 `rds mcp`；商业软件，新设备有试用期 |
 
 ---
 
