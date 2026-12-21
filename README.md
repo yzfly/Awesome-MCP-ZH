@@ -1620,6 +1620,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 | 名称 | 中文介绍 | 备注 |
 | :--- | :--- | :--- |
+| [BatteryHub](https://github.com/BigTiger12688/BatteryHub) | 用选定 USB 外设的采样数据核对电量读数，生成设备配置，并在试读前回放验证。 | 官方实现 🎖️, Rust 开发 🦀, 本地运行 🏠, Windows x64, `BatteryHub.exe mcp --stdio` |
 | [小智 AI 聊天机器人 (xiaozhi-esp32)](https://github.com/78/xiaozhi-esp32) | 基于 MCP 的开源 ESP32 语音聊天机器人固件（29k+ star）：设备通过 MCP 把自身的音量、屏幕、灯光、底盘等能力暴露成工具，让大模型直接控制实体硬件，支持离线唤醒词与多种开发板。 | 社区实现, C++ 开发, 嵌入式固件, MIT, 中文文档完善。 |
 | [xiaozhi-esp32-server](https://github.com/xinnan-tech/xiaozhi-esp32-server) | 小智 ESP32 的开源后端服务，可自建 ASR/LLM/TTS 全链路与设备管理控制台，支持通过 MCP 接入外部工具扩展设备能力。 | 社区实现, Python/JavaScript 开发 🐍📇, 本地/私有化部署 🏠, MIT, 中文项目。 |
 | [KiCAD-MCP-Server](https://github.com/mixelpixx/KiCAD-MCP-Server) | KiCAD 电路设计 MCP：让大模型创建与修改原理图和 PCB 布局、放置元件、布线并导出制造文件。 | 社区实现, Python 开发 🐍, 本地运行 🏠, MIT, EDA/PCB 设计。 |
