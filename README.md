@@ -1343,6 +1343,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 | 名称 | 中文介绍 | 备注 |
 | :--- | :--- | :--- |
+| [FBAFeeCut](https://github.com/mayleaf/fbafeecut) | 跨境电商亚马逊 FBA 与 Coupang 火箭仓 SKU 利润与盈亏平衡 ACoS 测算 MCP 服务器：按尺寸重量自动判定 FBA 尺寸分段、履约/仓储/佣金与退货损耗，输出净利率与安全广告 ACoS 上限。在线工具：https://fbafeecut.mayleaf.dev | 社区实现, Node.js 开发 📇, 本地 stdio / 远程 Streamable HTTP 🏠☁️, 跨平台 🍎🪟🐧, MIT, `npx -y github:mayleaf/fbafeecut --mcp` / `https://fbafeecut.mayleaf.dev/api/mcp`（Official MCP Registry: `dev.mayleaf/fbafeecut`）。 |
 | [mcp-cn-commerce](https://github.com/TonyWang-hub/mcp-cn-commerce) | 中国电商商家经营数据 MCP 套件，覆盖抖店/京东/淘宝/拼多多/快手/小红书/微信小店/巨量引擎 8 平台，147 个工具（订单、商品、售后、库存、广告报表），全部只读、本地运行。 | 社区实现, Python 开发 🐍, `pip install mcp-cn-commerce`, 商家经营数据（非内容发布）。 |
 | [pangolinfo-mcp](https://github.com/Pangolin-spg/pangolinfo-mcp) | 亚马逊数据 MCP 服务，提供 19 个只读工具：商品详情、评论、关键词搜索、类目与蓝海细分分析、Best Sellers、New Releases、卖家店铺在售商品，以及 AI Overview / AI Mode 搜索结果与关键词趋势；另含 WIPO 商标检索与美国 PACER 专利诉讼查询，可在上架前排查 IP 风险。通过远程 Streamable HTTP 端点接入，无需自建爬虫与代理池。 | 官方实现 (PANGOLIN INFO TECH) 🎖️, Python 开发 🐍, `pip install pangolinfo-mcp`, 云端运行 ☁️, 已收录于官方 MCP Registry, 覆盖 20+ 亚马逊站点。 |
 | [wb-mcp-server](https://github.com/DeviceIngineering/wb-mcp-server) | 俄罗斯电商平台 Wildberries 卖家 API 的 MCP 服务器，197 个工具：商品卡片、价格、促销、广告、订单、发货、评价、退货、财务与分析。支持多店铺，令牌加密存储，网页面板可查看每一次调用，内置自诊断（平台改接口时能区分是密钥问题还是 API 变更）。针对上下文预算做过实测优化。 | 社区实现, Python 开发 🐍, 本地运行 🏠, `pip install wb-mcp-server`, Docker/SSE 或 stdio, MIT。适合做俄罗斯跨境电商的中国卖家。 |
