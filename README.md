@@ -984,6 +984,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 | 名称                                                                               | 中文介绍                                                                                                | 备注                                                                                                         |
 | :--------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------ | :----------------------------------------------------------------------------------------------------------- |
+| [blixtrade/memecoin-mcp-server](https://github.com/blixtrade/memecoin-mcp-server) | Solana（pump.fun、LetsBonk、Meteora）与 75+ 条链的只读 Memecoin 市场数据 MCP：实时新币发射、联合曲线进度、毕业追踪、持仓气泡图、安全评分与钱包盈亏（支持中文文档 [memecoinapi.com/zh](https://memecoinapi.com/zh/)）。 | 官方实现 🎖️, TypeScript 开发 📇, 远程 `https://api.memecoinapi.com/mcp` & 本地运行 🏠, MIT。 |
 | [Agent Payment Node](https://github.com/nuanu-ai/agent-payment-node) | 本地优先的代理支付运行时，通过 stdio MCP 检查 x402 报价、准备受限支付并查询状态与收据；直接转账和 EVM x402 签名需前台批准，Solana exact x402 可按所有者已授权的策略执行。 | TypeScript 开发 📇, 本地运行 🏠, 仅 Apple Silicon macOS, Node 24, MIT, `brew install nuanu-ai/tap/apn`。 |
 | [AllRates-Today/central-bank-mcp](https://github.com/AllRates-Today/central-bank-mcp) | 央行与税务机关官方汇率：查询 ECB、美联储、日本央行、RBI、HMRC、美国财政部等 100+ 家机构发布的官方汇率表，返回机构自己的发布日期，适用于发票、增值税、报关与审计。 | 官方实现 (AllRatesToday) 🎖️, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y @allratestoday/central-bank-mcp`，免 API Key 可查最新汇率表；免密钥远程 `https://allratestoday.com/api/mcp`。 |
 | [mcp-scan](https://github.com/Abanoub-Rodolf/mcp-scan) | 开源 MCP 服务器安全扫描器：审计 Claude Desktop、VS Code、Cursor、Windsurf 等 17 款 AI 客户端的 MCP 配置，检测硬编码密钥、提示注入、工具目录投毒（tool-catalog poisoning）、恶意/仿冒包、CVE 漏洞依赖、网络外联与数据流向分析；结果映射到 SOC 2 / GDPR / HIPAA / PCI-DSS / NIST 合规控制项，支持 SBOM（CycloneDX/SPDX）与 SARIF 输出接入 GitHub Code Scanning。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, MCP 安全扫描。 |
@@ -1855,39 +1856,4 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) 快速、Pythonic 的 MCP 服务器与客户端构建框架，几行代码即可暴露工具、资源和提示词。
 - [fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) 零配置将现有 FastAPI 端点自动暴露为 MCP 工具，原生支持鉴权，轻松让 AI 调用你的 API。
 - [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) Go 语言的 MCP 实现，提供简洁的 API 用于快速构建 MCP 服务器，让工具与资源开发更高效。
-- [MCP Inspector](https://github.com/modelcontextprotocol/inspector) 官方可视化调试工具，可连接并交互测试任意 MCP 服务器，查看工具、资源、提示词，开发调试必备。
-- [QAmcp](https://github.com/QAmcp/qamcp-cli) 自动化 MCP 命令行测试工具，一键检测工具 Schema、异常处理、密钥泄漏与 Prompt 注入漏洞，支持 CI/CD 自动化集成。
-- [mcp-use](https://github.com/mcp-use/mcp-use) 开源 MCP 客户端库，几行代码即可让任意 LLM 连接并调用 MCP 服务器，快速构建自定义 Agent。
-- [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) MCP 官方 Go SDK，与 Google 合作维护，用于构建 MCP 服务器与客户端。
-- [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) MCP 官方 C#/.NET SDK，与 Microsoft 合作维护。
-- [modelcontextprotocol/rust-sdk](https://github.com/modelcontextprotocol/rust-sdk) MCP 官方 Rust SDK (rmcp)，适合高性能场景。
-- [modelcontextprotocol/ext-apps](https://github.com/modelcontextprotocol/ext-apps) MCP Apps 协议官方规范与 SDK，标准化在 AI 聊天界面中嵌入、由 MCP 服务器提供的交互式 UI。
-- [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp) 构建 MCP 服务器的 TypeScript 框架，简洁 API 快速暴露工具/资源/提示词。
-- [agentfront/frontmcp](https://github.com/agentfront/frontmcp) 构建 MCP 服务器的 TypeScript 框架：基于 Zod 的类型化工具、依赖注入、鉴权、测试、Agent 与任务，支持 MCP 2026-07-28，可部署到 Node、Vercel、AWS Lambda 与 Cloudflare Workers。
-- [langchain-ai/langchain-mcp-adapters](https://github.com/langchain-ai/langchain-mcp-adapters) 官方适配器，将 MCP 工具无缝接入 LangChain / LangGraph Agent。
-- [xmcp](https://github.com/basementstudio/xmcp) 免费、MIT 开源的 TypeScript MCP 服务器框架，支持基于文件的工具、资源与提示词发现、热重载、中间件和现有应用适配器；提供[文档与示例](https://xmcp.dev/docs)。
-- [LeanMeanCleanApps/CleanModelContextProtocol](https://github.com/LeanMeanCleanApps/CleanModelContextProtocol) 基于官方 C# SDK 的 .NET 10 MCP 服务器 `dotnet new` 模板，支持 Streamable HTTP，采用整洁架构，内置工具、资源、提示词、OpenTelemetry、可选 OAuth 与集成测试。
-
----
-
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=yzfly/Awesome-MCP-ZH&type=Date)](https://www.star-history.com/#yzfly/Awesome-MCP-ZH&Date)
-
----
-
-## 贡献指南
-
-想加点料？欢迎贡献！  
-- Fork 项目，改完提 PR。  
-- 有新服务器、教程？直接加进来。  
-- 提交前请阅读 [贡献指南 CONTRIBUTING.md](CONTRIBUTING.md)，了解收录标准与格式规范。  
-
----
-
-## 许可证
-
-本项目基于 MIT 许可证，自由使用和修改，请保留版权声明。  
-Copyright (c) 2025 云中江树
-
----
+- [MCP Inspector](https://github.com/modelcontextprotocol/inspector) 官方可视化调试工具，可连接并交互测试任意 MCP 服务器，查看工具、资�
