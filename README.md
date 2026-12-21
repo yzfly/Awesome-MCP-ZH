@@ -1522,6 +1522,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [seisin](https://github.com/carlostapiacl/seisin) | 给每个 AI Agent 划分各自的目录和密钥，由操作系统内核强制执行（macOS 用 Seatbelt，Linux 用 bubblewrap）；被拒绝时会说明该文件归哪个 Agent 所有。`seisin mcp` 提供只读 MCP 服务器，让 Agent 查询自己的处境：可写范围、为何被拒、待处理的授权请求、最近的活动。授权只能由人在终端或控制台完成。 | 社区实现, JavaScript/Node 开发 📇, 本地运行 🏠, 🍎🐧, stdio, MIT, `npm install -g seisin` 后运行 `seisin mcp`。 |
 | [keyreeve](https://github.com/carlostapiacl/keyreeve) | Mac 上的 API 密钥保险库：密钥密封在本机，Agent 可以使用却看不到明文。`use_key` 以同样格式的替身值运行命令，本地代理只在发往该密钥所属服务商的请求中填入真实密钥，使用前经指纹批准；还能检查密钥是否仍有效、属于谁，并（实验性）按配方轮换密钥。 | 社区实现, Swift/Rust 开发 🦀, 本地运行 🏠, 🍎（Linux 仅命令行，无保险库）, stdio, MIT, `brew install --cask carlostapiacl/tap/keyreeve`，MCP 入口 `keyreeve-vault mcp`。 |
 | [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | AI 智能体代码的确定性静态扫描器：检查 Claude Agent SDK、OpenAI Agents SDK、Google ADK、MCP 服务器、LangGraph、CrewAI 等代码中的可靠性与安全缺口（如工具描述含糊、缺少超时、缺少护栏），输出 JSON/SARIF；`trustabl mcp` 以 stdio MCP 服务器方式提供扫描工具。 | 官方实现 🎖️, Go 开发 🏎️, 本地运行 🏠, 跨平台 🍎🪟🐧, `brew install trustabl/tap/trustabl`。 |
+| [DARWIN Income MCP](https://github.com/ryder777777/darwin-omega-wealth-swarm) | 按调用付费的远程安全与反欺诈情报 MCP（17 个付费工具）：诈骗/drainer 文本指纹扫描、EVM 地址风险摘要、漏洞赏金范围情报与每周指纹包。`initialize` 与 `tools/list` 免费，工具执行通过 x402（HTTP 402）按次收取 Base 链 USDC（0.05–5.00 USDC/次，`pack-head` 0.05 USDC 起，未付款调用只返回报价）。 | 社区实现, Python 开发 🐍, 云服务 ☁️, 闭源托管服务（专有许可，非 MIT）, 远程 `https://darwin-omega-wealth-swarm-jfzg.onrender.com/income/mcp`（Streamable HTTP），无需 API 密钥（执行需 USDC 付款）。 |
 
 ---
 
