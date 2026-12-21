@@ -1556,6 +1556,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [ip-location-mcp](https://github.com/boy-373/ip-location-mcp) | IPv4 归属地查询 MCP：中文输出国家/地区/城市、时区、运营商与 ASN（ip-api + ipwho.is 双数据源）。 | 社区实现, Python 开发 🐍, 免费云端 ☁️ 远程 `https://mcp.pianam.cn/ip-mcp/mcp`，无需 API Key，MIT。 |
 | [audiala/mcp-server](https://github.com/audiala/mcp-server) | 全球 1,900+ 座城市、44,000+ 处地标与博物馆的语音导览预览、城市概览及行程规划链接，支持中文在内的 11 种语言。 | 官方实现 🎖️, JavaScript 开发 📇, 云服务 ☁️, 3 个只读工具, 远程端点 `https://mcp.audiala.com/mcp`（Streamable HTTP，免费无需 API Key）, MIT。 |
 | [CarsXE](https://github.com/carsxe/carsxe-mcp-server) | 官方 CarsXE MCP 服务器：VIN 解码、车辆规格、市场估值、车辆历史、召回信息、车牌识别和车辆图片。 | 官方实现，云服务 ☁️，车辆数据，托管地址 https://mcp.carsxe.com/mcp?source=awesomemcpzh |
+| [Sailplan.net MCP](https://sailplan.net/ai) | 免费全球帆船航行规划 MCP：涵盖 13,900+ 码头、35,500+ 锚地庇护评分、Bora/Jugo/Meltemi/Mistral 局地风风险、海况预报、潮汐、20 年 ERA5 历史气象、140 种帆船极曲线、避障航线规划及 GPX 轨迹导出互动地图/MP4 视频/海报。 | 官方托管远程实现 🎖️, 云服务 ☁️（Streamable HTTP，只读免登录 `https://sailplan.net/mcp` / OAuth 2.1 `https://sailplan.net/mcp/oauth`），公开文档与清单见 [sailplan-mcp](https://github.com/lukaszolek/sailplan-mcp)。 |
 
 ---
 
