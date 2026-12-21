@@ -899,6 +899,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Google Trends for Agent (gtfa-mcp)](https://github.com/meka-im/google-trends-for-agent) | 免费开源（MIT）的 Google Trends MCP 服务与 CLI（`pytrends` 替代品）：内置 7 个地区 59 个 Google Ads 锚词，将 0–100 相对曲线换算为估算日搜索量，返回结构化 JSON、相关上升词与图表，本地 IP 或自定义 `HTTPS_PROXY` 免费不限量。安装：`npx -y -p google-trends-for-agent gtfa-mcp`。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, 无需 API Key, MIT, [在线演示](https://meka.im/google-trends-for-agent)。 |
 
 ---
+| [dannolan/spottable-mcp](https://github.com/dannolan/spottable-mcp) | 托管的只读远程 Facebook Marketplace MCP 服务器（Streamable HTTP + OAuth 2.1，无需 Facebook 登录或 Cookie），支持本地实时搜索、图片检查与本地比价分析（`https://api.spottableapp.com/v1/mcp`）。 |
 
 ### 💬 通讯与协作 (Slack, Email, Calendar, Social, etc.)
 
