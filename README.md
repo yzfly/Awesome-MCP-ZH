@@ -1334,6 +1334,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [采诗（caishi）](https://github.com/ZhongQuinnKing/caishi) | 让 AI 读取中文平台内容的 MCP 服务器：B站视频、抖音分享链接、小红书笔记与任意网页正文；走你自己已登录的浏览器会话，只读，不做批量。 | 社区实现, Node.js 开发 🟢, 本地运行 🏠, npm: `npm install -g caishi-mcp`。 |
 | [BusyBee MCP](https://github.com/danfeistar/busybee-mcp) | 一套统一字段读六个平台的公开数据：TikTok、Instagram、YouTube、X（Twitter）、抖音、小红书的达人、内容、评论、评论洞察与热榜。只读数据，按次计费；支持 MCP 远程接入、本地 `uvx busybee-mcp`、REST 三种方式。 | Python 开发 🐍, 六平台数据采集, MCP 远程 + 本地包, 按次计费 |
 | [Freepost MCP](https://github.com/Youhai020616/freepost-agent) | Freepost 官方 MCP 服务器（24 个工具、22 份平台规则资源、5 个工作流提示词），支持小红书、抖音、视频号、B站、知乎、微博、快手、X、Reddit、Instagram、TikTok、YouTube 等 22 个海内外社媒平台的规则校验、草稿创作、定时发布、评论分拣与回复草稿、内容数据分析及只读被动养号（发布与外发操作需人工确认）。 | 官方实现 (Freepost) 🎖️, TypeScript 开发 📇, 云端/本地 🏠☁️, 跨平台 🍎🪟🐧, MIT, 远程 MCP: `https://freepost.io/api/mcp`（OAuth 2.1）, npm: `npx -y freepost mcp`。 |
+| [bilibili-x-mcp](https://github.com/Talen-Labs/bilibili-x-mcp) | 免费免密钥读取 B 站公开视频详情、热门榜和 X（Twitter）公开帖子，提供 stdio MCP 与命令行入口，也可直接用对应网页工具查询。 | 社区实现, Node.js 开发 🟢, 本地运行 🏠, 跨平台 🍎🪟🐧, PolyForm Noncommercial 1.0.0, 免 Key（每公网 IP 每分钟 6 次共享限流）, `npx --yes --package=https://codeload.github.com/Talen-Labs/bilibili-x-mcp/tar.gz/refs/tags/v0.1.0 bilibili-x-mcp mcp`。 |
 
 ---
 
