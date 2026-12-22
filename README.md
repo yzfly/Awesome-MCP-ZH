@@ -1071,6 +1071,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Level Open Finance MCP](https://github.com/levelcfo/open-finance-skills) | 通过只读 MCP 工具查询财务技能目录、月结与总账核对流程、收入及存货核算参考和行业基准资料。 | 官方实现 (Level) 🎖️, JavaScript 开发 📇, 本地运行 🏠, MIT；提供工作流资料，不连接企业账簿自动记账。 |
 | [cnstock](https://github.com/WilShi/cnstock) | A 股行情、财报、估值与研报工具：实时行情、前复权日 K 线、财报 TTM 折算、DCF 与 PB-ROE 估值，并对全市场 5500+ 只 A 股做分层财务风险筛查（规则用 313 家 ST 公司做过验证，无效规则已剔除）。免 API Key，多数据源自动降级。 | TypeScript 开发 📇, 本地运行 🏠, MIT, 免 API Key, `npx -y cnstock-mcp`。 |
 | [AlphaSift](https://github.com/ZhuLinsen/alphasift) | 多市场量化选股、AI 公告排雷与公开 T+N 胜率验证 MCP 服务器：覆盖 A股/美/港/日/韩/台/印 7 大市场、12 套 YAML 多因子与行业正交策略、250 日 9 套 K 线形态扫描及严格无前视 Walk-Forward（情绪×套牢盘）样本外回放，提供 11 个标准 MCP 工具与 3 项只读资源；纯规则模式零 API Key，可选 LLM 遇重大利空代码级封顶 35 分，附实时公开纸面看板 `https://alphasift.zhulinsen.tech/`。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, 跨平台 🍎🪟🐧, Apache-2.0, 免 API Key, `pip install alphasift` 接 `alphasift mcp`。 |
+| [SignalCheckerHQ](https://github.com/signalcheckerhq/mcp-server) | 免费只读远程 MCP 服务器：按真实交易所历史价格（扣除手续费）回放加密货币喊单，判断是否成交、先触及止盈还是止损，并提供强平价、仓位计算以及各杠杆倍数在真实小时数据中的爆仓比例。 | 官方实现 🎖️, JavaScript 开发 📇, 云服务 ☁️, 远程端点 `https://signalcheckerhq.org/mcp`（Streamable HTTP，无需密钥），6 个只读工具，MIT。 |
 
 ---
 - [SpendShield](https://github.com/felixpg13-glitch/spendshield) - AI Agent 支付授权层(policy control plane): ALLOW/APPROVAL/DENY 三态决策 + 理由码, 策略生命周期, 防篡改审计链; 内置 MCP server(pip install spendshield)
