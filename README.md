@@ -1455,6 +1455,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 | 名称                                                                               | 中文介绍                                                                                              | 备注                                                                                                     |
 | :--------------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------- |
+| [CheckMCP](https://github.com/H129hj/checkmcp) | 开源 MCP 安全与上下文开销审计工具（CLI `audit-mcp`、GitHub Action 与 MCP 服务器）：对照 OWASP MCP Top 10 扫描线上端点与仓库，检测工具投毒、硬编码密钥与命令注入，量化工具 Schema 占用的上下文 Token，并支持基线指纹防漂移（rug-pull）CI 门禁。 | 开源项目 (MIT), Python 开发 🐍, 本地运行 🏠 / 在线审计 [checkmcp.dev](https://checkmcp.dev), `pip install audit-mcp`。 |
 | [monaa-research/monaa-guard](https://github.com/monaa-research/monaa-guard) | 纯 Rust（`#![forbid(unsafe_code)]`）本地 MCP stdio 防火墙与负载压缩代理，阻断 `.env` 读取、`rm -rf` 与符号链接逃逸，并裁剪 `node_modules` / 构建冗余与循环输出，零 LLM API 密钥外传。 | 社区实现, Rust 开发 🦀, 本地运行 🏠, Apache-2.0。 |
 | [Intelliacore Fraud Intelligence](https://github.com/HamzaQai/intelliacore-mcp-afip) | 全球反欺诈与威胁情报 MCP 服务器（12 个工具，严格区分确定性证据与公开清单上报）：支持网站风险检测（RDAP/TLS/DNS/ML）、纯内存供应商发票 PDF/IBAN 与 `.eml` 邮件头校验、欧盟 VIES/GLEIF 企业核验、品牌仿冒域名扫描及 5 条公链加密钱包核查（4 个工具免密钥即可调用）。 | 官方实现 🎖️, TypeScript 开发 📇, 云端/本地 🏠☁️, 跨平台 🍎🪟🐧, MIT, `npx -y @intelliacore/mcp-afip` / 远程 Streamable HTTP `https://api.intelliacore.fr/mcp`。 |
 | [SalyyS1/mcp-slim](https://github.com/SalyyS1/mcp-slim) | 零依赖 MCP stdio 代理与 Token 压缩/安全网关，支持工具 Schema 与输出压缩（作者称可显著减少 Token 占用）、BM25 按需工具发现、工具调用白名单/黑名单拦截以及实时密钥与提示注入脱敏（SecretGuard）。 | 社区实现, Python 开发 🐍, 本地运行 🏠, MIT。 |
@@ -1755,6 +1756,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 * [appcypher/awesome-mcp-servers](https://github.com/appcypher/awesome-mcp-servers) 另一份精选 MCP 服务器清单（英文 awesome 列表），按分类整理大量服务器。
 * [web目录](https://glama.ai/mcp/servers)。
 * [MCP.ing](https://mcp.ing) 一个资源丰富的 MCP Server库。
+* [MCPizy](https://mcpizy.com) 收录 900+ MCP 服务器的开源导航站，提供一键客户端安装配置与实时 CheckMCP 安全评分。
 * [MCP Registry](https://github.com/modelcontextprotocol/registry) 官方 MCP 注册中心，统一发现与发布 MCP Server 的元数据服务。
 * [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) 官方维护的 MCP 参考服务器集合，涵盖文件系统、Git、Fetch、记忆等众多示例，是学习和上手 MCP Server 的权威起点。
 
