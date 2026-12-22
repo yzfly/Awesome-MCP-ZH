@@ -468,6 +468,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [anomalyco/browse](https://github.com/anomalyco/browse) | 让 AI Agent 使用你自己的真实浏览器（已有标签页、登录状态与扩展）：MCP Server 搭配 Chromium 扩展，Agent 在独立标签组里用 Playwright 打开和操作页面、截图、读取内容。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT。 |
 | [agent360dev/browser-mcp](https://github.com/agent360dev/browser-mcp) | 通过 Chrome 扩展让 AI 代理操作你已登录的真实 Chrome；遇到双因素验证码、验证码或需要人做决定时，会在屏幕上询问你，然后继续。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, MIT, `npx -y @agent360/browser-mcp@latest` + Chrome 扩展。 |
 | [goodnight000/api-anything](https://github.com/goodnight000/api-anything) | 让 AI 代理把没有开放 API 的网站当作 API 调用：从网站自己的请求中学习一次读取操作，之后以 JSON 形式通过 MCP、命令行或代码调用；能用普通 HTTP 时不开浏览器，网站改版后可修复操作。内置 114 个站点、323 个只读操作。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, `npx -y api-anything setup`, MIT 许可。 |
+| [Meridian](https://github.com/Undermove/meridian-browser) | 开源的 Arc 风格 Chromium 浏览器，内置 MCP 服务器：Claude Code、Codex、Cursor 等客户端可直接读取并操作你已登录的真实标签页（标签与空间、读取页面、点击/输入/滚动、截图、分屏）。 | 社区实现, 本地运行 🏠, 跨平台 🍎🪟, MIT 开源；本地 socket（Windows 为命名管道）+ 每次启动随机令牌，无 TCP 端口；访问级别可选只读 / 逐步确认 / 完全控制。 |
 ---
 
 ### 💻 开发与代码执行
