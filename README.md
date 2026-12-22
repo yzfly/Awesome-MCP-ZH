@@ -1746,6 +1746,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 ---
 
 ### 更多 MCP Server 资源
+- [ocr-table-audit-mcp](https://github.com/wumuzi918-del/ocr-table-audit-mcp) - 用于校验 [Image to Excel](https://imagetoexcel.io/) 等 OCR 导出的 `.xlsx`/`.csv` 表格列漂移与数值对账的 MCP Server。
 
 * [MCP.so](https://mcp.so/) 收录了 16,000+ MCP Servers
 
