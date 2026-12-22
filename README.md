@@ -367,6 +367,11 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **截图**：  
     ![EchoOS](https://raw.githubusercontent.com/justDance-everybody/EchoOS/main/docs/media/echo-hero.png)  
   - **Tips**：MIT 开源，Python 3.11+ 本地或服务端运行（`uv sync && uv run echo-server`），内置 5 个免密钥参考工具开箱可测；支持浏览器访问，自带离线 `pytest` 与真模型评测 `eval/run.py`。
+- **Lodol**  
+  - **简介**：面向团队的工作流自动化平台，内置 MCP 客户端：工作流里的「Call an MCP tool」步骤可以调用任意远程 MCP Server 的工具。  
+  - **功能**：填入 Server 地址（通常以 `/mcp` 结尾）、工具名和参数，返回结果交给后续步骤使用；需要 OAuth 的 Server 可先在应用页连接账号，令牌自动续期且只发给该 Server，也可以把工作区密钥里的令牌放进请求头。工作流可以定时运行，或在其他应用发生事件时触发，每次运行都按步骤记录。Lodol 本身也提供远程 MCP Server（`https://mcp.lodol.com/mcp`，OAuth），可在 Claude、ChatGPT、Cursor 等助手里搭建、运行和修复 Lodol 的工作流。  
+  - **链接**：[官网](https://www.lodol.com) | [MCP 步骤文档](https://docs.lodol.com/docs/integrations/built-in/mcp) | [MCP Server 文档](https://docs.lodol.com/docs/build-with-ai)  
+  - **Tips**：闭源商业产品，文档公开；网页版无需安装，有免费套餐（每月 100 次运行）；只连接远程 MCP Server，不支持本地 stdio。
 - **Mel – the agentic terminal**  
   - **简介**：面向 macOS、Windows 和 Linux 的智能体终端（另有 VS Code 扩展），内置 MCP 客户端，由一组 AI 智能体完成编码、运行命令和代码审查。  
   - **功能**：支持本地（stdio）和远程（Streamable HTTP）MCP 服务器；可在 Settings ▸ Connectors ▸ Custom server 添加，导入 `mcpServers` JSON，或编辑 `~/.mel/mcp.json` 和项目内的 `.mel/mcp.json`；每次 MCP 工具调用都会显示参数，等你批准后才执行。  
