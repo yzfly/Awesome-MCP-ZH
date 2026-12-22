@@ -1306,6 +1306,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Velma MCP](https://github.com/modulate-ai/velma-mcp) | Modulate Velma 语音 AI 的本地 MCP 服务器，提供 12 个工具：语音转写、深度伪造语音与 AI 音乐检测、PII 脱敏、情绪、口音、语种与音频事件识别。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, 需要 Velma API Key，uvx 从 GitHub 安装。 |
 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 给编码 Agent 一个本地视频编辑器：42 个基于 FFmpeg 的工具（剪辑、拼接、字幕、调色、转码等），带机器可读的调用约定，Agent 编辑后会自行检查输出结果；无云端、无需 API Key。 | 社区实现, Python 开发 🐍, 本地运行 🏠, 跨平台 🍎🪟🐧, MIT, `npx -y ffmpeg-skill`，同时提供 MCP Server 与 Agent Skill。 |
 | [Clips Kitty](https://github.com/ColinGPT9/clips-studio) | 开源 Windows 桌面应用，内置 MCP 服务器：让 AI 把长视频或 Twitch、Kick、YouTube 直播回放加入队列，切成带字幕的 9:16 竖屏短视频，查看和导出片段，并规划发布。转写、高光挑选和说话人跟踪都在本机运行。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, Apache-2.0, stdio 方式接入（`claude mcp add clips-kitty -- python main.py mcp`，安装版为 `api.exe mcp`），驱动本机 127.0.0.1 上的 Clips Kitty 引擎。 |
+| [净影 VidTidy](https://github.com/langgoo5249-a11y/vidtidy-mcp) | 官方 MCP 服务器：AI 去除视频硬字幕与水印、高清修复、提取文案与音频、解析抖音/快手/小红书/B站等平台分享链接，共 9 个工具，官网 https://vidtidy.cn 。 | 官方实现 🎖️, JavaScript 开发 📇, 云端/本地 🏠☁️, 远程端点 `https://mcp.vidtidy.cn/mcp` (Streamable HTTP, API Key), 本地 stdio, Glama TDQS 4.3/5（9 工具全 A 级）, 注册送 50 积分。 |
 
 ---
 
