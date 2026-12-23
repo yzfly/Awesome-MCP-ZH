@@ -1524,6 +1524,11 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | AI 智能体代码的确定性静态扫描器：检查 Claude Agent SDK、OpenAI Agents SDK、Google ADK、MCP 服务器、LangGraph、CrewAI 等代码中的可靠性与安全缺口（如工具描述含糊、缺少超时、缺少护栏），输出 JSON/SARIF；`trustabl mcp` 以 stdio MCP 服务器方式提供扫描工具。 | 官方实现 🎖️, Go 开发 🏎️, 本地运行 🏠, 跨平台 🍎🪟🐧, `brew install trustabl/tap/trustabl`。 |
 
 ---
+| [DMARCPulse MCP](https://github.com/karimdjermoun-svg/dmarcpulse-mcp) | 域名邮件安全与投递合规 MCP 服务器：一键审计 DMARC、SPF、DKIM、MTA-STS、BIMI 与 TLS-RPT 配置并输出可执行修复建议，零密钥即可调用。 | 官方实现 🎖️, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, MIT, `npx -y dmarcpulse-mcp` |
+| [EAAPulse MCP](https://github.com/karimdjermoun-svg/eaapulse-mcp) | 欧盟无障碍法案（EAA）与 WCAG 2.2 AA 网页无障碍合规审计 MCP 服务器：检测 DOM/ARIA/对比度/alt 文本缺陷并生成修复代码，零密钥即可调用。 | 官方实现 🎖️, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, MIT, `npx -y eaapulse-mcp` |
+| [ScriptVouch MCP](https://github.com/karimdjermoun-svg/scriptvouch-mcp) | 前端第三方脚本安全与 PCI DSS 4.0.1 (6.4.3/11.6.1) 合规 MCP 服务器：审计外部脚本、SRI 完整性哈希与 CSP 策略，防范 Magecart 供应链攻击。 | 官方实现 🎖️, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, MIT, `npx -y scriptvouch-mcp` |
+| [SignetRoom MCP](https://github.com/karimdjermoun-svg/signetroom-mcp) | B2B 信任中心与企业安全态势审计 MCP 服务器：校验域名 `security.txt`、TLS/安全头与公开 Trust Center 证据完备度，零密钥即可调用。 | 官方实现 🎖️, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, MIT, `npx -y signetroom-mcp` |
+| [VeriSBOM MCP](https://github.com/karimdjermoun-svg/verisbom-mcp) | 欧盟网络弹性法案（EU CRA）SBOM 合规与漏洞审计 MCP 服务器：校验 CycloneDX/SPDX SBOM 完整性并对照 CISA KEV 漏洞库输出修复清单。 | 官方实现 🎖️, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, MIT, `npx -y verisbom-mcp` |
 
 ### 🌍 地理位置与出行
 
