@@ -1742,6 +1742,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [ev-diagnosis-mcp](https://github.com/1ouxilisi/ev-diagnosis-mcp) | 新能源汽车维修诊断：故障码查询、结构化诊断结论（原因按概率排序 / 检查顺序先不花钱后花钱 / 报价分档）、190 条中文实战维修经验、44 条车型通病映射。896 条标准 DTC 取自 ModelScope 公开数据集。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, MIT, 零依赖、纯本地数据、不联网。 |
 | [PFS Free Domains](https://github.com/PublicFreeSuffix/PublicFreeSuffix) | 免费域名注册与管理 MCP：跨 7 个在用公共后缀查询并注册免费域名，管理 DNS 记录、WHOIS 查询、SSL 证书与免费静态托管。 | 官方实现 (PublicFreeSuffix) 🎖️, 云服务 ☁️, 远程端点 `https://s.eus/api/mcp/pfs` (Streamable HTTP), OAuth 2.1（授权码+PKCE 回环 / Device Flow / CIMD）, 已收录官方 MCP Registry (`io.github.PublicFreeSuffix/free-domains`), MIT。 |
 | [字帖库 (Zitieku)](https://www.zitieku.com/developers/) | 免费在线汉字与英文可打印字帖生成 MCP 服务：提供 24 种 A4 练字模板（田字格/米字格、声调拼音、累积笔顺、姓名练字、古诗、0–9 数字、英文四线三格等），返回可预览、调整与导出 300 dpi PDF 的字帖链接。 | 官方实现 (字帖库) 🎖️, 云服务 ☁️, 免鉴权远程 Streamable HTTP 端点 `https://www.zitieku.com/mcp`, 2 个只读工具（`list_templates`、`create_worksheet`）, 配套开源 Skill [bryancat/zitieku-print](https://github.com/bryancat/zitieku-print)（MIT-0）。 |
+| [极智MCP (JiZhiMCP)](https://github.com/alanwang100/jizhineng-mcp) | 云端 MCP + A2A 双协议网关：把任意 HTTP API 一键托管为标准 MCP 工具，内置 24 个免 Key 工具（天气、汇率、币价、IP 定位、节假日、网页抓取、GitHub/Stack Overflow 搜索、DNS、时间戳、待办、CI 状态、跨 Agent 结算等），一次接入自动分发豆包/通义/文心/Claude/Cursor/WorkBuddy 等 12+ 平台。 | 官方实现, 云服务 ☁️, 远程端点 `https://mcp.极智能.com/mcp` (Streamable HTTP), API Key 🔑, MIT 开源, 已通过 Google A2A 团队验证收录。 |
 
 ---
 
