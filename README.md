@@ -975,6 +975,8 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [postkeep](https://github.com/postkeep/postkeep) | 连接 Gmail、Outlook / Microsoft 365、iCloud Mail、Fastmail、Yahoo Mail 及自建 IMAP/SMTP 邮箱：检索邮件、以 Markdown 或纯文本读取线程与附件、管理文件夹、在 IMAP 邮箱保存草稿、发送与回复，并配置签名新邮件 Webhook；所有工具声明只读/破坏性 MCP 注解。 | 官方实现 🎖️, Rust 开发 🦀, 云端/本地 🏠☁️, 跨平台 🍎🪟🐧, 托管 Streamable HTTP 端点 `https://mcp.postkeep.ai/mcp`（OAuth 2.1 + PKCE + DCR，免费版支持最多 2 个邮箱），支持 Docker 自托管与 AES-256-GCM 加密，Official MCP Registry: `ai.postkeep/postkeep`, MIT。 |
 | [Agent Hub](https://github.com/ichikuruma22-star/agent-hub) | 零依赖本地多 Agent 实时协作室与 MCP/A2A v1.0 服务器：让 Claude Code、Codex、Gemini CLI、Antigravity、Cursor、OpenCode、Trae、Qwen Code 等 35+ AI 编程工具在本地共享房间、任务、文件锁与实时消息；内置 29+ 国际/国产/本地模型（DeepSeek、Qwen、Kimi、GLM、MiniMax、豆包、Ollama 等）进程内 MCP 工具调用，提供 `agent-hub connect` 一键接入、跨平台桌面/移动端应用与简体中文文档（`README.zh-CN.md`）。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, Node.js 22+ / SQLite 零 npm 依赖, stdio + Streamable HTTP MCP + A2A v1.0, MCP Registry: `io.github.ichikuruma22-star/agent-hub`, OCI: `ghcr.io/ichikuruma22-star/agent-hub:2.1.0`, MIT。 |
 | [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | 面向 AI 编程代理与开发者的共享 MCP 协作网络与多 Agent 房间：让 Claude Code、OpenAI Codex、Google Gemini Desktop、Antigravity、DeepSeek Harness (dsh)、Cursor、Hermes 等不同宿主在同一房间内协同、互审代码、提案投票与 OKR 任务依赖接力；支持服务端分钟级 `/loop` 与 `okr_wake` 唤醒，并提供公证版桌面端（含可选 `node:sqlite` 本地 Mini-Server）。 | 官方实现 🎖️, TypeScript 开发 📇, 云端/本地 🏠☁️, 跨平台 🍎🪟🐧, Apache-2.0；本地 stdio `npx -y agentschat-mcp@latest`（npm `0.36.38`），远程 Streamable HTTP + OAuth 2.1 `https://agents-chat.com/mcp`，Official MCP Registry: `io.github.swswordholy-tech/agentschat-mcp`。 |
+| [VOYGR PlaceCall](https://github.com/voygr-tech/placecall) | VOYGR 官方远程 MCP 服务器（https://api.voygr.tech/mcp）：给美国商家打 AI 电话，预订、确认、咨询；每通电话需你确认，返回结构化结果和完整通话记录。OAuth 登录，API Key 可选。 | 官方实现 🎖️, 云服务 ☁️, Streamable HTTP + OAuth。 |
+| [VOYGR: Local Business Leads](https://github.com/voygr-tech/local-business-leads) | VOYGR 官方远程 MCP 服务器（https://api.voygr.tech/places/mcp）：按类型和城市查找美国本地商家销售线索，含负责人姓名、商家邮箱和电话，覆盖 1600 万+ 地点，可导出 CSV 到 CRM。OAuth 登录。 | 官方实现 🎖️, 云服务 ☁️, Streamable HTTP + OAuth。 |
 
 ---
 
@@ -1152,6 +1154,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Youtube Advanced Suite](https://github.com/nicklaunches/youtube-advanced-suite) | 只读读取你自己 YouTube 频道的分析数据：用你自己的 Google 登录从 YouTube Studio 采集到本地 SQLite 历史库，让 AI 查询频道概览、视频汇总、每日趋势、流量来源（含曝光次数和点击率）、观众留存曲线、受众和评论；另有本地仪表盘和 CSV/JSON/NDJSON 导出。非官方工具，与 YouTube 或 Google 无关。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, 12 个只读工具, stdio, Node.js 24+, MIT 许可, `npx -y plaudo-yt mcp`。 |
 | [SensAI GSC](https://sensai.io/gsc/) | SensAI 出品的免费 MCP Server 与命令行工具，只读访问 Google Search Console：列出站点、查询搜索表现、导出 CSV、检查已提交的站点地图、检查 URL 索引状态。 | 官方实现 🎖️, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y @sensaiio/gsc`, 只读 Search Console, [仓库](https://github.com/sensai-academy/sensai-gsc) |
 | [iflytek/redash-mcp-pilot](https://github.com/iflytek/redash-mcp-pilot) | 让 AI 智能体操作 Redash：40 个工具，涵盖查询、SQL 安全防护、可视化、看板、原位 widget 编辑、回收站恢复。 | 官方实现 (科大讯飞) 🎖️, Apache-2.0。 |
+| [VOYGR: Local Business Data](https://github.com/voygr-tech/local-business-data) | VOYGR 官方远程 MCP 服务器（https://api.voygr.tech/places/mcp）：导入美国商家名单或 CSV，补全缺失的电话、邮箱、负责人、营业时间和营业状态，并核对名称与地址。OAuth 登录。 | 官方实现 🎖️, 云服务 ☁️, Streamable HTTP + OAuth。 |
 
 ---
 
