@@ -1152,6 +1152,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Youtube Advanced Suite](https://github.com/nicklaunches/youtube-advanced-suite) | 只读读取你自己 YouTube 频道的分析数据：用你自己的 Google 登录从 YouTube Studio 采集到本地 SQLite 历史库，让 AI 查询频道概览、视频汇总、每日趋势、流量来源（含曝光次数和点击率）、观众留存曲线、受众和评论；另有本地仪表盘和 CSV/JSON/NDJSON 导出。非官方工具，与 YouTube 或 Google 无关。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, 12 个只读工具, stdio, Node.js 24+, MIT 许可, `npx -y plaudo-yt mcp`。 |
 | [SensAI GSC](https://sensai.io/gsc/) | SensAI 出品的免费 MCP Server 与命令行工具，只读访问 Google Search Console：列出站点、查询搜索表现、导出 CSV、检查已提交的站点地图、检查 URL 索引状态。 | 官方实现 🎖️, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y @sensaiio/gsc`, 只读 Search Console, [仓库](https://github.com/sensai-academy/sensai-gsc) |
 | [iflytek/redash-mcp-pilot](https://github.com/iflytek/redash-mcp-pilot) | 让 AI 智能体操作 Redash：40 个工具，涵盖查询、SQL 安全防护、可视化、看板、原位 widget 编辑、回收站恢复。 | 官方实现 (科大讯飞) 🎖️, Apache-2.0。 |
+| [morvs-ai/morvs-plugins](https://github.com/morvs-ai/morvs-plugins) | Morvs 官方集成，只读 MCP 工具查询美国联邦与州级公共记录（SEC、FDA、OFAC、FINRA、联邦法院、CFPB、NHTSA、EPA、OSHA 等 229 个数据集、7,000 万+ 行），支持跨机构实体时间线、风险筛查与零 PII 合规取证。 | 官方实现 (Morvs / AI Analytics LLC) 🎖️, 云端 ☁️, 远程 Streamable HTTP (`https://api.morvs.ai/mcp`), 免密钥可试用, 来源可追溯。 |
 
 ---
 
