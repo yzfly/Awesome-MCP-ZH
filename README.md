@@ -1491,6 +1491,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [securityfortech/secops-mcp](https://github.com/securityfortech/secops-mcp)        | 将流行的开源工具整合到单一 MCP 接口中的一体化安全测试工具箱。连接 AI 代理，实现渗透测试、漏洞赏金、威胁狩猎等任务。 | 社区实现, Python 开发 🐍, 本地运行 🏠, 安全测试工具箱。                                            |
 | [Gram (Speakeasy)](https://github.com/speakeasy-api/gram) | 面向企业 AI 代理的 MCP 网关，基于现有身份提供商按团队和角色分配访问权限，对工具调用执行安全策略并记录审计日志。 | 官方实现 🎖️, Go/TypeScript 开发 🏎️📇, 云端/本地 🏠☁️, AGPL-3.0, MCP 访问控制与审计。 |
 | [sunglasses-dev/sunglasses](https://github.com/sunglasses-dev/sunglasses) | 面向 AI Agent 的本地输入防火墙。MCP 服务器提供 `scan_text`、`scan_file` 和 `scanner_info` 三个工具，用 118 个类别共 1,554 条检测模式扫描文本和文件中的提示注入、凭证泄露与数据外泄。 | 社区实现, Python 开发 🐍, 本地运行 🏠, MIT, `pip install sunglasses` 后运行 `python -m sunglasses.mcp`。 |
+| [trstctl](https://github.com/ctlplne/trstctl) | 查询证书等凭据的归属和依赖关系，评估更换或吊销凭据会影响哪些服务。 | 官方实现 🎖️, Go 开发 🏎️, 本地运行 🏠, 需连接自托管的 trstctl 实例。 |
 | [model-audit](https://github.com/liuxiaotong/model-audit) | LLM 蒸馏检测与模型指纹审计 — 文本溯源、身份验证、蒸馏关系判定，守护模型知识产权。 | 社区实现, Python 开发 🐍, 本地运行 🏠, LLM 模型审计与蒸馏检测。 |
 | [Whois MCP](https://github.com/bharathvaj-ganesan/whois-mcp)                     | 对域名、IP、ASN 和 TLD 执行 whois 查询。                                                          | 社区实现, Python 开发, Whois 查询。                                                                |
 | [Wireshark-MCP](https://github.com/bx33661/Wireshark-MCP) | Wireshark 网络数据包分析 MCP 服务器，具有抓包、协议统计、字段提取和安全分析功能。 | 社区实现, Python 开发 🐍, 本地运行 🏠, 网络数据包分析。 |
