@@ -15,6 +15,7 @@
 - LLM 选型我的使用体感是： Claude4.5 > GPT-5 > Gemini-2.5 > Qwen3-Max > DeepSeek
 
 分析文章：
+| [RAQIM](https://raqim.pro) | 跨平台 AI 项目记忆与内容工作流远程 MCP 服务器（Streamable HTTP + OAuth 2.1），支持 ChatGPT、Claude、Gemini 和 Cursor 共享结构化项目简报与品牌规范，无需本地安装。 | 官方实现, 远程 MCP, 知识与记忆 |
 - [ 10分钟搞定高德地图MCP！我用AI解决了约会地点选择难题 ](https://mp.weixin.qq.com/s/SUifLfJIBX_JNIZesTm8CA)
 - [ 因为Manus爆火的 Claude MCP，90%人的认知可能都是错的](https://mp.weixin.qq.com/s/mT43PSiyO9ZsXKCbiVsWzQ)
 - [ 刚官宣支持MCP，就发布自家Agent协议（A2A），扒一扒Google暗藏的小心思](https://mp.weixin.qq.com/s/Zoq2bgPfJIERAzPiN1l0QA)
