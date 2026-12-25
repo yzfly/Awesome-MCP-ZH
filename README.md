@@ -1757,6 +1757,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 * [MCP.ing](https://mcp.ing) 一个资源丰富的 MCP Server库。
 * [MCP Registry](https://github.com/modelcontextprotocol/registry) 官方 MCP 注册中心，统一发现与发布 MCP Server 的元数据服务。
 * [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) 官方维护的 MCP 参考服务器集合，涵盖文件系统、Git、Fetch、记忆等众多示例，是学习和上手 MCP Server 的权威起点。
+* [MCPMails Open Directory](https://mcpmails.com/directory) 免费开放的 MCP 服务器、Agent Skills（SKILL.md）与 HTTP x402 API 目录（已收录 450+ 项目，提供 JSON / RSS / llms.txt 索引及 MIT 开源台账 [FlicLabs/awesome-mcp-and-skills](https://github.com/FlicLabs/awesome-mcp-and-skills)）。
 
 ![mcp.ing](https://youjb.com/images/2025/04/25/mcp-ingb03704c206230a97.png)
 
