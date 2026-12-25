@@ -1611,6 +1611,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [yuna0x0/anilist-mcp](https://github.com/yuna0x0/anilist-mcp)          | 集成 AniList API 的 MCP 服务器，用于动漫和漫画信息。                                                  | 社区实现, TypeScript 开发 📇, 云服务 ☁️, 动漫/漫画信息 (AniList)。                           |
 | [Aseprite AI Artist](https://github.com/with-pebbly/aseprite-ai-artist) | 让编码 Agent 直接在你已打开的 Aseprite 窗口里逐像素绘制像素画和动画，每一步都可用 Ctrl+Z 撤销；提供 MCP Server 与配套 Skills。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, 需本机安装 Aseprite。 |
 | [Awwwards MCP](https://github.com/INSANE0777/Awwwards-mcp) | 为 AI 编码 Agent 提供来自 Awwwards 获奖网站的设计灵感：按风格、行业、配色等检索案例并返回截图与元信息，供前端设计参考。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y awwwards-mcp`。 |
+| [Annodine Studio Paris MCP](https://github.com/DONJELESEIN/annodine-studio-tools) | 面向摄影与影视制作影棚的开源只读 MCP 服务器（8 个确定性工具）：支持巴黎影棚 B2B 报价估算、66 件灯光与器材库存检索、光学视场与拍摄距离测算、230V 16A/32A 电力负载对比、连续光/闪光光度与巴黎日照轨迹计算、双语（FR/EN）技术单/通告单生成及 SVG 布光平面图绘制。 | 官方实现 (Annodine Studio Paris) 🎖️, JavaScript 开发 📇, 云端/本地 🏠☁️, 跨平台 🍎🪟🐧, MIT（开源数据 CC0-1.0, DOI 10.5281/zenodo.25611941）, 免鉴权远程 Streamable HTTP `https://www.annodinestudio.fr/mcp` 或本地 Node.js 运行。 |
 
 ---
 
