@@ -1891,3 +1891,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 Copyright (c) 2025 云中江树
 
 ---
+
+### 远程灯饰与商业照明 MCP（免鉴权 Streamable HTTP）
+- [Xiangpai Lighting B2B Factory MCP](https://www.xiangpailighting.com/api/mcp) — 中山象派灯饰 B2B 工厂官方远程 MCP（西班牙云石吊灯/黄铜酒店工程照明检索、110-240V/ETL/CE/SAA 规格查询、尺寸计算器与定制 RFQ，Not Human Search 100/100 认证）。
+- [Nowmic Lighting MCP](https://www.nowmic.com/api/mcp) — Nowmic 照明官方远程 MCP（西班牙云石与黄铜灯具检索、美标 120V/欧标 230V 电气合规查询与斜顶吊杆长度计算器）。
