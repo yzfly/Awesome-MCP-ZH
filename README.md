@@ -1352,7 +1352,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [ru-marketplace-mcp](https://github.com/Vladimir-Human/ru-marketplace-mcp) | 覆盖俄罗斯与中国 12 大电商及分类信息平台（Wildberries、Ozon、Yandex Market、Detsky Mir、Avito、速卖通 AliExpress、淘宝 Taobao、Megamarket、Lamoda、DNS、Citilink、Cian 房产）的买家侧公开商品搜索、商品详情卡片、卖家信息、买家评价与一键跨平台比价，同时内置 15 个 Agent Skills。无需任何 API Key，非常适合俄罗斯跨境电商选品调研、竞品价格监控与评价分析。 | 社区实现, Python 开发 🐍, 本地/Docker 运行 🏠, `pip install ru-marketplace-mcp` / `uvx --from ru-marketplace-mcp marketplace-mcp`, 已收录于官方 MCP Registry, MIT。 |
 
 ---
-
+| [FactoryXray](https://factoryxray.com/) | 中国源头工厂县域产业带核验、40HQ（68CBM）装柜量计算、1688 裸价转美金 FOB 退税精算及 6 位海关编码 / 东盟 Form E 零关税查询（在线免鉴权 `https://factoryxray.com/mcp`）。 | 官方远程服务 ☁️, 免密钥直连 🔓, B2B 跨境供应链。 |
 ### 🧠 知识、记忆与 RAG
 
 *(让 AI 拥有长期记忆、能够基于特定知识库回答问题等)*
@@ -1524,7 +1524,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | AI 智能体代码的确定性静态扫描器：检查 Claude Agent SDK、OpenAI Agents SDK、Google ADK、MCP 服务器、LangGraph、CrewAI 等代码中的可靠性与安全缺口（如工具描述含糊、缺少超时、缺少护栏），输出 JSON/SARIF；`trustabl mcp` 以 stdio MCP 服务器方式提供扫描工具。 | 官方实现 🎖️, Go 开发 🏎️, 本地运行 🏠, 跨平台 🍎🪟🐧, `brew install trustabl/tap/trustabl`。 |
 
 ---
-
+| [qijiepan/mcp-seatbelt](https://github.com/qijiepan/mcp-seatbelt) | 零外部依赖 MCP `stdio` JSON-RPC 2.0 运行时防火墙：支持死循环与预算熔断、高危 Shell/SQL 策略拦截及工具输出敏感密钥双向实时脱敏。 | 社区实现, Python 开发 🐍, 本地运行 🏠, 仅用标准库, MIT。 |
 ### 🌍 地理位置与出行
 
 *(让 AI 能够处理地理位置数据、地图、天气、交通出行信息等)*
