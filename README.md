@@ -1891,3 +1891,6 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 Copyright (c) 2025 云中江树
 
 ---
+
+### 远程珠宝与东方五行穿搭 MCP（免鉴权 Streamable HTTP）
+- [Kisvana Atelier MCP](https://kisvana.com/api/mcp) — Kisvana Atelier 官方 Shopify 远程 MCP（天然无处理五行宝石定制手链、免费本地隐私 3D 八字五行罗盘 `kisvana.com/pages/reading`、门店政策与常见问题检索，Not Human Search 已验证 `verify_mcp: true`）。
