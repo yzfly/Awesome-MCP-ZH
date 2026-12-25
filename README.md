@@ -1588,6 +1588,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [yurineko73/Godot-MCP-Native](https://github.com/yurineko73/Godot-MCP-Native) | Godot 开源引擎的 MCP 插件，使用 Godot 原生 HTTP 实现 MCP Server，无需安装依赖、开箱即用，支持常见 Godot 引擎操作与多种 AI 工具调用。 | 社区实现, GDScript 开发, 本地运行 🏠, Godot 原生实现, 无依赖。 |
 | [HappyLifeOk/cc-3-8-x-mcp](https://github.com/HappyLifeOk/cc-3-8-x-mcp) | Cocos Creator 3.8.x 的 MCP 服务 + 离线 CLI，把编辑器的场景 / 资源 / 预览 / 构建 / 进程控制暴露给 AI 客户端，并附带 headless prefab 读写与命令行打包。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, Cocos Creator 引擎集成, Apache 2.0。 |
 | [Keeno-Corp/paprika3d](https://github.com/Keeno-Corp/paprika3d) | 面向 Three.js、React Three Fiber 与 WebGL 游戏及 3D 页面的 MCP 服务器与 Claude Code 插件：在暂停且可复现时钟的无头 Chrome 中打开场景、截图并检查可见/缺失网格、按帧精确输入试玩、分析帧率与 Draw Call 性能、检索 57,000+ CC0/CC BY 3D 模型与 PBR 贴图，并一键发布预览链接（[文档](https://paprika3d.com/docs)）。 | 官方实现 🎖️, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, Apache-2.0, `npx -y paprika3d serve`。 |
+| [Dagen-Life/dagen-mcp](https://github.com/Dagen-Life/dagen-mcp) | 放置养成电子宠物与开放玩家市场游戏《大根生命》（dagen life）官方远程 MCP 服务器：支持 Claude、Cursor、Claude Code 与 Codex 连接 `https://dagen.life/mcp`，通过 `search`、`query`、`act` 查看生物实时 `256×256` PNG 立绘、5 类基因形态演化、海洋巡游、12 关海战与 0% 官方抽成市场行情，或在每日预算上限内协助照料与交易（[接入指南](https://dagen.io/zh/guides/mcp-ai-agent-browser-game/)）。 | 官方实现 🎖️, JavaScript 开发 📇, 云服务 ☁️, 跨平台 🍎🪟🐧, 远程 Streamable HTTP `https://dagen.life/mcp`, OAuth / Bearer 令牌（默认只读 + 服务端每日上限），官方 MCP Registry `io.dagen/dagen-life`, MIT, [中文文档](https://github.com/Dagen-Life/dagen-mcp/blob/main/README.zh.md)。 |
 
 ---
 ### 🏛️ 艺术与文化
