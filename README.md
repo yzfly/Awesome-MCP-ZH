@@ -811,6 +811,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [TencentEdgeOne/edgeone-makers-mcp](https://github.com/TencentEdgeOne/edgeone-makers-mcp) | 把全栈项目部署到 EdgeOne Makers 并获得公开访问 URL，支持 API Token 免登录与国内/国际站点。 | 官方实现 🎖️, TypeScript 开发 📇, 云端/本地 🏠☁️, 跨平台 🍎🪟🐧, MIT, `npx @edgeone/makers-mcp@latest`。 |
 | [initMAX/zabbix-mcp-server](https://github.com/initMAX/zabbix-mcp-server) | 自托管的 Zabbix MCP 服务器，覆盖完整的 Zabbix API（250+ 工具，支持 Zabbix 5.0 至 8.0）：查询和管理主机、监控项、触发器与问题，排查故障、渲染指标图表、预测容量并生成 PDF 报告；一个端点可接入多台 Zabbix 服务器。 | 社区实现, Python 开发 🐍, 本地运行 🏠, AGPL-3.0, OAuth 2.1 / Bearer 令牌, 默认只读。 |
 | [Firmkit](https://github.com/janwilmake/openpolsia) | 让 AI 经营一家公司的远程 MCP 服务器：托管网站和应用（部署、测试、上线、回滚），绑定自有域名，收发公司邮件，Stripe 收款，访问统计，Git 仓库。 | 官方实现 🎖️, TypeScript 开发 📇, 云服务 ☁️, 远程端点 `https://firmkit.cc/mcp`（Streamable HTTP，OAuth，Google 登录），有免费套餐。 |
+| [Uno](https://github.com/bladerz01/uno-mcp) | Uno 官方远程 MCP 服务器：发布免费静态站点（含表单与密码保护）、免费 Spark 无服务器函数（JS/Python），运行临时 Firecracker microVM，管理常驻 Linux 云电脑与 Uno Drive 存储；支持免 Key Instant Sandboxes REST API。 | 官方实现 (Uno) 🎖️, 云服务 ☁️, Apache-2.0（客户端配置与插件仓库），远程端点 `https://console.uno4.dev/api/v1/mcp`（Streamable HTTP，OAuth 2.1）。免费档含每月 50 小时即时 VM、静态站点、10 GB 存储与 3 个 Spark（无需绑卡）；常驻方案 $5/月起（美洲区 $10/月起，含增值税另计）。 |
 
 ---
 
