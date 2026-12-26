@@ -382,6 +382,12 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **功能**：在「Apps → MCP servers」中添加自己运行的 MCP 服务器，也可通过 Composio 连接 Gmail、Slack、GitHub、Notion 等应用，并按 bot 选择可用的应用；每个 bot 有自己的记忆、技能和自动化（定时、Webhook 或应用事件触发），bot 之间可以互相分派任务。  
   - **链接**：[GitHub 仓库](https://github.com/borjasolerme/Openpals)  
   - **Tips**：Apache-2.0 协议，TypeScript 开发；提供 Apple 芯片 Mac 应用，Linux 可从源码构建（测试版）；可运行在本机、VPS 或家里的 Mac 上，手机可通过浏览器使用。
+- **Loop**  
+  - **简介**：本地优先的开源 AI 编程 Agent（TypeScript），内置完整 MCP 客户端与 QuickJS CodeMode 编排。  
+  - **功能**：支持在桌面端、本地 Web 界面（`npx @loop-harness/loop web`）、CLI 和 TypeScript SDK 中配置和管理本地 STDIO 与远程 Streamable HTTP MCP 服务器；通过隔离的 QuickJS WebAssembly worker 按需发现和调用 MCP 工具以降低上下文占用，并支持只读模式下单次写入审批、系统进程沙盒与可复用 Skills。  
+  - **链接**：[Loop 官网](https://codewithloop.com/) | [GitHub 仓库](https://github.com/JimmyDi/loop) | [MCP 文档](https://codewithloop.com/docs/coding-agent/mcp/)  
+  - **Tips**：Apache-2.0 开源，TypeScript 开发；支持 macOS、Windows、Linux（Node.js 24+），可接入自定义模型或本地网关，数据保存在本地。
+
 
 ## MCP 服务器精选列表
 
