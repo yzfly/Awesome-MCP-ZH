@@ -1233,6 +1233,8 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Kept](https://github.com/keptinventory/kept) | 自托管的个人物品清单：记录你拥有的每件东西及其存放位置，内置 AI 助手与 MCP Server，可让 Agent 查询、登记和整理物品。 | 官方实现 🎖️, TypeScript 开发 📇, 自托管 🏠, AGPL-3.0, 支持 Docker 部署。 |
 | [dislop](https://github.com/dislop-ai/dislop) | 面向中英文 Markdown、Word（.docx）、PPT（.pptx）与网页 UI 的离线去 AI 味检查及改稿数字保真验证 MCP 服务器（Node 20+ / Python 3.10+ 双引擎），识别聊天残留客套话、空链接、二阶套话与改稿丢失的数字限定词。 | 官方实现 🎖️, JavaScript / Python 开发 📇🐍, 云端/本地 🏠☁️, 跨平台 🍎🪟🐧, Apache-2.0, `npx dislop mcp` / `uvx dislop mcp` 或远程 `https://dislop.com/mcp`。 |
 
+| [MuseFamily（缪缪世家）](https://github.com/lida408/muse-family) | 零 npm 依赖、100% 本地运行的 Meta Muse 多智能体隔离指挥台（Node.js 22+ 原生 SQLite/Crypto + 每号独立 Python 子进程），支持队长自主带队编排、第二轮 3 秒专注处理队列、AES-256-GCM 钥匙串加密与 Fail-Closed 代理隔离，内置原生 `stdio` MCP Server 供 Claude/Codex/Cursor 直接调度全员。 | 官方实现 🎖️, JavaScript / Python 开发 📇🐍, 本地运行 🏠, 跨平台 🍎🪟🐧, AGPL-3.0, 零 npm 依赖。 |
+
 ---
 
 ###  multimedia 多媒体与内容创作
