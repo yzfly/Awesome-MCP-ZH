@@ -811,6 +811,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [TencentEdgeOne/edgeone-makers-mcp](https://github.com/TencentEdgeOne/edgeone-makers-mcp) | 把全栈项目部署到 EdgeOne Makers 并获得公开访问 URL，支持 API Token 免登录与国内/国际站点。 | 官方实现 🎖️, TypeScript 开发 📇, 云端/本地 🏠☁️, 跨平台 🍎🪟🐧, MIT, `npx @edgeone/makers-mcp@latest`。 |
 | [initMAX/zabbix-mcp-server](https://github.com/initMAX/zabbix-mcp-server) | 自托管的 Zabbix MCP 服务器，覆盖完整的 Zabbix API（250+ 工具，支持 Zabbix 5.0 至 8.0）：查询和管理主机、监控项、触发器与问题，排查故障、渲染指标图表、预测容量并生成 PDF 报告；一个端点可接入多台 Zabbix 服务器。 | 社区实现, Python 开发 🐍, 本地运行 🏠, AGPL-3.0, OAuth 2.1 / Bearer 令牌, 默认只读。 |
 | [Firmkit](https://github.com/janwilmake/openpolsia) | 让 AI 经营一家公司的远程 MCP 服务器：托管网站和应用（部署、测试、上线、回滚），绑定自有域名，收发公司邮件，Stripe 收款，访问统计，Git 仓库。 | 官方实现 🎖️, TypeScript 开发 📇, 云服务 ☁️, 远程端点 `https://firmkit.cc/mcp`（Streamable HTTP，OAuth，Google 登录），有免费套餐。 |
+| [RunAIAPI](https://runaiapi.com/zh/mcp) | 统一 AI API 网关官方远程 MCP 服务，提供 6 个工具：`list_models`、`estimate_video_cost`（免 Key 只读查询与视频计费估算），以及需 Bearer Key 的 `chat_completion`、`generate_image`、`create_video_task`、`get_video_task`，用一把 Key 在 Claude Code / Cursor 中调用对话、绘图与异步视频生成。 | 官方实现 🎖️, 云服务 ☁️, 远程端点 `https://runaiapi.com/api/mcp`（Streamable HTTP，官方 MCP Registry `com.runaiapi/mcp`），中文文档。 |
 
 ---
 
