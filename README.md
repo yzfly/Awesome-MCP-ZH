@@ -602,6 +602,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 
 ---
+- [ShipPulse Audit](https://github.com/Darren-Ter/shippulse-audit-mcp) - 免费远程 MCP 服务器（`https://shippulse-audit.tzyong990808.workers.dev/mcp`，无需认证）与零依赖 CLI，用于检测网站 TTFB 速度、安全响应头（HSTS/CSP/XFO）、技术 SEO 与 `llms.txt`。
 
 ### 🖥️ 命令行与 Shell 交互
 
