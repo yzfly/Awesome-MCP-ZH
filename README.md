@@ -1308,6 +1308,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Clips Kitty](https://github.com/ColinGPT9/clips-studio) | 开源 Windows 桌面应用，内置 MCP 服务器：让 AI 把长视频或 Twitch、Kick、YouTube 直播回放加入队列，切成带字幕的 9:16 竖屏短视频，查看和导出片段，并规划发布。转写、高光挑选和说话人跟踪都在本机运行。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, Apache-2.0, stdio 方式接入（`claude mcp add clips-kitty -- python main.py mcp`，安装版为 `api.exe mcp`），驱动本机 127.0.0.1 上的 Clips Kitty 引擎。 |
 
 ---
+| [neougc/agent-skills](https://github.com/neougc/agent-skills) | 短视频 UGC 广告工作流与远程 Streamable HTTP MCP 服务（`https://neougc.com/mcp`），仓内附带 3 个零依赖离线 Python CLI（文本转 SRT/VTT 字幕、3 秒 Hook 语速节奏分析、9:16 抖音/TikTok/Reels 安全区检测），可选云端多模型渲染。 | 官方实现 🎖️, Python 开发 🐍, 远程服务 ☁️, MIT 开源 |
 
 ### 📕 社交媒体与内容创作 (小红书/RedNote)
 
