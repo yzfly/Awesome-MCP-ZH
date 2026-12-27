@@ -603,6 +603,9 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 ---
 
+- [Fixlane Security](https://github.com/lightsmite/fixlane-plugin) - 免费只读远程 MCP 服务器（无需认证），检查已安装的开发软件与 CVE 漏洞并返回经审核的修复步骤 (`https://fixlane.poparecon.com/mcp`)。
+- [Jobrona](https://github.com/lightsmite/jobrona-mcp) - 远程 MCP 服务器（44 个工具，5 个免登录公开工具 + 39 个 OAuth 2.1 工具），搜索 800 万+ 实时岗位、简历匹配、薪资查询与 ATS 自动投递 (`https://app.jobrona.com/mcp`)。
+- [YGift (GiftChecker)](https://github.com/lightsmite/giftchecker-mcp) - 免费只读远程 MCP 服务器（16 个工具，无需认证），查询 Telegram 收藏品礼物实时价格（Stars/TON/USD）、稀有度、历史地板价与最低挂单 (`https://ygift.app/mcp`)。
 ### 🖥️ 命令行与 Shell 交互
 
 *(让 AI 能够执行命令行指令、与 Shell 交互)*
