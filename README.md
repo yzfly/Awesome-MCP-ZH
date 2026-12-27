@@ -1114,6 +1114,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 | 名称                                                                 | 中文介绍                                                                                                 | 备注                                                                                                         |
 | :------------------------------------------------------------------- | :------------------------------------------------------------------------------------------------------- | :----------------------------------------------------------------------------------------------------------- |
+| [Alephgrid](https://github.com/alephgrid/alephgrid) | 开源的大数据电子表格，基于 DuckDB，可打开数百万行的表。智能体可读取、查询和编辑工作簿；小改动可撤销，删除和大范围覆盖需人工确认。 | 官方实现 🎖️, Rust 开发 🦀, 本地运行 🏠, 支持 macOS 与 Linux, `npx alephgrid`。 |
 | [fanqie-rank-scout](https://github.com/xiaomomini/fanqie-rank-scout) | 番茄小说公开榜单抓取：四大榜单 TOP10 与 74 个分类的在读中位数、在读/万字读者密度，用来判断网文题材还值不值得写；附每日更新的网页版数据页。 | 社区实现, Python 开发 🐍, 本地运行 🏠, 零依赖零登录, CLI + MCP 双形态, MIT。 |
 | [Flint（microsoft/flint-chart）](https://github.com/microsoft/flint-chart) | 微软开源的可视化中间语言 + MCP Server：Agent 只需写简单、人可编辑的图表规格，即可稳定生成美观图表，附多套视觉主题。 | 官方实现 🎖️, TypeScript 开发 📇, 本地运行 🏠, MIT。 |
 | [Axiom](https://github.com/axiomhq/mcp-server-axiom)                 | Axiom 官方集成，用自然语言查询和分析 Axiom 日志、追踪等事件数据。                                           | 官方实现 (Axiom), Python 开发, Axiom 日志分析。                                                              |
