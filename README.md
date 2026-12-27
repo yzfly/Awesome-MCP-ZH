@@ -1327,6 +1327,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Publora MCP](https://github.com/publora/mcp-server) | Publora 官方 MCP 服务器，让 AI Agent 创建、定时和发布帖子到 LinkedIn、X、Instagram、Threads、TikTok、YouTube、Facebook、Bluesky、Mastodon、Telegram 共 10 个平台，并可查看帖子状态和已连接账号。 | 官方实现 (Publora) 🎖️, JavaScript 开发 📇, 云服务 ☁️, MIT, 远程 MCP: `https://mcp.publora.com/mcp`, 支持 OAuth 2.1 或 API Key。 |
 | [xiaohongshu-mcp](https://github.com/xpzouying/xiaohongshu-mcp) | 小红书 MCP 服务器原版实现（15k+ star）：登录态复用、发布图文/视频笔记、搜索与获取笔记详情、评论互动，无需自行处理签名。 | 社区实现, Go 开发 🏎️, 本地运行 🏠, Apache-2.0, 小红书自动化。 |
 | [XME (XhsMcpElectron)](https://github.com/pmhw/XME) | 小红书 Electron 多账号自动化工具，支持 MCP 协议。 | 社区实现, Go 开发 🐹, 多账号管理, 自动化工具。 |
+| [SocialAgentAPI MCP](https://github.com/yivan26/socialagentapi-mcp) | 覆盖小红书、抖音、B站、知乎、快手、微信公众号/视频号及 TikTok、Instagram、X、Reddit、YouTube、Meta/Google 广告库等 18 个国内外社媒平台的官方远程 MCP 服务（242+ 结构化接口），注册赠 50 积分、失败不扣费。 | 官方实现 (SocialAgentAPI) 🎖️, 云服务 ☁️, MIT, 远程 MCP: `https://socialagentapi.com/mcp`。 |
 | [RedBook-Search-Comment-MCP](https://github.com/chenningling/RedBook-Search-Comment-MCP) | (v1.0版本) 基于 Playwright 的搜索与评论工具，帮助用户完成基础的自动化操作。 | 社区实现, Python 开发 🐍, 旧版本归档 (建议使用 v2.0)。 |
 | [xiaohongshu-mcp-nodejs](https://github.com/ToDieOrNot/xiaohongshu-mcp-nodejs) | 企业级 Node.js 重构版本，支持多账号矩阵管理、反风控、数据采集与发布。 | 社区实现, Node.js 开发 🟢, 矩阵管理, 企业级特性。 |
 | [hot-trending-mcp](https://github.com/boy-373/hot-trending-mcp) | 中文全网热榜聚合 MCP：一次调用获取微博、知乎、B站、百度、头条、抖音、贴吧、掘金 8 大平台实时热搜/热榜，数据缓存 5 分钟。 | 社区实现, Python 开发 🐍, 免费云端 ☁️ 远程 `https://mcp.pianam.cn/hot-mcp/mcp`，无需 API Key，限流 60 次/分，MIT。 |
