@@ -1641,6 +1641,8 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 ### 🛠️ 其他实用工具与集成
 
+- **[RankInPublic](https://rankinpublic.xyz/api/mcp)** - 免登录、免 API Key 的远程 Streamable HTTP MCP 服务器，支持 AI Agent 一键提交 SaaS / 独立开发产品至 RankInPublic（DR 55）并自动验证徽章或社媒提及以免费获取 Dofollow 外链（文档：`https://rankinpublic.xyz/llms.txt`）。
+
 *(包括计算器、API 集成、特定平台工具、聚合器、框架辅助等)*
 
 | 名称                                                                               | 中文介绍                                                                                                     | 备注                                                                                                       |
