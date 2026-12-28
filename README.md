@@ -1074,6 +1074,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 ---
 - [SpendShield](https://github.com/felixpg13-glitch/spendshield) - AI Agent 支付授权层(policy control plane): ALLOW/APPROVAL/DENY 三态决策 + 理由码, 策略生命周期, 防篡改审计链; 内置 MCP server(pip install spendshield)
+- [Vlaander engine catalogue](https://github.com/Vlaander-LTD/vlaander-mcp-server) - 远程 Streamable HTTP MCP 服务器 https://api.vlaander.com/mcp ，无需 API Key：AI 智能体可自主浏览 Vlaander LTD 的确定性 C++/Rust/Elixir 软件引擎，接受许可条款，以 Polygon PoS USDC（或 x402）付款，并下载源码归档（get_delivery）。
 
 ### 📁 文件系统与存储
 
