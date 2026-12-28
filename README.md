@@ -1071,6 +1071,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Level Open Finance MCP](https://github.com/levelcfo/open-finance-skills) | 通过只读 MCP 工具查询财务技能目录、月结与总账核对流程、收入及存货核算参考和行业基准资料。 | 官方实现 (Level) 🎖️, JavaScript 开发 📇, 本地运行 🏠, MIT；提供工作流资料，不连接企业账簿自动记账。 |
 | [cnstock](https://github.com/WilShi/cnstock) | A 股行情、财报、估值与研报工具：实时行情、前复权日 K 线、财报 TTM 折算、DCF 与 PB-ROE 估值，并对全市场 5500+ 只 A 股做分层财务风险筛查（规则用 313 家 ST 公司做过验证，无效规则已剔除）。免 API Key，多数据源自动降级。 | TypeScript 开发 📇, 本地运行 🏠, MIT, 免 API Key, `npx -y cnstock-mcp`。 |
 | [AlphaSift](https://github.com/ZhuLinsen/alphasift) | 多市场量化选股、AI 公告排雷与公开 T+N 胜率验证 MCP 服务器：覆盖 A股/美/港/日/韩/台/印 7 大市场、12 套 YAML 多因子与行业正交策略、250 日 9 套 K 线形态扫描及严格无前视 Walk-Forward（情绪×套牢盘）样本外回放，提供 11 个标准 MCP 工具与 3 项只读资源；纯规则模式零 API Key，可选 LLM 遇重大利空代码级封顶 35 分，附实时公开纸面看板 `https://alphasift.zhulinsen.tech/`。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, 跨平台 🍎🪟🐧, Apache-2.0, 免 API Key, `pip install alphasift` 接 `alphasift mcp`。 |
+| [Hyperliquid API MCP Server](https://github.com/harbourlark/hyperliquid-api-mcp) | 只读的 Hyperliquid 市场数据 MCP 服务器：提供 13 个工具，覆盖中间价、L2 订单簿、永续合约市场概览、资金费率历史、跨平台预测资金费率、K 线、最近成交、按地址查询公开账户状态、订单滑点估算、资金费率筛选和订单簿失衡，部分工具支持 HIP-3 `dex` 参数。基于 `@siebly/hyperliquid-api` SDK 构建，无需 API 密钥或钱包私钥。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y hyperliquid-api-mcp`。 |
 
 ---
 - [SpendShield](https://github.com/felixpg13-glitch/spendshield) - AI Agent 支付授权层(policy control plane): ALLOW/APPROVAL/DENY 三态决策 + 理由码, 策略生命周期, 防篡改审计链; 内置 MCP server(pip install spendshield)
