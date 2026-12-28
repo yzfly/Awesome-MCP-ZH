@@ -81,6 +81,7 @@ MCP 全称 **模型上下文协议（Model Context Protocol）**，由 Anthropic
 - **与 Agent Skills 互补**：MCP 负责"连接工具与数据"，[Agent Skills](https://agentskills.io/) 负责"教会 Agent 怎么做"，两者已成为 Agent 生态的两大开放标准。
 
 微软出的面向初学者的 Model Context Protocol (MCP) 课程也不错，推荐一下：
+- **[DataPro x402 MCP](https://github.com/saloumas12345-beep/datapro-x402-mcp)** ![DataPro Verified x402](https://datapro-x402-api.fly.dev/api/badge/cert_240943b7c1.svg) — 34 pay-per-call AI, DeFi/Base contract risk audit, Chromium web scraping, and x402 agent certification tools settled in native USDC on Base Mainnet (`eip155:8453`). Docker: `chasseurs/datapro-x402-mcp`.
 - [mcp-for-beginners](https://github.com/microsoft/mcp-for-beginners)
 
 ---
