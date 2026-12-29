@@ -517,6 +517,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [12happy-mcp](https://github.com/12happyhq/12happy-mcp) | 12happy 网站可用性监控的官方 MCP 服务器：让 AI 助手创建、暂停和恢复监控（网站、API、ping、端口），查看事件、可用率统计并管理状态页；免费套餐即可使用。 | 官方实现 🎖️, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx 12happy-mcp`（API Key），15 个工具。 |
 | [pydantic/mcp-run-python](https://github.com/pydantic/mcp-run-python) | Pydantic 出品，在安全的沙盒环境中运行 Python 代码，适合开发编程代理。                   | 官方实现 (Pydantic) 🎖️, Python 开发 🐍, 本地运行 🏠, 安全代码执行。                   |
 | [E2B](https://github.com/e2b-dev/mcp-server)                         | 在 E2B 提供的安全云沙盒中运行代码。                                                 | 官方实现 (E2B), TypeScript 开发, 云端安全代码沙盒。                                  |
+| [ChronoVM](https://github.com/apenugon/chronovm) | 面向并行 Agent Swarms 的硬件 KVM 微虚拟机与 Tier-0 Wasm 沙箱：2.75 ms 4-vCPU/8 GiB 热分支（Merkle RAM+磁盘）、50 ms 三方合并、零重启在线扩缩容、$0/hr 人工审批冻结；远程端点 `https://chronovm.com/mcp`。 | 远程端点 ☁️, 官方 MCP Registry 🎖️, Python/TS SDK |
 | [JetBrains IDE Proxy](https://github.com/JetBrains/mcp-jetbrains)           | JetBrains 官方代理，连接到 JetBrains IDE。                                       | 官方实现 (JetBrains) 🎖️, TypeScript 开发 📇, 本地运行 🏠, IDE 连接。             |
 | [JetBrains](https://github.com/JetBrains/mcp-jetbrains)              | JetBrains 官方集成，让 AI 在 JetBrains IDE 中处理代码。                               | 官方实现 (JetBrains), Kotlin 开发, IDE 代码操作。                                  |
 | [yepcode/mcp-server-js](https://github.com/yepcode/mcp-server-js)    | 在安全可扩展的沙盒环境中执行 LLM 生成的代码，并用 JS/Python 创建自定义 MCP 工具。 | 官方实现 (YepCode) 🎖️, TypeScript 开发 📇, 云服务 ☁️, 安全代码执行，自定义工具。       |
@@ -1855,39 +1856,4 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 - [FastMCP](https://github.com/PrefectHQ/fastmcp) 快速、Pythonic 的 MCP 服务器与客户端构建框架，几行代码即可暴露工具、资源和提示词。
 - [fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) 零配置将现有 FastAPI 端点自动暴露为 MCP 工具，原生支持鉴权，轻松让 AI 调用你的 API。
 - [mark3labs/mcp-go](https://github.com/mark3labs/mcp-go) Go 语言的 MCP 实现，提供简洁的 API 用于快速构建 MCP 服务器，让工具与资源开发更高效。
-- [MCP Inspector](https://github.com/modelcontextprotocol/inspector) 官方可视化调试工具，可连接并交互测试任意 MCP 服务器，查看工具、资源、提示词，开发调试必备。
-- [QAmcp](https://github.com/QAmcp/qamcp-cli) 自动化 MCP 命令行测试工具，一键检测工具 Schema、异常处理、密钥泄漏与 Prompt 注入漏洞，支持 CI/CD 自动化集成。
-- [mcp-use](https://github.com/mcp-use/mcp-use) 开源 MCP 客户端库，几行代码即可让任意 LLM 连接并调用 MCP 服务器，快速构建自定义 Agent。
-- [modelcontextprotocol/go-sdk](https://github.com/modelcontextprotocol/go-sdk) MCP 官方 Go SDK，与 Google 合作维护，用于构建 MCP 服务器与客户端。
-- [modelcontextprotocol/csharp-sdk](https://github.com/modelcontextprotocol/csharp-sdk) MCP 官方 C#/.NET SDK，与 Microsoft 合作维护。
-- [modelcontextprotocol/rust-sdk](https://github.com/modelcontextprotocol/rust-sdk) MCP 官方 Rust SDK (rmcp)，适合高性能场景。
-- [modelcontextprotocol/ext-apps](https://github.com/modelcontextprotocol/ext-apps) MCP Apps 协议官方规范与 SDK，标准化在 AI 聊天界面中嵌入、由 MCP 服务器提供的交互式 UI。
-- [punkpeye/fastmcp](https://github.com/punkpeye/fastmcp) 构建 MCP 服务器的 TypeScript 框架，简洁 API 快速暴露工具/资源/提示词。
-- [agentfront/frontmcp](https://github.com/agentfront/frontmcp) 构建 MCP 服务器的 TypeScript 框架：基于 Zod 的类型化工具、依赖注入、鉴权、测试、Agent 与任务，支持 MCP 2026-07-28，可部署到 Node、Vercel、AWS Lambda 与 Cloudflare Workers。
-- [langchain-ai/langchain-mcp-adapters](https://github.com/langchain-ai/langchain-mcp-adapters) 官方适配器，将 MCP 工具无缝接入 LangChain / LangGraph Agent。
-- [xmcp](https://github.com/basementstudio/xmcp) 免费、MIT 开源的 TypeScript MCP 服务器框架，支持基于文件的工具、资源与提示词发现、热重载、中间件和现有应用适配器；提供[文档与示例](https://xmcp.dev/docs)。
-- [LeanMeanCleanApps/CleanModelContextProtocol](https://github.com/LeanMeanCleanApps/CleanModelContextProtocol) 基于官方 C# SDK 的 .NET 10 MCP 服务器 `dotnet new` 模板，支持 Streamable HTTP，采用整洁架构，内置工具、资源、提示词、OpenTelemetry、可选 OAuth 与集成测试。
-
----
-
-## Star History
-
-[![Star History Chart](https://api.star-history.com/svg?repos=yzfly/Awesome-MCP-ZH&type=Date)](https://www.star-history.com/#yzfly/Awesome-MCP-ZH&Date)
-
----
-
-## 贡献指南
-
-想加点料？欢迎贡献！  
-- Fork 项目，改完提 PR。  
-- 有新服务器、教程？直接加进来。  
-- 提交前请阅读 [贡献指南 CONTRIBUTING.md](CONTRIBUTING.md)，了解收录标准与格式规范。  
-
----
-
-## 许可证
-
-本项目基于 MIT 许可证，自由使用和修改，请保留版权声明。  
-Copyright (c) 2025 云中江树
-
----
+- [MCP Inspector](https://github.com/modelcontextprotocol/inspector) 官方可视化调试工具，可连接并交互测试任意 MCP 服务器，查看工具、资�
