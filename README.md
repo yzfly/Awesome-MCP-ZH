@@ -468,6 +468,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [anomalyco/browse](https://github.com/anomalyco/browse) | 让 AI Agent 使用你自己的真实浏览器（已有标签页、登录状态与扩展）：MCP Server 搭配 Chromium 扩展，Agent 在独立标签组里用 Playwright 打开和操作页面、截图、读取内容。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT。 |
 | [agent360dev/browser-mcp](https://github.com/agent360dev/browser-mcp) | 通过 Chrome 扩展让 AI 代理操作你已登录的真实 Chrome；遇到双因素验证码、验证码或需要人做决定时，会在屏幕上询问你，然后继续。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, MIT, `npx -y @agent360/browser-mcp@latest` + Chrome 扩展。 |
 | [goodnight000/api-anything](https://github.com/goodnight000/api-anything) | 让 AI 代理把没有开放 API 的网站当作 API 调用：从网站自己的请求中学习一次读取操作，之后以 JSON 形式通过 MCP、命令行或代码调用；能用普通 HTTP 时不开浏览器，网站改版后可修复操作。内置 114 个站点、323 个只读操作。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, `npx -y api-anything setup`, MIT 许可。 |
+| [pagefacet/pagefacet-mcp](https://github.com/pagefacet/pagefacet-mcp) | 公开网页截图（1440×900 / 390×844）、纯净 Markdown 提取、ComputedDesign 设计令牌、DNS/TLS 站点检查与多页站点档案，提供 5 个只读工具与请求级 `cost_budget` 预算上限。 | 官方实现 (PageFacet) 🎖️, TypeScript 开发 📇, 云端 ☁️ / 本地运行 🏠, 托管 Streamable HTTP (`https://mcp.pagefacet.dev/mcp`) 与 stdio CLI, MIT 许可, 含 $0.30 免绑卡永久试用。 |
 ---
 
 ### 💻 开发与代码执行
