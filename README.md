@@ -1611,6 +1611,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [yuna0x0/anilist-mcp](https://github.com/yuna0x0/anilist-mcp)          | 集成 AniList API 的 MCP 服务器，用于动漫和漫画信息。                                                  | 社区实现, TypeScript 开发 📇, 云服务 ☁️, 动漫/漫画信息 (AniList)。                           |
 | [Aseprite AI Artist](https://github.com/with-pebbly/aseprite-ai-artist) | 让编码 Agent 直接在你已打开的 Aseprite 窗口里逐像素绘制像素画和动画，每一步都可用 Ctrl+Z 撤销；提供 MCP Server 与配套 Skills。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, 需本机安装 Aseprite。 |
 | [Awwwards MCP](https://github.com/INSANE0777/Awwwards-mcp) | 为 AI 编码 Agent 提供来自 Awwwards 获奖网站的设计灵感：按风格、行业、配色等检索案例并返回截图与元信息，供前端设计参考。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y awwwards-mcp`。 |
+| [NY Latin Dance Directory](https://dance-directory.com/mcp/) | 纽约市与长岛实时拉丁舞活动只读 MCP 服务器：提供 4 个无状态只读工具，按美国东部时间 (12 小时制 ET) 查询今晚及周末的萨尔萨 (Salsa)、巴恰塔 (Bachata)、昆比亚与梅伦格舞会、课程、现场音乐与纽约五大区及长岛日程。 | 官方实现 🎖️, 云服务 ☁️, 免鉴权远程 Streamable HTTP 端点 `https://dance-directory.com/mcp`, 4 个只读工具, 已收录官方 MCP Registry (`com.dance-directory/nyc-latin-dance-mcp`)。 |
 
 ---
 
