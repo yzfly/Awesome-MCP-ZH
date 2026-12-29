@@ -1334,6 +1334,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [采诗（caishi）](https://github.com/ZhongQuinnKing/caishi) | 让 AI 读取中文平台内容的 MCP 服务器：B站视频、抖音分享链接、小红书笔记与任意网页正文；走你自己已登录的浏览器会话，只读，不做批量。 | 社区实现, Node.js 开发 🟢, 本地运行 🏠, npm: `npm install -g caishi-mcp`。 |
 | [BusyBee MCP](https://github.com/danfeistar/busybee-mcp) | 一套统一字段读六个平台的公开数据：TikTok、Instagram、YouTube、X（Twitter）、抖音、小红书的达人、内容、评论、评论洞察与热榜。只读数据，按次计费；支持 MCP 远程接入、本地 `uvx busybee-mcp`、REST 三种方式。 | Python 开发 🐍, 六平台数据采集, MCP 远程 + 本地包, 按次计费 |
 | [Freepost MCP](https://github.com/Youhai020616/freepost-agent) | Freepost 官方 MCP 服务器（24 个工具、22 份平台规则资源、5 个工作流提示词），支持小红书、抖音、视频号、B站、知乎、微博、快手、X、Reddit、Instagram、TikTok、YouTube 等 22 个海内外社媒平台的规则校验、草稿创作、定时发布、评论分拣与回复草稿、内容数据分析及只读被动养号（发布与外发操作需人工确认）。 | 官方实现 (Freepost) 🎖️, TypeScript 开发 📇, 云端/本地 🏠☁️, 跨平台 🍎🪟🐧, MIT, 远程 MCP: `https://freepost.io/api/mcp`（OAuth 2.1）, npm: `npx -y freepost mcp`。 |
+| [SupaBird MCP](https://github.com/Farid18baku/supabird-mcp) | SupaBird 官方远程 MCP 服务器：查找选题、按你的风格写草稿、查看发布日历，并把帖子定时发布到 X、LinkedIn、Threads、Bluesky、Instagram、TikTok；附带的 Skill 要求排期或发布前先征得你同意。 | 官方实现 🎖️, 云服务 ☁️, 远程 Streamable HTTP + OAuth 2.1（`https://api.supabird.io/mcp`），付费服务（提供免费试用），服务端闭源。 |
 
 ---
 
