@@ -1556,6 +1556,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [ip-location-mcp](https://github.com/boy-373/ip-location-mcp) | IPv4 归属地查询 MCP：中文输出国家/地区/城市、时区、运营商与 ASN（ip-api + ipwho.is 双数据源）。 | 社区实现, Python 开发 🐍, 免费云端 ☁️ 远程 `https://mcp.pianam.cn/ip-mcp/mcp`，无需 API Key，MIT。 |
 | [audiala/mcp-server](https://github.com/audiala/mcp-server) | 全球 1,900+ 座城市、44,000+ 处地标与博物馆的语音导览预览、城市概览及行程规划链接，支持中文在内的 11 种语言。 | 官方实现 🎖️, JavaScript 开发 📇, 云服务 ☁️, 3 个只读工具, 远程端点 `https://mcp.audiala.com/mcp`（Streamable HTTP，免费无需 API Key）, MIT。 |
 | [CarsXE](https://github.com/carsxe/carsxe-mcp-server) | 官方 CarsXE MCP 服务器：VIN 解码、车辆规格、市场估值、车辆历史、召回信息、车牌识别和车辆图片。 | 官方实现，云服务 ☁️，车辆数据，托管地址 https://mcp.carsxe.com/mcp?source=awesomemcpzh |
+| [MileArc Flight Miles MCP](https://github.com/victorjones2027/flight-miles-geodesic) | 全球 4,080+ 定期航班机场的 WGS-84 Vincenty 大圆航线距离（英里/公里/海里）、方位角、飞行时长、ICAO v13.1 碳排估算、EU261/UK261 赔偿档位及机型航程可达性检查。 | 官方实现 🎖️, JavaScript 开发 📇, 免费云端 ☁️, 3 个只读工具（`calculate_flight_distance` / `find_nearest_airports` / `check_aircraft_range`）, 远程端点 `https://flightmilecalculator.com/api/mcp`（Streamable HTTP，免费无需 API Key）, 官方注册表 `com.flightmilecalculator/milearc`, MIT, [接入文档](https://flightmilecalculator.com/mcp/)。 |
 
 ---
 
