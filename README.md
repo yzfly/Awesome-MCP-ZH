@@ -382,6 +382,11 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **功能**：在「Apps → MCP servers」中添加自己运行的 MCP 服务器，也可通过 Composio 连接 Gmail、Slack、GitHub、Notion 等应用，并按 bot 选择可用的应用；每个 bot 有自己的记忆、技能和自动化（定时、Webhook 或应用事件触发），bot 之间可以互相分派任务。  
   - **链接**：[GitHub 仓库](https://github.com/borjasolerme/Openpals)  
   - **Tips**：Apache-2.0 协议，TypeScript 开发；提供 Apple 芯片 Mac 应用，Linux 可从源码构建（测试版）；可运行在本机、VPS 或家里的 Mac 上，手机可通过浏览器使用。
+- **CodeNomad**  
+  - **简介**：开源跨平台 OpenCode V2 原生工作区（v2.1.2），基于 Rust/Rune 构建（零 Electron），原生支持 MCP 服务器管理、多项目并行会话与多代理 Missions 编排。  
+  - **功能**：在工作区中直接配置并调用本地 stdio 与远程 MCP 服务器，结合 Git worktrees 实现多任务隔离，内置标签页 Web 预览，并可通过端到端 HTTPS 配对从 Android/iOS 手机远程控制本机 OpenCode 会话。  
+  - **链接**：[GitHub 仓库](https://github.com/NeuralNomadsAI/CodeNomad) | [官网](https://neuralnomadsai.org/) | [2.1 架构与基准测试](https://neuralnomadsai.org/blog/codenomad-2-1-zero-plugin-architecture-and-benchmarks/)  
+  - **Tips**：MIT 开源协议，Rust/Rune 原生应用（无 Electron 内存开销），支持 Windows、macOS（Apple Silicon 与 Intel x64）、Linux、Android、iOS 与 Web，内置简体中文等 11 种界面语言。
 
 ## MCP 服务器精选列表
 
