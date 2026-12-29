@@ -1744,6 +1744,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [字帖库 (Zitieku)](https://www.zitieku.com/developers/) | 免费在线汉字与英文可打印字帖生成 MCP 服务：提供 24 种 A4 练字模板（田字格/米字格、声调拼音、累积笔顺、姓名练字、古诗、0–9 数字、英文四线三格等），返回可预览、调整与导出 300 dpi PDF 的字帖链接。 | 官方实现 (字帖库) 🎖️, 云服务 ☁️, 免鉴权远程 Streamable HTTP 端点 `https://www.zitieku.com/mcp`, 2 个只读工具（`list_templates`、`create_worksheet`）, 配套开源 Skill [bryancat/zitieku-print](https://github.com/bryancat/zitieku-print)（MIT-0）。 |
 
 ---
+| [ada-pdf-mcp](https://github.com/ww1049282751/ada-pdf-mcp) | 零依赖本地 PDF 无障碍合规体检与重排 MCP 服务器：基于 ISO 14289-1 (PDF/UA) 标准执行确定性结构检测、美国 DOJ ADA Title II 三桶分诊与 $5–$25/页成本估算，并将干净单栏数字 PDF 转换为 WCAG 2.1 AA 语义 HTML5 与 WordPress Gutenberg 区块（扫描/加密/多栏/复杂表格诚实标红拒绝）。 | 社区实现, Node.js 开发, 本地运行 🏠, 跨平台 🍎🪟🐧, 零运行时依赖, MIT, `npx -y github:ww1049282751/ada-pdf-mcp`, 2 个只读工具。 |
 
 ### 更多 MCP Server 资源
 
