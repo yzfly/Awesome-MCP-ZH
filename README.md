@@ -1306,6 +1306,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Velma MCP](https://github.com/modulate-ai/velma-mcp) | Modulate Velma 语音 AI 的本地 MCP 服务器，提供 12 个工具：语音转写、深度伪造语音与 AI 音乐检测、PII 脱敏、情绪、口音、语种与音频事件识别。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, 需要 Velma API Key，uvx 从 GitHub 安装。 |
 | [ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill) | 给编码 Agent 一个本地视频编辑器：42 个基于 FFmpeg 的工具（剪辑、拼接、字幕、调色、转码等），带机器可读的调用约定，Agent 编辑后会自行检查输出结果；无云端、无需 API Key。 | 社区实现, Python 开发 🐍, 本地运行 🏠, 跨平台 🍎🪟🐧, MIT, `npx -y ffmpeg-skill`，同时提供 MCP Server 与 Agent Skill。 |
 | [Clips Kitty](https://github.com/ColinGPT9/clips-studio) | 开源 Windows 桌面应用，内置 MCP 服务器：让 AI 把长视频或 Twitch、Kick、YouTube 直播回放加入队列，切成带字幕的 9:16 竖屏短视频，查看和导出片段，并规划发布。转写、高光挑选和说话人跟踪都在本机运行。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, Apache-2.0, stdio 方式接入（`claude mcp add clips-kitty -- python main.py mcp`，安装版为 `api.exe mcp`），驱动本机 127.0.0.1 上的 Clips Kitty 引擎。 |
+| [TranscriptFeed](https://github.com/transcriptfeed/transcriptfeed-mcp) | 面向 AI Agent 与 RAG 的只读 YouTube 字幕与数据 MCP 服务器（9 个工具）：返回 JSON/Markdown/SRT/章节分块字幕，支持批量提取、视频元数据、评论、搜索、播放列表及 0 积分 RSS 轮询，已上架官方 MCP Registry 与 [Dify 插件市场](https://marketplace.dify.ai/plugin/transcriptfeed/transcriptfeed)。 | 官方实现 🎖️, TypeScript 开发 📇, 云端/本地 🏠☁️, MIT（stdio 代理）, 远程端点 `https://transcriptfeed.com/mcp`, 注册 ID `io.github.transcriptfeed/transcriptfeed-mcp` |
 
 ---
 
