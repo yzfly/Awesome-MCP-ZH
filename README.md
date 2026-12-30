@@ -382,6 +382,11 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
   - **功能**：在「Apps → MCP servers」中添加自己运行的 MCP 服务器，也可通过 Composio 连接 Gmail、Slack、GitHub、Notion 等应用，并按 bot 选择可用的应用；每个 bot 有自己的记忆、技能和自动化（定时、Webhook 或应用事件触发），bot 之间可以互相分派任务。  
   - **链接**：[GitHub 仓库](https://github.com/borjasolerme/Openpals)  
   - **Tips**：Apache-2.0 协议，TypeScript 开发；提供 Apple 芯片 Mac 应用，Linux 可从源码构建（测试版）；可运行在本机、VPS 或家里的 Mac 上，手机可通过浏览器使用。
+- **OpenBot**  
+  - **简介**：开源、可自托管的 AI 同事工作空间，内置 MCP 客户端；每个 Bot 都有自己的电脑和浏览器。  
+  - **功能**：为 Bot 接入 MCP 服务器作为工具，可按工具设置权限和审批，需要时由人确认后再执行；可自选模型（含 DeepSeek），还能通过 AG-UI 接入 LangGraph 等其他框架的智能体。  
+  - **链接**：[GitHub 仓库](https://github.com/CopilotKit/OpenBot) | [官网](https://open.bot) | [文档](https://github.com/CopilotKit/OpenBot/tree/main/docs)  
+  - **Tips**：应用本身为 MIT 协议，TypeScript 开发；记忆与学习功能使用单独授权的 CopilotKit Intelligence（本地运行免费）。可在笔记本或 Kubernetes 上自托管，另有桌面端与手机端应用。
 
 ## MCP 服务器精选列表
 
