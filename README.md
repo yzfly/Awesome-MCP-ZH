@@ -1610,6 +1610,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [shunshi-ai/ziwei-mcp](https://github.com/shunshi-ai/ziwei-mcp) | 紫微斗数本命盘计算：十二宫、星曜亮度与四化；支持阳历 / 农历输入及通行本 / 中州派。 | 官方实现 (Shunshi.AI), Python 开发 🐍, 本地运行 🏠, MIT, 无需 API Key，`uvx --from git+https://github.com/shunshi-ai/ziwei-mcp@v0.1.0 shunshi-ziwei-mcp`。 |
 | [yuna0x0/anilist-mcp](https://github.com/yuna0x0/anilist-mcp)          | 集成 AniList API 的 MCP 服务器，用于动漫和漫画信息。                                                  | 社区实现, TypeScript 开发 📇, 云服务 ☁️, 动漫/漫画信息 (AniList)。                           |
 | [Aseprite AI Artist](https://github.com/with-pebbly/aseprite-ai-artist) | 让编码 Agent 直接在你已打开的 Aseprite 窗口里逐像素绘制像素画和动画，每一步都可用 Ctrl+Z 撤销；提供 MCP Server 与配套 Skills。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, 需本机安装 Aseprite。 |
+| [Auvylo MCP](https://auvylo.com/api-docs/) | [Auvylo (奥维洛)](https://auvylo.com/zh/) 官方确定性四柱八字（节气校时、十神、十二长生、五行）、瑞士星历表西洋本命盘与大运流年远程 MCP 服务器（3 个只读计算工具：`calculate_saju_chart`、`get_natal_chart`、`get_current_luck_cycle`）。 | 官方实现 🎖️, 云服务 ☁️, 远程 Streamable HTTP 端点 `https://api.auvylo.com/mcp`（公开 `tools/list`，支持免费 API Key 每日 10 次计算或 OAuth 2.1，配套清单仓库 [RoklyWang/auvylo-mcp](https://github.com/RoklyWang/auvylo-mcp)）。 |
 | [Awwwards MCP](https://github.com/INSANE0777/Awwwards-mcp) | 为 AI 编码 Agent 提供来自 Awwwards 获奖网站的设计灵感：按风格、行业、配色等检索案例并返回截图与元信息，供前端设计参考。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y awwwards-mcp`。 |
 
 ---
