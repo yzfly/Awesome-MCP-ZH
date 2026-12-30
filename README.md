@@ -1075,6 +1075,8 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 ---
 - [SpendShield](https://github.com/felixpg13-glitch/spendshield) - AI Agent 支付授权层(policy control plane): ALLOW/APPROVAL/DENY 三态决策 + 理由码, 策略生命周期, 防篡改审计链; 内置 MCP server(pip install spendshield)
 
+| [Tickwire MetaTrader MCP](https://github.com/Desmath3/metatrader-mcp) | 通过 Tickwire 云端 API 把 AI 代理接入 MetaTrader 4 与 MT5 交易终端：账户状态、持仓与下单经由 MCP、REST 和 WebSocket，具备作用域密钥、审计日志与幂等下单。 | 官方实现 (Tickwire) 🎖️, TypeScript 开发 📇, 云服务 ☁️, 免费沙盒与试用套餐，远程 `https://api.tickwire.io/mcp`。 |
+
 ### 📁 文件系统与存储
 
 *(让 AI 能够访问本地文件、操作云存储等)*
