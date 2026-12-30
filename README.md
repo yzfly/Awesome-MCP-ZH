@@ -600,6 +600,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [antigravity-mcp](https://github.com/jackche8/antigravity-mcp) | 面向 Google Antigravity CLI (`agy`) 的本地常驻 Agent 中心、中英双语实时 Web 控制台（默认英文）、零依赖 Python SDK（`agy_sdk`）与严格项目隔离的 4 领域 OP `stdio` MCP 桥接（`agent`/`session`/`mcp`/`hub`，27 项操作），支持独立 `--gemini-dir` 隔离、全局追加/替换提示词倍率切换、5 文件 MCP 自动发现与热重连、三层防套娃及 Shell 零 Token 阻塞等待。 | 社区实现, Python 开发 🐍, 本地运行 🏠, MIT, FastAPI + SQLite WAL, `uv run agy-agent daemon`。 |
 | [cocoindex-code](https://github.com/cocoindex-io/cocoindex-code) | 面向编码 Agent 的 AST 语义代码搜索（命令 `ccc`）：用 tree-sitter 按语法切块，嵌入向量存入 sqlite-vec，只对改动过的文件增量重建索引；默认本地嵌入模型，也可经 LiteLLM 调用 OpenAI、Voyage、Gemini、Ollama 等；另有相似代码查找（`ccc duplicates`）。提供 CLI、Skill 和 stdio MCP 服务器，支持 Claude Code、Codex、Cursor、OpenCode 等。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, Apache-2.0, `uv tool install --upgrade 'cocoindex-code[full]'` 后 `ccc mcp`, 已发布到官方 MCP Registry (io.github.cocoindex-io/cocoindex-code), 匿名遥测可关闭。 |
 
+| [Maraca](https://github.com/apenugon/maraca) | 面向 Rattle 形式化验证语言的包管理器、验证注册表（[maraca.dev](https://maraca.dev)，已收录 3,530+ 零公理/零洞验证包）与官方 MCP 服务器：支持检索已验证包、检查合约与能力边界、执行 `maraca verify` / 合约变异审计，并提供 `maraca mcp install` 一键接入 Claude Code、Codex、Cursor、OpenCode 等 8 款客户端。 | 官方实现 (Maraca) 🎖️, Rust 开发 🦀, 云端/本地 🏠☁️, 跨平台 🍎🪟🐧, 远程 Streamable HTTP `https://maraca.dev/mcp`（13 个只读工具，无需 API Key）, 本地 stdio `maraca mcp`（16 个工具）, MIT / Apache-2.0。 |
 
 ---
 
