@@ -1073,6 +1073,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [AlphaSift](https://github.com/ZhuLinsen/alphasift) | 多市场量化选股、AI 公告排雷与公开 T+N 胜率验证 MCP 服务器：覆盖 A股/美/港/日/韩/台/印 7 大市场、12 套 YAML 多因子与行业正交策略、250 日 9 套 K 线形态扫描及严格无前视 Walk-Forward（情绪×套牢盘）样本外回放，提供 11 个标准 MCP 工具与 3 项只读资源；纯规则模式零 API Key，可选 LLM 遇重大利空代码级封顶 35 分，附实时公开纸面看板 `https://alphasift.zhulinsen.tech/`。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, 跨平台 🍎🪟🐧, Apache-2.0, 免 API Key, `pip install alphasift` 接 `alphasift mcp`。 |
 
 ---
+- [AdValorem Starknet MCP](https://github.com/ValoremFoundation/advalorem-starknet-civic/tree/main/mcp) - Zero-dependency Starknet Mainnet MCP server (v2.2.0, 13 tools) for 2.00% STRK & BTC staking/delegation pools, live validator/delegator leaderboard, Hyperliquid perps funding scanner, AVNU Paymaster swaps, AgentNet, and Civic RWA/UBI vaults.
 - [SpendShield](https://github.com/felixpg13-glitch/spendshield) - AI Agent 支付授权层(policy control plane): ALLOW/APPROVAL/DENY 三态决策 + 理由码, 策略生命周期, 防篡改审计链; 内置 MCP server(pip install spendshield)
 
 ### 📁 文件系统与存储
