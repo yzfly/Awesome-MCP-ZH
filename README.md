@@ -1152,6 +1152,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Youtube Advanced Suite](https://github.com/nicklaunches/youtube-advanced-suite) | 只读读取你自己 YouTube 频道的分析数据：用你自己的 Google 登录从 YouTube Studio 采集到本地 SQLite 历史库，让 AI 查询频道概览、视频汇总、每日趋势、流量来源（含曝光次数和点击率）、观众留存曲线、受众和评论；另有本地仪表盘和 CSV/JSON/NDJSON 导出。非官方工具，与 YouTube 或 Google 无关。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, 12 个只读工具, stdio, Node.js 24+, MIT 许可, `npx -y plaudo-yt mcp`。 |
 | [SensAI GSC](https://sensai.io/gsc/) | SensAI 出品的免费 MCP Server 与命令行工具，只读访问 Google Search Console：列出站点、查询搜索表现、导出 CSV、检查已提交的站点地图、检查 URL 索引状态。 | 官方实现 🎖️, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y @sensaiio/gsc`, 只读 Search Console, [仓库](https://github.com/sensai-academy/sensai-gsc) |
 | [iflytek/redash-mcp-pilot](https://github.com/iflytek/redash-mcp-pilot) | 让 AI 智能体操作 Redash：40 个工具，涵盖查询、SQL 安全防护、可视化、看板、原位 widget 编辑、回收站恢复。 | 官方实现 (科大讯飞) 🎖️, Apache-2.0。 |
+| [SCOUT Buyer Research](https://github.com/anzy-renlab-ai/scout-mcp) | 面向 AI Agent 的北美毒舌买家调研与定价评审 MCP：输入产品网址或两版定价方案，调用模拟北美真实画像买家输出 0–100 准备度评分、逐人异议原声、改写建议与 1200×630 PNG 评分卡，支持 15–300 人深度调研 Markdown 报告；远程端点 `https://scout.renlab.ai/mcp`（免费免 Key 沙盒即用）及 stdio CLI 桥接。 | 官方实现 🎖️, JavaScript 开发 📇, 云服务 ☁️, Streamable HTTP + stdio, 免费免 Key 沙盒可用, MIT。 |
 
 ---
 
