@@ -813,6 +813,8 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Firmkit](https://github.com/janwilmake/openpolsia) | 让 AI 经营一家公司的远程 MCP 服务器：托管网站和应用（部署、测试、上线、回滚），绑定自有域名，收发公司邮件，Stripe 收款，访问统计，Git 仓库。 | 官方实现 🎖️, TypeScript 开发 📇, 云服务 ☁️, 远程端点 `https://firmkit.cc/mcp`（Streamable HTTP，OAuth，Google 登录），有免费套餐。 |
 
 ---
+- [GikyAPI/gikyapi-mcp](https://github.com/GikyAPI/gikyapi-mcp) - 统一按量付费的多模态 AI 媒体生成 MCP 服务器（支持云端 Streamable HTTP 与本地 Stdio），一个 API Key 调用 Seedance 2.5、Veo 3.1、Sora 2、Kling、Runway、Flux、Nano Banana、Suno 等 54+ 视频/图像/音乐模型，任务失败零扣费（官网：[gikyapi.com](https://gikyapi.com)）。
+
 
 ### 🔍 搜索
 
