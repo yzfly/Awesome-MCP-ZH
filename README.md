@@ -898,6 +898,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [search-console-mcp](https://github.com/sudomichael/search-console-mcp) | 在任意 MCP 客户端中只读查询 Google Search Console 数据，浏览器登录一次即可，无需自建 Google Cloud 项目。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y search-console-mcp-server` |
 | [Google Trends for Agent (gtfa-mcp)](https://github.com/meka-im/google-trends-for-agent) | 免费开源（MIT）的 Google Trends MCP 服务与 CLI（`pytrends` 替代品）：内置 7 个地区 59 个 Google Ads 锚词，将 0–100 相对曲线换算为估算日搜索量，返回结构化 JSON、相关上升词与图表，本地 IP 或自定义 `HTTPS_PROXY` 免费不限量。安装：`npx -y -p google-trends-for-agent gtfa-mcp`。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, 无需 API Key, MIT, [在线演示](https://meka.im/google-trends-for-agent)。 |
 
+| [识趣 MCP（Shiqu MCP）](https://www.shiqu.net/mcp) | 识趣（shiqu.net）的远程 MCP：发现新产品、查看今日/周/月榜单、搜索与读取产品详情；写入工具支持 OAuth 授权后起草并提交产品。 | 官方服务, 云服务 ☁️, Streamable HTTP `https://www.shiqu.net/api/mcp`, 只读工具免令牌, 写入需 OAuth 2.1 + PKCE, 官方 MCP Registry `io.github.reenva/shiqu-mcp`, 仓库 https://github.com/reenva/shiqu-MCP 。 |
 ---
 
 ### 💬 通讯与协作 (Slack, Email, Calendar, Social, etc.)
