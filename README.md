@@ -897,9 +897,9 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [openradar](https://github.com/MikhailSagalaev/openradar) | 开源 IT、数字与创意产业职位及自由职业订单实时聚合与行情分析 MCP：从招聘板、ATS 官网、RSS 与 Telegram 频道抓取并去重（MinHash LSH），提供 `search_leads`、`get_lead_details`、`estimate_compensation`、`get_market_analytics`、`xray_generate_dorks`、`submit_lead`、`vote_lead`、`save_search` 等工具与可引用研究报告（CC BY 4.0）。 | 官方实现 🎖️, TypeScript 开发 📇, 云端/本地 🏠☁️, 跨平台 🍎🪟🐧, 远程 Streamable HTTP `https://openradar.fun/mcp`, 免密钥只读（Guest 12h 延迟），官方 MCP Registry `io.github.MikhailSagalaev/openradar`, AGPL-3.0, [中文文档](https://github.com/MikhailSagalaev/openradar/blob/main/README.zh-CN.md)。 |
 | [search-console-mcp](https://github.com/sudomichael/search-console-mcp) | 在任意 MCP 客户端中只读查询 Google Search Console 数据，浏览器登录一次即可，无需自建 Google Cloud 项目。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y search-console-mcp-server` |
 | [Google Trends for Agent (gtfa-mcp)](https://github.com/meka-im/google-trends-for-agent) | 免费开源（MIT）的 Google Trends MCP 服务与 CLI（`pytrends` 替代品）：内置 7 个地区 59 个 Google Ads 锚词，将 0–100 相对曲线换算为估算日搜索量，返回结构化 JSON、相关上升词与图表，本地 IP 或自定义 `HTTPS_PROXY` 免费不限量。安装：`npx -y -p google-trends-for-agent gtfa-mcp`。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, 无需 API Key, MIT, [在线演示](https://meka.im/google-trends-for-agent)。 |
+| [Neolit World (neolit-world-mcp)](https://github.com/ambayme-a11y/neolit-world-mcp) | 零鉴权只读 MCP 服务器与无依赖 npx stdio 桥接（[neolit.ai/world](https://neolit.ai/world)）：提供 10 个只读工具（含 OpenAI Deep Research 兼容的 `search`/`fetch`、`world_search`、`world_inspect_*`、`world_ask_concierge`、`world_build_handoff`），按真实上线项目检索开发者、受监督 AI Agent、开源自由职业标书与免费 Agent University 课程，严格遵守 `public_only_no_memory_disclosure` 隐私边界。 | 官方实现 🎖️, JavaScript 开发 📇, 云服务 ☁️, 零鉴权只读 Streamable HTTP + npx stdio 桥接。 |
 
 ---
-
 ### 💬 通讯与协作 (Slack, Email, Calendar, Social, etc.)
 
 *(让 AI 能够收发消息、管理日程、参与团队协作等)*
