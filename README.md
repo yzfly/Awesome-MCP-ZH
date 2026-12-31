@@ -1742,6 +1742,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [ev-diagnosis-mcp](https://github.com/1ouxilisi/ev-diagnosis-mcp) | 新能源汽车维修诊断：故障码查询、结构化诊断结论（原因按概率排序 / 检查顺序先不花钱后花钱 / 报价分档）、190 条中文实战维修经验、44 条车型通病映射。896 条标准 DTC 取自 ModelScope 公开数据集。 | 社区实现, JavaScript 开发 📇, 本地运行 🏠, MIT, 零依赖、纯本地数据、不联网。 |
 | [PFS Free Domains](https://github.com/PublicFreeSuffix/PublicFreeSuffix) | 免费域名注册与管理 MCP：跨 7 个在用公共后缀查询并注册免费域名，管理 DNS 记录、WHOIS 查询、SSL 证书与免费静态托管。 | 官方实现 (PublicFreeSuffix) 🎖️, 云服务 ☁️, 远程端点 `https://s.eus/api/mcp/pfs` (Streamable HTTP), OAuth 2.1（授权码+PKCE 回环 / Device Flow / CIMD）, 已收录官方 MCP Registry (`io.github.PublicFreeSuffix/free-domains`), MIT。 |
 | [字帖库 (Zitieku)](https://www.zitieku.com/developers/) | 免费在线汉字与英文可打印字帖生成 MCP 服务：提供 24 种 A4 练字模板（田字格/米字格、声调拼音、累积笔顺、姓名练字、古诗、0–9 数字、英文四线三格等），返回可预览、调整与导出 300 dpi PDF 的字帖链接。 | 官方实现 (字帖库) 🎖️, 云服务 ☁️, 免鉴权远程 Streamable HTTP 端点 `https://www.zitieku.com/mcp`, 2 个只读工具（`list_templates`、`create_worksheet`）, 配套开源 Skill [bryancat/zitieku-print](https://github.com/bryancat/zitieku-print)（MIT-0）。 |
+| [quantized.uk](https://quantized.uk/zh/tools/) | 面向本地部署开源大模型的显存与硬件适配 MCP：按模型、显卡、量化精度与上下文长度估算权重、KV cache 与运行开销，推荐能装下的模型，并生成 llama.cpp / Ollama / vLLM / MLX / ExLlamaV2 启动命令。 | 官方实现 (quantized.uk) 🎖️, 云服务 ☁️, 免鉴权只读远程 Streamable HTTP 端点 `https://quantized.uk/api/mcp`, 4 个只读工具（`check_vram_fit`、`recommend_models_for_gpu`、`generate_launch_command`、`search_models_and_gpus`）, 全站有中文版 `https://quantized.uk/zh/`。 |
 
 ---
 
