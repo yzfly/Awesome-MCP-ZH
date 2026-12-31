@@ -602,6 +602,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 
 ---
+| [ContextBudget MCP](https://github.com/p-valentin/contextbudget) | 零依赖本地 MCP 服务器与离线网页工具：支持 12 款主流大模型 Token 成本估算、14+ 类 API 密钥与密码自动脱敏、代码骨架压缩（节省 60–80% Token）及按预算打包代码库上下文。 | MIT 开源，Node.js 18+ 零依赖，[在线体验](https://p-valentin.github.io/contextbudget/) |
 
 ### 🖥️ 命令行与 Shell 交互
 
