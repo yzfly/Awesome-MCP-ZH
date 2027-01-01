@@ -402,6 +402,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 | 名称                                                                 | 中文介绍                                                                          | 备注                                                                               |
 | :------------------------------------------------------------------- | :-------------------------------------------------------------------------------- | :--------------------------------------------------------------------------------- |
+| [analyst.ai](https://github.com/AnalystAIlab/analyst-ai-mcp) | 自主实时 QA 测试 MCP 服务：AI 测试员像真实新用户一样测试网页应用、Android `.apk` 与本地服务，返回按严重度排序的 Bug、截图与修复复测，无需编写测试脚本或上传源码。 | 官方实现 🎖️, TypeScript 📇, 云端/本地 ☁️🏠, 远程 `https://analyze.analyst.ai/mcp/auth` 或本地 `npx -y @analyst-ai/cli mcp`。文档：https://analyst.ai/agents/ |
 | [microsoft/playwright-mcp](https://github.com/microsoft/playwright-mcp) | 微软官方出品，使用 Playwright 让 AI 精确控制网页，自动化抓取数据。                   | 官方实现，浏览器自动化强推，适合需要精细网页交互的场景。                               |
 | [ChromeDevTools/chrome-devtools-mcp](https://github.com/ChromeDevTools/chrome-devtools-mcp) | 谷歌 Chrome 官方出品，让 AI 编程代理直接驱动 Chrome DevTools：导航页面、检查 DOM、抓取网络请求、跑性能与 Lighthouse 审计、执行脚本。 | 官方实现 (Google Chrome) 🎖️, TypeScript 开发 📇, 本地运行 🏠, 浏览器调试与自动化, 42K+ Stars。 |
 | [CloakBrowser MCP](https://github.com/swimmwatch/cloakbrowser-mcp) | 使用 CloakBrowser Chromium 运行 Playwright MCP，保留上游浏览器工具，支持网页导航、交互和截图。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, npm/Docker, stdio/Streamable HTTP；MCP 桥接层采用 MIT 许可，浏览器二进制采用独立专有许可。 |
