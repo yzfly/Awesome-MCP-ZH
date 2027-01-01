@@ -602,6 +602,8 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 
 
 ---
+- [vitest-mcp-conformance](https://github.com/vovanmix-oss/vitest-mcp-conformance) - 基于 Vitest 的 MCP 协议一致性测试套件与 GitHub Action。
+- [mcp-schema-budget](https://github.com/vovanmix-oss/mcp-schema-budget) - MCP 工具 Schema Token 预算与跨宿主 JSON Schema 检查器。
 
 ### 🖥️ 命令行与 Shell 交互
 
