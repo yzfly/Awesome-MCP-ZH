@@ -1152,6 +1152,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Youtube Advanced Suite](https://github.com/nicklaunches/youtube-advanced-suite) | 只读读取你自己 YouTube 频道的分析数据：用你自己的 Google 登录从 YouTube Studio 采集到本地 SQLite 历史库，让 AI 查询频道概览、视频汇总、每日趋势、流量来源（含曝光次数和点击率）、观众留存曲线、受众和评论；另有本地仪表盘和 CSV/JSON/NDJSON 导出。非官方工具，与 YouTube 或 Google 无关。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, 12 个只读工具, stdio, Node.js 24+, MIT 许可, `npx -y plaudo-yt mcp`。 |
 | [SensAI GSC](https://sensai.io/gsc/) | SensAI 出品的免费 MCP Server 与命令行工具，只读访问 Google Search Console：列出站点、查询搜索表现、导出 CSV、检查已提交的站点地图、检查 URL 索引状态。 | 官方实现 🎖️, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y @sensaiio/gsc`, 只读 Search Console, [仓库](https://github.com/sensai-academy/sensai-gsc) |
 | [iflytek/redash-mcp-pilot](https://github.com/iflytek/redash-mcp-pilot) | 让 AI 智能体操作 Redash：40 个工具，涵盖查询、SQL 安全防护、可视化、看板、原位 widget 编辑、回收站恢复。 | 官方实现 (科大讯飞) 🎖️, Apache-2.0。 |
+| [Medicare NPI & Provider Data MCP](https://medicare-npi-mcp-hub.pages.dev/) | 美国联邦公开医保与 NPI 医疗服务提供者数据查询（CMS NPPES · Data.CMS.gov · NLM，只读）：按 NPI 或姓名/专科/地区查医生与机构、一次调用核对开票提供者、查询 2020–2024 Medicare 支付统计、搜索 ICD-10-CM/HCPCS 编码（不支持 CPT/CDT）。 | 官方实现 (NPI Data Lab) 🎖️, 远程 Streamable HTTP ☁️, OAuth 2.1, 5 个工具, 免费. 端点：`https://medicare-npi-mcp.mcpize.run/mcp` |
 
 ---
 
