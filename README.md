@@ -1446,6 +1446,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [cocomem](https://github.com/cocoindex-io/cocomem) | 在本地搜索 Claude Code、Codex、Gemini CLI、opencode 和 Cursor 的会话历史：对磁盘上已有的日志建立 SQLite FTS5 全文索引，无需模型，提供 CLI 和 MCP 服务器。 | 社区实现, Python 开发 🐍, 本地运行 🏠, macOS/Linux 🍎🐧, CLI + MCP + Skill + Claude Code 钩子, Apache-2.0, PyPI: `uv tool install cocomem` 后运行 `cocomem init`，MCP 服务器 `uvx cocomem mcp`。 |
 | [Senrelay（续境 / ContextCore）](https://github.com/qingsongcui/ContextCore) | 面向 Apple Silicon macOS 的本地优先 AI Agent 上下文工作台与 MCP 服务器：提供跨 15 个编码宿主的 MCP/技能/模型配置一键同步与快照回滚、带证据出处的双层持久记忆，以及 `/contextcore` 跨 Agent 会话与额度接力，内置 28 个 MCP 工具。 | 官方实现 🎖️, Python 开发 🐍, 本地运行 🏠, 🍎 macOS (Apple Silicon), MIT, 有中文 README 与官网 https://senrelay.com/, 支持 stdio 与本地 Streamable HTTP (`127.0.0.1`), `brew install --cask qingsongcui/tap/senrelay`。 |
 | [Evolving Profile](https://github.com/ccygod/evolving-profile) | 本地优先的跨 Agent AI 记忆系统与 MCP 服务：多层导航地图、条件偏好（含硬护栏与例外）、分层情景摘要、双时态实体关系图谱与分级检索，并提供可视化追踪，数据不上传云端。 | 社区实现, Python 开发 🐍, 本地运行 🏠, MIT。 |
+| [AugMem](https://github.com/augmentation-ai/augmem) | 本地优先的零 LLM 整理持久 AI 记忆引擎与 MCP 服务器：通过确定性 scripted tools 完成索引、核验、逐页 AEAD 加密与密钥拒收。自报托管 LongMemEval-S 基准（未修改官方 `evaluate_qa.py` + `gpt-4o-2024-08-06`，Claude reader）：490/500（98.0%，Wilson 95% CI 96.36%-98.91%），留出集 Fresh-267 为 262/267（98.13%）；独立本地检索与带 reader/grader 的托管问答分数分开披露。 | 官方实现 🎖️, Rust 开发 🦀, 本地运行 🏠, 跨平台 🍎🪟🐧, AGPL-3.0-or-later, PyPI `augmem` (v0.5.5), GitHub v0.5.4, 官方 MCP Registry `io.github.augmentation-ai/augmem`（当前已发布 v0.3.2）, 官网 https://augmentationai.com/。 |
 
 ---
 
