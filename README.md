@@ -1151,6 +1151,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [nuncaeslupus/drawspec](https://github.com/nuncaeslupus/drawspec) | 用不含坐标的 JSON 规格描述图表（流程图、时序图、甘特图、韦恩图、饼图等 30 多种），渲染为 SVG、PNG 或纯文本；校验失败时返回指向出错字段的 JSON Pointer，方便模型自行修正。 | 社区实现, Python 开发 🐍, 本地运行 🏠, 跨平台 🍎🪟🐧, MIT。`pip install 'drawspec[mcp]'` 后运行 `drawspec-mcp`（stdio），无需 API key。 |
 | [Youtube Advanced Suite](https://github.com/nicklaunches/youtube-advanced-suite) | 只读读取你自己 YouTube 频道的分析数据：用你自己的 Google 登录从 YouTube Studio 采集到本地 SQLite 历史库，让 AI 查询频道概览、视频汇总、每日趋势、流量来源（含曝光次数和点击率）、观众留存曲线、受众和评论；另有本地仪表盘和 CSV/JSON/NDJSON 导出。非官方工具，与 YouTube 或 Google 无关。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, 12 个只读工具, stdio, Node.js 24+, MIT 许可, `npx -y plaudo-yt mcp`。 |
 | [SensAI GSC](https://sensai.io/gsc/) | SensAI 出品的免费 MCP Server 与命令行工具，只读访问 Google Search Console：列出站点、查询搜索表现、导出 CSV、检查已提交的站点地图、检查 URL 索引状态。 | 官方实现 🎖️, TypeScript 开发 📇, 本地运行 🏠, MIT, `npx -y @sensaiio/gsc`, 只读 Search Console, [仓库](https://github.com/sensai-academy/sensai-gsc) |
+| [Synter MCP Server](https://github.com/Synter-Media-AI/mcp-server) | 跨 30+ 广告平台（Google Ads、Meta、LinkedIn、Microsoft、Reddit、TikTok、X、Amazon Ads、The Trade Desk、DV360 等）的开源广告分析与投放 MCP 服务器：本地内置 15 个免账号免费营销审计工具（AEO/SEO、落地页 CRO、像素检测、关键词与媒体规划），托管端通过 OAuth 2.1 提供自有账户免费只读报表，新建广告系列默认暂停并受预算护栏保护。 | 官方实现 (Synter) 🎖️, TypeScript 开发 📇, 云端/本地 🏠☁️, 跨平台 🍎🪟🐧, `npx -y @synterai/mcp-server@latest`, 远程 MCP: `https://mcp.synterai.com`, MIT。 |
 | [iflytek/redash-mcp-pilot](https://github.com/iflytek/redash-mcp-pilot) | 让 AI 智能体操作 Redash：40 个工具，涵盖查询、SQL 安全防护、可视化、看板、原位 widget 编辑、回收站恢复。 | 官方实现 (科大讯飞) 🎖️, Apache-2.0。 |
 
 ---
