@@ -899,6 +899,7 @@ MCP 客户端是 AI 的“操作台”，以下是几个热门选择：
 | [Google Trends for Agent (gtfa-mcp)](https://github.com/meka-im/google-trends-for-agent) | 免费开源（MIT）的 Google Trends MCP 服务与 CLI（`pytrends` 替代品）：内置 7 个地区 59 个 Google Ads 锚词，将 0–100 相对曲线换算为估算日搜索量，返回结构化 JSON、相关上升词与图表，本地 IP 或自定义 `HTTPS_PROXY` 免费不限量。安装：`npx -y -p google-trends-for-agent gtfa-mcp`。 | 社区实现, TypeScript 开发 📇, 本地运行 🏠, 跨平台 🍎🪟🐧, 无需 API Key, MIT, [在线演示](https://meka.im/google-trends-for-agent)。 |
 
 ---
+| [entitysignal-geo-mcp](https://github.com/torkild-alstad/entitysignal-geo-mcp) | 零依赖纯 Python AI 搜索（GEO）技术就绪度审计 MCP 服务器：检测 `/llms.txt` HTML soft-404 陷阱、RFC 9309 AI 爬虫规则（`GPTBot` / `OAI-SearchBot` / `ClaudeBot` / `PerplexityBot` / `Google-Extended`）、无 JS `<h1>`/CSR 空壳与 JSON-LD 语法，并生成 Cloudflare `cf.client.bot` WAF 规则与模板。 | 社区实现, Python 开发 🐍, 本地运行 🏠, 4 个工具, 免费 MIT, 已上线 Official MCP Registry |
 
 ### 💬 通讯与协作 (Slack, Email, Calendar, Social, etc.)
 
